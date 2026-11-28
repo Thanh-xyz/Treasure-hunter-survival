@@ -1,8 +1,24 @@
 # Game Art Progress
 
-Date: 2026-11-06
-Current feature: integrate exact metadata-only Card 900-905 Elixir icons for
-Treasure Hunter Quest 324 evidence without inventing potion recipes or mappings.
+Date: 2026-11-28
+Current feature: source-backed stat cells for the equipment detail panel.
+
+## Equipment Detail Stat Cells
+
+- The direct `inventory-pants-detail.png` capture shows side-by-side stat cells
+  with a flat `#322F3C` fill. Unity scene inventory confirms a grid-based
+  `MyCharacterInfoView/ItemView/ItemInfoUI/Stats/StatPanel` with `StatUI`
+  icon/text children.
+- PLAN keeps the change presentation-only: two-column stat grid, existing
+  values/icons/actions unchanged, no new asset or manifest ID.
+- COOK and TEST are complete. Two-stat, four-stat, and empty states render
+  inside the existing region; baseline pixel changes remain inside that region.
+- REVIEW is complete with no findings. The report records captures, hashes,
+  and the known global modal-position difference; full-screen parity is not
+  claimed. The develop target is now confirmed; base synchronization and PR
+  validation are next.
+- Current implementation and validation details are in
+  `docs/reports/equipment-detail-stat-cells-art.md`.
 
 ## Quest 324 Elixir Icon Catalog
 

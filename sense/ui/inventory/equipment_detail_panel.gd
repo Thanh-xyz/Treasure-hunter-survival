@@ -18,7 +18,7 @@ var _name_label: Label
 var _level_label: Label
 var _item_field: Panel
 var _item_icon: TextureRect
-var _stats: VBoxContainer
+var _stats: GridContainer
 var _description: Label
 var _remove_button: Button
 var _upgrade_button: Button
@@ -126,11 +126,13 @@ func _build_ui() -> void:
 	_item_icon.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_item_field.add_child(_item_icon)
 
-	_stats = VBoxContainer.new()
+	_stats = GridContainer.new()
 	_stats.name = "Stats"
+	_stats.columns = 2
 	_stats.position = Vector2(184, 122)
 	_stats.size = Vector2(244, 132)
-	_stats.add_theme_constant_override("separation", 5)
+	_stats.add_theme_constant_override("h_separation", 8)
+	_stats.add_theme_constant_override("v_separation", 8)
 	_modal.add_child(_stats)
 
 	_description = _label("", 23, UiTheme.C_TEXT)
@@ -220,16 +222,24 @@ func _rebuild_stats(item: ItemData) -> void:
 	if item.defense_bonus != 0:
 		_add_stat_row(null, "DEF %s" % _signed_number(item.get_scaled_defense_bonus(), 0))
 		rows += 1
+	_stats.columns = 1 if rows == 0 else 2
 	if rows == 0:
 		var empty := _label("Không có thuộc tính cộng thêm", 20, UiTheme.C_MUTED)
 		empty.name = "EmptyStats"
+		empty.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		_stats.add_child(empty)
 
 
 func _add_stat_row(icon: Texture2D, value: String) -> void:
+	var cell := PanelContainer.new()
+	cell.name = "StatCell"
+	cell.custom_minimum_size = Vector2(0, 42)
+	cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	cell.add_theme_stylebox_override("panel", _stat_cell_style())
+
 	var row := HBoxContainer.new()
-	row.custom_minimum_size = Vector2(0, 28)
-	row.add_theme_constant_override("separation", 8)
+	row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_theme_constant_override("separation", 6)
 	if icon != null:
 		var icon_rect := TextureRect.new()
 		icon_rect.texture = icon
@@ -239,8 +249,10 @@ func _add_stat_row(icon: Texture2D, value: String) -> void:
 		icon_rect.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		row.add_child(icon_rect)
 	var value_label := _label(value, 24, UiTheme.C_TEXT)
+	value_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(value_label)
-	_stats.add_child(row)
+	cell.add_child(row)
+	_stats.add_child(cell)
 
 
 func _signed_number(value: float, decimals: int) -> String:
@@ -321,6 +333,16 @@ func _panel_style() -> StyleBoxFlat:
 func _item_field_style(rarity: int) -> StyleBoxFlat:
 	var style := UiTheme.box(InventorySlotUI.get_rarity_field_color(rarity), Color8(31, 29, 34), 4)
 	style.set_corner_radius_all(2)
+	return style
+
+
+func _stat_cell_style() -> StyleBoxFlat:
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color8(50, 47, 60)
+	style.content_margin_left = 6.0
+	style.content_margin_top = 3.0
+	style.content_margin_right = 6.0
+	style.content_margin_bottom = 3.0
 	return style
 
 

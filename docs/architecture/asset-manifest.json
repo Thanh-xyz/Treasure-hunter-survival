@@ -2830,7 +2830,8 @@
       "usage": [
         "sense/ui/mobile/game_menu.gd",
         "tests/render_game_menu.gd",
-        "docs/reports/reference-screen-inventory.md"
+        "docs/reports/reference-screen-inventory.md",
+        "sense/ui/inventory/inventory_panel.gd"
       ],
       "provenance": {
         "status": "user_supplied_extracted",

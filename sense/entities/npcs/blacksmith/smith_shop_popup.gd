@@ -16,6 +16,7 @@ signal close_requested
 @onready var close_btn: Button = $Main/MainMargin/MainAlign/TitleRow/Close
 
 var _inventory: InventoryData = null
+var _player: Node = null
 
 var items: Array[Dictionary] = []
 var owner_npc: Node = null
@@ -58,6 +59,7 @@ func _ready() -> void:
 	_create_category_tabs()
 	_switch_main_tab("BUY_SELL")
 	_connect_signals()
+	_connect_player_lifecycle()
 	_setup_gold_display()
 
 
@@ -69,11 +71,75 @@ func _connect_signals() -> void:
 
 
 func _setup_gold_display() -> void:
-	var player := get_tree().get_first_node_in_group("player")
-	if player and player.get("inventory"):
-		_inventory = player.inventory
+	_refresh_player_sources()
+
+
+func _connect_player_lifecycle() -> void:
+	var tree := get_tree()
+	if not tree.node_added.is_connected(_on_tree_node_added):
+		tree.node_added.connect(_on_tree_node_added)
+
+
+func _on_tree_node_added(node: Node) -> void:
+	# Player adds itself to the group from _ready(), after node_added fires.
+	# Its inventory getter is available earlier, so defer until it has entered.
+	if node.is_in_group("player") or node.has_method("get_inventory"):
+		call_deferred("_refresh_player_sources")
+
+
+func _on_player_tree_exiting() -> void:
+	# Resolve the next player after the departing node leaves the scene tree.
+	call_deferred("_refresh_player_sources")
+
+
+func _get_player_inventory(player: Node) -> InventoryData:
+	if not player:
+		return null
+	if player.has_method("get_inventory"):
+		return player.call("get_inventory") as InventoryData
+	for property: Dictionary in player.get_property_list():
+		if property.get("name") == "inventory":
+			return player.get("inventory") as InventoryData
+	return null
+
+
+func _refresh_player_sources() -> void:
+	var current_player: Node = get_tree().get_first_node_in_group("player")
+	var next_inventory := _get_player_inventory(current_player)
+
+	if _player != current_player:
+		if is_instance_valid(_player) and _player.tree_exiting.is_connected(_on_player_tree_exiting):
+			_player.tree_exiting.disconnect(_on_player_tree_exiting)
+		_player = current_player
+	if is_instance_valid(_player) and not _player.tree_exiting.is_connected(_on_player_tree_exiting):
+		_player.tree_exiting.connect(_on_player_tree_exiting)
+
+	if _inventory != next_inventory:
+		if _inventory and _inventory.gold_changed.is_connected(_on_gold_changed):
+			_inventory.gold_changed.disconnect(_on_gold_changed)
+		_inventory = next_inventory
+	if _inventory and not _inventory.gold_changed.is_connected(_on_gold_changed):
 		_inventory.gold_changed.connect(_on_gold_changed)
-		_update_gold_label(_inventory.gold)
+	_update_gold_label(_inventory.gold if _inventory else 0)
+
+	if crafting_panel and crafting_panel.player_inventory != _inventory:
+		crafting_panel.set_player_inventory(_inventory)
+	if inventory_container and inventory_container.get_child_count() > 0:
+		var panel: Node = inventory_container.get_child(0)
+		if panel.has_method("set_inventory_data") and panel.get("inventory_data") != _inventory:
+			panel.set_inventory_data(_inventory)
+
+
+func _disconnect_player_lifecycle() -> void:
+	var tree := get_tree()
+	if tree.node_added.is_connected(_on_tree_node_added):
+		tree.node_added.disconnect(_on_tree_node_added)
+	if is_instance_valid(_player) and _player.tree_exiting.is_connected(_on_player_tree_exiting):
+		_player.tree_exiting.disconnect(_on_player_tree_exiting)
+	_player = null
+	if _inventory and _inventory.gold_changed.is_connected(_on_gold_changed):
+		_inventory.gold_changed.disconnect(_on_gold_changed)
+	_inventory = null
 
 
 func _on_gold_changed(amount: int) -> void:
@@ -117,6 +183,7 @@ func _on_main_tab_pressed(tab: String) -> void:
 
 
 func _switch_main_tab(tab: String) -> void:
+	_refresh_player_sources()
 	current_main_tab = tab
 	if tab == "BUY_SELL":
 		shop_content.visible = true
@@ -128,14 +195,7 @@ func _switch_main_tab(tab: String) -> void:
 
 
 func _setup_crafting_view() -> void:
-	var current_player: Node = get_tree().get_first_node_in_group("player")
-	var inv_data: InventoryData = null
-
-	if current_player and current_player.get("inventory"):
-		inv_data = current_player.inventory
-
-	if crafting_panel and inv_data:
-		crafting_panel.set_player_inventory(inv_data)
+	_refresh_player_sources()
 
 	# Only create inventory panel once
 	if inventory_container.get_child_count() == 0:
@@ -146,10 +206,10 @@ func _setup_crafting_view() -> void:
 		inventory_container.add_child(embedded_inv)
 
 	# Set inventory data on the embedded panel (it's already ready after add_child)
-	if inv_data and inventory_container.get_child_count() > 0:
+	if inventory_container.get_child_count() > 0:
 		var panel: Node = inventory_container.get_child(0)
-		if panel.has_method("set_inventory_data"):
-			panel.set_inventory_data(inv_data)
+		if panel.has_method("set_inventory_data") and panel.get("inventory_data") != _inventory:
+			panel.set_inventory_data(_inventory)
 
 
 func _create_category_tabs() -> void:
@@ -201,6 +261,7 @@ func set_items(new_items: Array[Dictionary]) -> void:
 
 
 func show_popup() -> void:
+	_refresh_player_sources()
 	visible = true
 	GameEvent.is_shop_open = true
 	GameEvent.shop_opened.emit()
@@ -209,10 +270,13 @@ func show_popup() -> void:
 func hide_popup() -> void:
 	GameEvent.is_shop_open = false
 	GameEvent.shop_closed.emit()
-	if _inventory and _inventory.gold_changed.is_connected(_on_gold_changed):
-		_inventory.gold_changed.disconnect(_on_gold_changed)
+	_disconnect_player_lifecycle()
 	visible = false
 	queue_free()
+
+
+func _exit_tree() -> void:
+	_disconnect_player_lifecycle()
 
 
 func _on_close_pressed() -> void:

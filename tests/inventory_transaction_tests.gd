@@ -11,6 +11,17 @@ class StubPlayer:
 		return inventory
 
 
+class LifecycleStubPlayer:
+	extends Node
+	var inventory: InventoryData
+	func _init(source: InventoryData) -> void:
+		inventory = source
+	func _ready() -> void:
+		add_to_group("player")
+	func get_inventory() -> InventoryData:
+		return inventory
+
+
 func _ready() -> void:
 	SaveService.SAVE_PATH = "user://saves/inventory_transaction_profile.json"
 	SaveService.enabled = true
@@ -37,6 +48,7 @@ func _ready() -> void:
 	_test_inventory_removal_invariants()
 	_test_recipe_catalog_validation()
 	_test_crafting_panel_inventory_binding()
+	await _test_smith_shop_player_source_lifecycle()
 	_test_inventory_panel_source_lifecycle()
 	_test_augment_panel_source_lifecycle()
 	await _test_augment_child_source_context()
@@ -57,6 +69,7 @@ func _ready() -> void:
 	_test_quest_reward_resolver()
 	_test_reference_equipment_catalog()
 	_test_crafting_transaction()
+	_test_crafting_event_context()
 	_test_quest305_claim_transaction()
 	_test_quest_claim_transaction()
 	_test_daily_claim_recovery()
@@ -1341,6 +1354,68 @@ func _test_crafting_panel_inventory_binding() -> void:
 	panel.free()
 
 
+func _test_smith_shop_player_source_lifecycle() -> void:
+	_player.remove_from_group("player")
+	var old_inventory := InventoryData.new()
+	old_inventory.gold = 100
+	old_inventory.add_item(ItemDatabase.get_item("fire_shard"), 2)
+	var old_player := LifecycleStubPlayer.new(old_inventory)
+	add_child(old_player)
+
+	var popup_scene: PackedScene = load("res://sense/entities/npcs/blacksmith/smith_shop_popup.tscn")
+	var popup := popup_scene.instantiate() as SmithShopPopup
+	add_child(popup)
+	await get_tree().process_frame
+	_check(popup.gold_label.text == "100 G", "smith popup did not read gold from its current player")
+	popup._setup_crafting_view()
+	var embedded := popup.inventory_container.get_child(0) as EmbeddedInventoryPanel
+	_check(popup.crafting_panel.player_inventory == old_inventory, "smith crafting view did not bind its current player")
+	_check(embedded.inventory_data == old_inventory, "smith embedded inventory did not bind its current player")
+	_check(embedded.inventory_slots[0].get_node("Icon").texture != null, "smith embedded inventory missed its initial item")
+	_check(old_inventory.inventory_changed.get_connections().size() == 2, "smith crafting views duplicated or missed their initial subscriptions")
+
+	old_player.queue_free()
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(popup.crafting_panel.player_inventory == null, "smith crafting view retained a removed player's inventory")
+	_check(embedded.inventory_data == null, "smith embedded inventory retained a removed player's inventory")
+	_check(embedded.inventory_slots[0].get_node("Icon").texture == null, "smith embedded inventory showed a stale item without a player")
+	_check(popup.gold_label.text == "0 G", "smith popup did not clear gold after its player exited")
+	_check(not old_inventory.gold_changed.is_connected(popup._on_gold_changed), "smith popup stayed connected to retired gold")
+	_check(old_inventory.inventory_changed.get_connections().is_empty(), "smith crafting views stayed connected to retired inventory")
+	old_inventory.gold = 25
+	_check(popup.gold_label.text == "0 G", "retired inventory changed smith popup gold")
+
+	var current_inventory := InventoryData.new()
+	current_inventory.gold = 250
+	var current_player := LifecycleStubPlayer.new(current_inventory)
+	add_child(current_player)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(popup.gold_label.text == "250 G", "smith popup did not bind gold after a replacement player entered")
+	_check(popup.crafting_panel.player_inventory == current_inventory, "smith crafting view did not rebind after player replacement")
+	_check(embedded.inventory_data == current_inventory, "smith embedded inventory did not rebind after player replacement")
+	_check(current_inventory.gold_changed.get_connections().size() == 1, "smith popup duplicated its gold listener after replacement")
+	_check(current_inventory.inventory_changed.get_connections().size() == 2, "smith crafting views duplicated or missed replacement subscriptions")
+	current_inventory.gold = 275
+	_check(popup.gold_label.text == "275 G", "current inventory changes did not refresh smith popup gold")
+	current_inventory.add_item(ItemDatabase.get_item("iron_ore"), 3)
+	_check(embedded.inventory_slots[0].get_node("Icon").texture != null, "replacement inventory did not refresh the embedded display")
+	old_inventory.gold = 5
+	_check(popup.gold_label.text == "275 G", "retired inventory overwrote replacement player's gold")
+
+	popup._switch_main_tab("CRAFTING")
+	popup._switch_main_tab("BUY_SELL")
+	popup._switch_main_tab("CRAFTING")
+	_check(current_inventory.gold_changed.get_connections().size() == 1, "repeated smith tab changes duplicated gold listeners")
+	_check(current_inventory.inventory_changed.get_connections().size() == 2, "repeated smith tab changes duplicated crafting listeners")
+
+	popup.hide_popup()
+	current_player.queue_free()
+	_player.add_to_group("player")
+	await get_tree().process_frame
+
+
 func _hotbar_for_inventory(inventory: InventoryData) -> Hotbar:
 	var hotbar := Hotbar.new()
 	for i in range(Hotbar.SKILL_SLOT_COUNT):
@@ -1798,6 +1873,56 @@ func _test_crafting_transaction() -> void:
 	_check(panel._execute_craft(), "craft failed after freeing a slot")
 	_check(inventory.get_item_count("flame_augment_t1") == 1, "craft did not add its output")
 	panel.free()
+
+
+func _test_crafting_event_context() -> void:
+	for observer: String in ["inventory", "local", "failure"]:
+		var inventory := _full_inventory_with_craft_materials() if observer == "failure" else InventoryData.new()
+		if observer != "failure":
+			inventory.add_item(ItemDatabase.get_item("fire_shard"), 3)
+			inventory.add_item(ItemDatabase.get_item("iron_ore"), 2)
+		var panel := CraftingPanel.new()
+		panel.player_inventory = inventory
+		panel.selected_recipe = RecipeDatabase.get_recipe("flame_augment")
+		panel.selected_tier = 1
+		var local_events: Array[String] = []
+		var global_events: Array = []
+		var order: Array[String] = []
+		var on_inventory_changed := func() -> void:
+			order.append("inventory")
+			if observer == "inventory":
+				panel.selected_recipe = RecipeDatabase.get_recipe("frost_augment")
+				panel.selected_tier = 2
+		var on_local_crafted := func(item_id: String) -> void:
+			local_events.append(item_id)
+			order.append("local")
+			if observer == "local":
+				panel.selected_recipe = null
+				panel.selected_tier = 3
+		var on_global_crafted := func(recipe_id: String, tier: int) -> void:
+			global_events.append([recipe_id, tier])
+			order.append("global")
+		inventory.inventory_changed.connect(on_inventory_changed)
+		panel.item_crafted.connect(on_local_crafted)
+		GameEvent.item_crafted.connect(on_global_crafted)
+
+		var succeeded := panel._execute_craft()
+		if observer == "failure":
+			_check(not succeeded and local_events.is_empty() and global_events.is_empty() and order.is_empty(), "failed craft emitted a success or inventory event")
+			_check(inventory.get_item_count("fire_shard") == 4 and inventory.get_item_count("iron_ore") == 3, "failed event-context craft consumed ingredients")
+		else:
+			_check(succeeded and inventory.get_item_count("flame_augment_t1") == 1, observer + " observer changed completed craft output")
+			_check(inventory.get_item_count("fire_shard") == 0 and inventory.get_item_count("iron_ore") == 0, observer + " observer changed completed craft cost")
+			_check(local_events == ["flame_augment_t1"] and global_events == [["flame_augment", 1]], observer + " observer changed success event identity or count")
+			_check(order == ["inventory", "local", "global"], observer + " observer changed existing craft notification order")
+			if observer == "inventory":
+				_check(panel.selected_recipe == RecipeDatabase.get_recipe("frost_augment") and panel.selected_tier == 2, "craft overwrote observer's new recipe selection")
+			else:
+				_check(panel.selected_recipe == null and panel.selected_tier == 3, "craft overwrote observer's cleared recipe selection")
+
+		GameEvent.item_crafted.disconnect(on_global_crafted)
+		inventory.inventory_changed.disconnect(on_inventory_changed)
+		panel.free()
 
 
 func _test_quest305_claim_transaction() -> void:

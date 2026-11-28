@@ -302,6 +302,7 @@ func setup(data: InventoryData, stats: CharacterStats = null) -> void:
 		tooltip_panel.visible = false
 		if equipment_detail_panel:
 			equipment_detail_panel.close_panel()
+		_close_augment_panel()
 	if character_stats != stats and character_stats:
 		if character_stats.health_changed.is_connected(_on_stats_health_changed):
 			character_stats.health_changed.disconnect(_on_stats_health_changed)
@@ -579,6 +580,11 @@ func _on_inventory_slot_right_clicked(index: int) -> void:
 ## Handle right-click on equipment slot (unequip or augment)
 ## Show sell confirmation and process sale
 func _request_sell_item(index: int, item: ItemData, quantity: int) -> void:
+	if inventory_data == null or item == null:
+		return
+	var requested_inventory := inventory_data
+	if requested_inventory.get_item_at(index).get("item") != item:
+		return
 	var catalog_item := ItemDatabase.get_item(item.id)
 	var sell_price: int = catalog_item.sell_price if catalog_item != null else 0
 	if sell_price <= 0:
@@ -589,6 +595,8 @@ func _request_sell_item(index: int, item: ItemData, quantity: int) -> void:
 	var message := "Sell %s%s for %d G?" % [catalog_item.name, qty_text, sell_price]
 	
 	ConfirmDialog.show_confirm(message, func() -> void:
+		if inventory_data != requested_inventory or requested_inventory.get_item_at(index).get("item") != item:
+			return
 		_execute_sell(index, catalog_item)
 	)
 
@@ -764,16 +772,23 @@ func _apply_consumable_effect(result: Dictionary) -> void:
 # AUGMENT PANEL INTEGRATION
 # =============================================================================
 
-## Open the augment panel for a specific equipment slot
+## Retire the current child immediately so its name and commands cannot linger.
+func _close_augment_panel() -> void:
+	var panel := get_node_or_null("AugmentPanel") as AugmentPanel
+	if panel:
+		panel.setup(null, panel.equip_slot)
+		remove_child(panel)
+		panel._on_close_pressed()
+
+
+## Open the augment panel for a specific equipment slot.
 func _open_augment_panel(equip_slot: String) -> void:
 	var equipment: ItemData = inventory_data.get_equipped(equip_slot)
 	if equipment == null or equipment.get_augment_slot_count() == 0:
 		return
 
 	# Remove existing augment panel if any
-	var existing := get_node_or_null("AugmentPanel")
-	if existing:
-		existing.queue_free()
+	_close_augment_panel()
 
 	var panel : AugmentPanel = preload("res://sense/ui/augment/AugmentPanel.tscn").instantiate()
 	panel.name = "AugmentPanel"
@@ -784,6 +799,8 @@ func _open_augment_panel(equip_slot: String) -> void:
 	var eq_slot_ui: Control = equipment_slots.get(equip_slot)
 	if eq_slot_ui:
 		await get_tree().process_frame
+		if not is_instance_valid(panel) or panel.is_queued_for_deletion():
+			return
 		var slot_rect := eq_slot_ui.get_global_rect()
 		panel.global_position = Vector2(slot_rect.end.x + 10, slot_rect.position.y)
 

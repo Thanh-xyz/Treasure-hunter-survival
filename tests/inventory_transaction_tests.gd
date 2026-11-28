@@ -11,6 +11,17 @@ class StubPlayer:
 		return inventory
 
 
+class LifecycleStubPlayer:
+	extends Node
+	var inventory: InventoryData
+	func _init(source: InventoryData) -> void:
+		inventory = source
+	func _ready() -> void:
+		add_to_group("player")
+	func get_inventory() -> InventoryData:
+		return inventory
+
+
 func _ready() -> void:
 	SaveService.SAVE_PATH = "user://saves/inventory_transaction_profile.json"
 	SaveService.enabled = true
@@ -23,6 +34,7 @@ func _ready() -> void:
 	_test_economy_transaction()
 	_test_shop_purchase_transaction()
 	_test_sale_transaction()
+	_test_sale_confirmation_context()
 	_test_equipment_transactions()
 	_test_equipment_drop_targets()
 	_test_equipment_target_validation()
@@ -36,7 +48,11 @@ func _ready() -> void:
 	_test_inventory_removal_invariants()
 	_test_recipe_catalog_validation()
 	_test_crafting_panel_inventory_binding()
+	await _test_smith_shop_player_source_lifecycle()
 	_test_inventory_panel_source_lifecycle()
+	_test_augment_panel_source_lifecycle()
+	await _test_augment_child_source_context()
+	await _test_augment_repeated_opening()
 	_test_hotbar_equipment_instance_binding()
 	_test_hotbar_stackable_binding()
 	_test_hotbar_equip_swap_binding()
@@ -678,6 +694,67 @@ func _test_sale_transaction() -> void:
 	_check(inventory.get_item_at(1).item == unsellable, "failed unsellable sale removed the item")
 
 
+func _test_sale_confirmation_context() -> void:
+	var panel: InventoryPanel = preload("res://sense/ui/inventory/inventory_panel.tscn").instantiate()
+	add_child(panel)
+	var old := InventoryData.new()
+	var current := InventoryData.new()
+	var first: ItemData = ItemDatabase.get_item_copy("iron_sword")
+	var second: ItemData = ItemDatabase.get_item_copy("iron_sword")
+	first.enhancement_level = 1
+	second.enhancement_level = 4
+	old.add_item(first, 1)
+	current.add_item(second, 1)
+	var mutations := {"inventory": 0, "gold": 0}
+	current.inventory_changed.connect(func() -> void: mutations["inventory"] += 1)
+	current.gold_changed.connect(func(_gold: int) -> void: mutations["gold"] += 1)
+	panel.setup(old)
+	panel._request_sell_item(0, first, 1)
+	panel.setup(current)
+	ConfirmDialog._on_yes()
+	_check(old.get_item_at(0).item == first and old.gold == 0 and current.get_item_at(0).item == second and current.gold == 0, "stale source sale mutated an unconfirmed inventory")
+	_check(mutations == {"inventory": 0, "gold": 0}, "stale source sale emitted mutation signals")
+	current.add_item(first, 1)
+	panel._request_sell_item(0, second, 1)
+	current.swap_slots(0, 1)
+	mutations["inventory"] = 0
+	ConfirmDialog._on_yes()
+	_check(current.get_item_at(0).item == first and current.get_item_at(1).item == second and current.gold == 0 and mutations == {"inventory": 0, "gold": 0}, "same-ID swapped sale removed another equipment instance")
+	panel._request_sell_item(0, second, 1)
+	_check(not ConfirmDialog._panel.visible, "sale opened a dialog for a stale item/index request")
+	panel._request_sell_item(0, first, 1)
+	current.remove_item_at(0)
+	mutations["inventory"] = 0
+	ConfirmDialog._on_yes()
+	_check(current.get_item_count("iron_sword") == 1 and current.gold == 0 and mutations == {"inventory": 0, "gold": 0}, "sale of removed slot mutated another item or emitted events")
+	current.add_item(ItemDatabase.get_item("wood"), 2)
+	panel._request_sell_item(0, current.get_item_at(0).item, 2)
+	current.swap_slots(0, 1)
+	mutations["inventory"] = 0
+	ConfirmDialog._on_yes()
+	_check(current.get_item_count("wood") == 2 and current.get_item_count("iron_sword") == 1 and current.gold == 0 and mutations == {"inventory": 0, "gold": 0}, "different-ID replacement sale mutated inventory")
+	panel._request_sell_item(0, second, 1)
+	ConfirmDialog._on_no()
+	_check(current.get_item_at(0).item == second and mutations == {"inventory": 0, "gold": 0}, "sale cancellation mutated inventory")
+	panel._request_sell_item(0, second, 1)
+	var rebind_on_confirm := func() -> void: panel.setup(old)
+	ConfirmDialog.confirmed.connect(rebind_on_confirm, CONNECT_ONE_SHOT)
+	ConfirmDialog._on_yes()
+	_check(old.get_item_at(0).item == first and current.get_item_at(0).item == second and old.gold == 0 and current.gold == 0, "sale validated source before confirmed listeners instead of at execution")
+	panel.setup(current)
+	second.sell_price = 999999
+	var observed := {"final": false}
+	var catalog_price := ItemDatabase.get_item(second.id).sell_price
+	current.gold_changed.connect(func(amount: int) -> void:
+		observed["final"] = amount == catalog_price and current.get_item_at(0).item == null
+	)
+	panel._request_sell_item(0, second, 1)
+	ConfirmDialog._on_yes()
+	_check(current.get_item_count("iron_sword") == 0 and current.get_item_count("wood") == 2 and current.gold == catalog_price, "matching sale did not sell exactly the requested item at catalog price")
+	_check(mutations == {"inventory": 1, "gold": 1} and bool(observed["final"]), "matching sale signal count or final transaction state drifted")
+	panel.queue_free()
+
+
 func _test_equipment_transactions() -> void:
 	var inventory := InventoryData.new()
 	inventory.add_item(ItemDatabase.get_item("fire_blade"), 1)
@@ -1069,6 +1146,133 @@ func _assert_recipe_registration_rejected(recipe: CraftingRecipe, field_descript
 		RecipeDatabase.recipes.erase(recipe.id)
 
 
+func _test_augment_repeated_opening() -> void:
+	var panel: InventoryPanel = preload("res://sense/ui/inventory/inventory_panel.tscn").instantiate()
+	add_child(panel)
+	var inventory := InventoryData.new()
+	inventory.add_item(ItemDatabase.get_item_copy("fire_blade"), 1)
+	inventory.equip_item(0)
+	inventory.add_item(ItemDatabase.get_item("flame_augment_t1"), 1)
+	panel.setup(inventory)
+	panel._open_augment_panel("weapon")
+	var retiring: AugmentPanel = panel.get_node("AugmentPanel")
+	var closes := {"value": 0}
+	retiring.panel_closed.connect(func() -> void: closes["value"] += 1)
+	panel._open_augment_panel("weapon")
+	var replacement: AugmentPanel = panel.get_node("AugmentPanel")
+	_check(replacement != retiring and not replacement.is_queued_for_deletion() and replacement.inventory == inventory, "repeated augment opening lost canonical live child ownership")
+	_check(retiring.inventory == null and retiring.get_parent() == null and retiring.is_queued_for_deletion() and int(closes["value"]) == 1, "repeated augment opening did not clear/detach/close prior child once")
+	retiring._on_augment_clicked(0)
+	_check(inventory.get_item_count("flame_augment_t1") == 1, "retiring repeated-open child could consume an augment")
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(not is_instance_valid(retiring) and panel.get_node_or_null("AugmentPanel") == replacement, "repeated opening did not retain canonical replacement after deletion frame")
+	var children := 0
+	for child in panel.get_children():
+		if child is AugmentPanel:
+			children += 1
+	_check(children == 1, "repeated augment opening left multiple live children")
+	replacement._on_augment_clicked(0)
+	_check(inventory.get_item_count("flame_augment_t1") == 0 and inventory.get_equipped("weapon").applied_augments == ["flame_augment_t1"], "canonical repeated-open replacement could not apply current augment")
+	panel.setup(InventoryData.new())
+	await get_tree().process_frame
+	_check(not is_instance_valid(replacement) and panel.get_node_or_null("AugmentPanel") == null, "canonical replacement escaped later source-change retirement")
+	panel.queue_free()
+	await get_tree().process_frame
+
+
+func _test_augment_child_source_context() -> void:
+	var panel: InventoryPanel = preload("res://sense/ui/inventory/inventory_panel.tscn").instantiate()
+	add_child(panel)
+	var old := InventoryData.new()
+	var current := InventoryData.new()
+	for inventory: InventoryData in [old, current]:
+		inventory.add_item(ItemDatabase.get_item_copy("fire_blade"), 1)
+		inventory.equip_item(0)
+		inventory.add_item(ItemDatabase.get_item("flame_augment_t1"), 1)
+	panel.setup(old)
+	await panel._open_augment_panel("weapon")
+	var child: AugmentPanel = panel.get_node("AugmentPanel")
+	panel.setup(old)
+	_check(child.visible and child.inventory == old and not child.is_queued_for_deletion(), "same-source parent setup retired valid augment child")
+	var closes := {"value": 0}
+	child.panel_closed.connect(func() -> void: closes["value"] += 1)
+	panel.setup(current)
+	_check(child.inventory == null and not child.visible and child.is_queued_for_deletion(), "parent rebind did not clear/retire old augment child immediately")
+	child._on_augment_clicked(0)
+	_check(old.get_item_count("flame_augment_t1") == 1 and old.get_equipped("weapon").applied_augments.is_empty(), "queued stale child mutated old inventory")
+	_check(int(closes["value"]) == 1, "parent rebind duplicated or missed existing child-close event")
+	await get_tree().process_frame
+	_check(not is_instance_valid(child), "old augment child survived source replacement")
+	await panel._open_augment_panel("weapon")
+	var replacement: AugmentPanel = panel.get_node("AugmentPanel")
+	_check(replacement.inventory == current, "new augment child retained old parent source")
+	replacement._on_augment_clicked(0)
+	_check(current.get_item_count("flame_augment_t1") == 0 and current.get_equipped("weapon").applied_augments == ["flame_augment_t1"], "current augment child did not apply exactly one current item")
+	panel.setup(old)
+	await get_tree().process_frame
+	# Rebind while the opening coroutine is still waiting to position the child.
+	panel._open_augment_panel("weapon")
+	var opening: AugmentPanel = panel.get_node("AugmentPanel")
+	panel.setup(current)
+	_check(opening.inventory == null and opening.is_queued_for_deletion(), "source replacement retained an opening augment child")
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(not is_instance_valid(opening), "opening child survived replacement or stale positioning")
+	panel.queue_free()
+	await get_tree().process_frame
+
+
+func _test_augment_panel_source_lifecycle() -> void:
+	var panel: AugmentPanel = preload("res://sense/ui/augment/AugmentPanel.tscn").instantiate()
+	add_child(panel)
+	var old := InventoryData.new()
+	var current := InventoryData.new()
+	old.add_item(ItemDatabase.get_item_copy("fire_blade"), 1)
+	current.add_item(ItemDatabase.get_item_copy("fire_blade"), 1)
+	old.equip_item(0)
+	current.equip_item(0)
+	var other_events := {"inventory": 0}
+	old.inventory_changed.connect(func() -> void: other_events["inventory"] += 1)
+	panel.setup(old, "weapon")
+	panel.setup(current, "weapon")
+	_check(not old.inventory_changed.is_connected(panel._refresh) and not old.equipment_changed.is_connected(panel._on_equipment_changed), "augment panel retained old source listeners")
+	panel.hide()
+	old.add_item(ItemDatabase.get_item("wood"), 1)
+	old.equipment_changed.emit("weapon")
+	_check(not panel.visible and int(other_events["inventory"]) == 1, "old augment source reopened current panel or unrelated listener was removed")
+	panel.setup(current, "weapon")
+	_check(current.inventory_changed.get_connections().size() == 1 and current.equipment_changed.get_connections().size() == 1, "same-source augment setup duplicated subscriptions")
+	current.inventory_changed.disconnect(panel._refresh)
+	current.equipment_changed.disconnect(panel._on_equipment_changed)
+	panel.setup(current, "weapon")
+	_check(current.inventory_changed.is_connected(panel._refresh) and current.equipment_changed.is_connected(panel._on_equipment_changed), "same-source augment setup did not repair listeners")
+	var previous_item: ItemData = panel.equipment_item
+	current.gold = 1000
+	_check(current.upgrade_equipment("weapon"), "augment lifecycle upgrade fixture failed")
+	_check(panel.equipment_item == current.get_equipped("weapon") and panel.equipment_item != previous_item, "equipment-only upgrade did not refresh augment source item")
+	_check(panel.stats_label.text.contains("ATK: %d" % panel.equipment_item.attack_bonus), "equipment-only update left stale augment stats")
+	panel.hide()
+	current.equipment_changed.emit("helmet")
+	_check(not panel.visible, "unrelated equipment event reopened augment panel")
+	current.add_item(ItemDatabase.get_item("flame_augment_t1"), 1)
+	_check(panel.visible, "current inventory event did not refresh augment panel")
+	panel._on_augment_clicked(0)
+	_check(current.get_equipped("weapon").applied_augments == ["flame_augment_t1"] and panel.equipment_item == current.get_equipped("weapon"), "augment application lost current equipment or state refresh")
+	panel._on_remove_augment(0)
+	_check(current.get_equipped("weapon").applied_augments.is_empty() and current.get_item_count("flame_augment_t1") == 1, "augment removal did not return item")
+	panel.setup(null, "weapon")
+	_check(panel.inventory == null and panel.equipment_item == null and not panel.visible, "null augment setup retained old state")
+	_check(current.inventory_changed.get_connections().is_empty() and current.equipment_changed.get_connections().is_empty(), "null augment setup retained source listeners")
+	current.add_item(ItemDatabase.get_item("stone"), 1)
+	current.equipment_changed.emit("weapon")
+	_check(not panel.visible, "detached augment source reopened cleared panel")
+	panel.setup(null, "weapon")
+	panel.setup(current, "weapon")
+	_check(panel.visible and panel.equipment_item == current.get_equipped("weapon"), "augment panel did not reconnect current source after null")
+	panel.queue_free()
+
+
 func _test_inventory_panel_source_lifecycle() -> void:
 	var panel: InventoryPanel = preload("res://sense/ui/inventory/inventory_panel.tscn").instantiate()
 	add_child(panel)
@@ -1146,6 +1350,68 @@ func _test_crafting_panel_inventory_binding() -> void:
 	_check(not new_inventory.inventory_changed.is_connected(panel._refresh_all), "clearing crafting inventory left its signal connected")
 	_check(panel.player_inventory == null, "clearing crafting inventory retained the old resource")
 	panel.free()
+
+
+func _test_smith_shop_player_source_lifecycle() -> void:
+	_player.remove_from_group("player")
+	var old_inventory := InventoryData.new()
+	old_inventory.gold = 100
+	old_inventory.add_item(ItemDatabase.get_item("fire_shard"), 2)
+	var old_player := LifecycleStubPlayer.new(old_inventory)
+	add_child(old_player)
+
+	var popup_scene: PackedScene = load("res://sense/entities/npcs/blacksmith/smith_shop_popup.tscn")
+	var popup := popup_scene.instantiate() as SmithShopPopup
+	add_child(popup)
+	await get_tree().process_frame
+	_check(popup.gold_label.text == "100 G", "smith popup did not read gold from its current player")
+	popup._setup_crafting_view()
+	var embedded := popup.inventory_container.get_child(0) as EmbeddedInventoryPanel
+	_check(popup.crafting_panel.player_inventory == old_inventory, "smith crafting view did not bind its current player")
+	_check(embedded.inventory_data == old_inventory, "smith embedded inventory did not bind its current player")
+	_check(embedded.inventory_slots[0].get_node("Icon").texture != null, "smith embedded inventory missed its initial item")
+	_check(old_inventory.inventory_changed.get_connections().size() == 2, "smith crafting views duplicated or missed their initial subscriptions")
+
+	old_player.queue_free()
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(popup.crafting_panel.player_inventory == null, "smith crafting view retained a removed player's inventory")
+	_check(embedded.inventory_data == null, "smith embedded inventory retained a removed player's inventory")
+	_check(embedded.inventory_slots[0].get_node("Icon").texture == null, "smith embedded inventory showed a stale item without a player")
+	_check(popup.gold_label.text == "0 G", "smith popup did not clear gold after its player exited")
+	_check(not old_inventory.gold_changed.is_connected(popup._on_gold_changed), "smith popup stayed connected to retired gold")
+	_check(old_inventory.inventory_changed.get_connections().is_empty(), "smith crafting views stayed connected to retired inventory")
+	old_inventory.gold = 25
+	_check(popup.gold_label.text == "0 G", "retired inventory changed smith popup gold")
+
+	var current_inventory := InventoryData.new()
+	current_inventory.gold = 250
+	var current_player := LifecycleStubPlayer.new(current_inventory)
+	add_child(current_player)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(popup.gold_label.text == "250 G", "smith popup did not bind gold after a replacement player entered")
+	_check(popup.crafting_panel.player_inventory == current_inventory, "smith crafting view did not rebind after player replacement")
+	_check(embedded.inventory_data == current_inventory, "smith embedded inventory did not rebind after player replacement")
+	_check(current_inventory.gold_changed.get_connections().size() == 1, "smith popup duplicated its gold listener after replacement")
+	_check(current_inventory.inventory_changed.get_connections().size() == 2, "smith crafting views duplicated or missed replacement subscriptions")
+	current_inventory.gold = 275
+	_check(popup.gold_label.text == "275 G", "current inventory changes did not refresh smith popup gold")
+	current_inventory.add_item(ItemDatabase.get_item("iron_ore"), 3)
+	_check(embedded.inventory_slots[0].get_node("Icon").texture != null, "replacement inventory did not refresh the embedded display")
+	old_inventory.gold = 5
+	_check(popup.gold_label.text == "275 G", "retired inventory overwrote replacement player's gold")
+
+	popup._switch_main_tab("CRAFTING")
+	popup._switch_main_tab("BUY_SELL")
+	popup._switch_main_tab("CRAFTING")
+	_check(current_inventory.gold_changed.get_connections().size() == 1, "repeated smith tab changes duplicated gold listeners")
+	_check(current_inventory.inventory_changed.get_connections().size() == 2, "repeated smith tab changes duplicated crafting listeners")
+
+	popup.hide_popup()
+	current_player.queue_free()
+	_player.add_to_group("player")
+	await get_tree().process_frame
 
 
 func _hotbar_for_inventory(inventory: InventoryData) -> Hotbar:

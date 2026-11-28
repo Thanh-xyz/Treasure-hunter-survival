@@ -17,6 +17,13 @@ description: Continue art work on Emberfield using the existing workflow skills,
   `/home/thanh/Documents/1.Projects/assets-ths` cho công việc art của dự án.
   Áp dụng cách nhập asset, provenance và phạm vi sử dụng của `cook-art`
   và quy định dự án; giữ thư mục nguồn chỉ đọc.
+- Nguồn thiết kế ưu tiên do người dùng đã phân nhóm:
+  `/home/thanh/Documents/1.Projects/emberfield/assets/treasure_hunter`.
+  Đọc `docs/architecture/treasure-hunter-asset-library.md` để tra nhóm và các
+  file đã đối chiếu hash. Giữ thư mục trong checkout chính chỉ đọc, vẫn làm
+  trong art worktree. Dùng lại asset/ID đã import; chỉ lấy file thiếu đã xác minh.
+  Chỉ quay về assets-ths thô khi thiếu file hoặc cần metadata nguồn. Tự áp dụng
+  quy tắc này ở các phiên sau; không đổi phạm vi provenance/local_only.
 - Theo xác nhận ngày 2026-11-28, ưu tiên sprite, icon, khung, panel và font
   có sẵn trong dự án hoặc bộ asset được phép; không vẽ bản gần giống khi đã
   có asset phù hợp. Ảnh chụp chỉ dùng đối chiếu vị trí, kích thước, khoảng cách

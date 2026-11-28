@@ -56,6 +56,7 @@ func _ready() -> void:
 	_test_quest_reward_resolver()
 	_test_reference_equipment_catalog()
 	_test_crafting_transaction()
+	_test_crafting_event_context()
 	_test_quest305_claim_transaction()
 	_test_quest_claim_transaction()
 	_test_daily_claim_recovery()
@@ -1741,6 +1742,56 @@ func _test_crafting_transaction() -> void:
 	_check(panel._execute_craft(), "craft failed after freeing a slot")
 	_check(inventory.get_item_count("flame_augment_t1") == 1, "craft did not add its output")
 	panel.free()
+
+
+func _test_crafting_event_context() -> void:
+	for observer: String in ["inventory", "local", "failure"]:
+		var inventory := _full_inventory_with_craft_materials() if observer == "failure" else InventoryData.new()
+		if observer != "failure":
+			inventory.add_item(ItemDatabase.get_item("fire_shard"), 3)
+			inventory.add_item(ItemDatabase.get_item("iron_ore"), 2)
+		var panel := CraftingPanel.new()
+		panel.player_inventory = inventory
+		panel.selected_recipe = RecipeDatabase.get_recipe("flame_augment")
+		panel.selected_tier = 1
+		var local_events: Array[String] = []
+		var global_events: Array = []
+		var order: Array[String] = []
+		var on_inventory_changed := func() -> void:
+			order.append("inventory")
+			if observer == "inventory":
+				panel.selected_recipe = RecipeDatabase.get_recipe("frost_augment")
+				panel.selected_tier = 2
+		var on_local_crafted := func(item_id: String) -> void:
+			local_events.append(item_id)
+			order.append("local")
+			if observer == "local":
+				panel.selected_recipe = null
+				panel.selected_tier = 3
+		var on_global_crafted := func(recipe_id: String, tier: int) -> void:
+			global_events.append([recipe_id, tier])
+			order.append("global")
+		inventory.inventory_changed.connect(on_inventory_changed)
+		panel.item_crafted.connect(on_local_crafted)
+		GameEvent.item_crafted.connect(on_global_crafted)
+
+		var succeeded := panel._execute_craft()
+		if observer == "failure":
+			_check(not succeeded and local_events.is_empty() and global_events.is_empty() and order.is_empty(), "failed craft emitted a success or inventory event")
+			_check(inventory.get_item_count("fire_shard") == 4 and inventory.get_item_count("iron_ore") == 3, "failed event-context craft consumed ingredients")
+		else:
+			_check(succeeded and inventory.get_item_count("flame_augment_t1") == 1, observer + " observer changed completed craft output")
+			_check(inventory.get_item_count("fire_shard") == 0 and inventory.get_item_count("iron_ore") == 0, observer + " observer changed completed craft cost")
+			_check(local_events == ["flame_augment_t1"] and global_events == [["flame_augment", 1]], observer + " observer changed success event identity or count")
+			_check(order == ["inventory", "local", "global"], observer + " observer changed existing craft notification order")
+			if observer == "inventory":
+				_check(panel.selected_recipe == RecipeDatabase.get_recipe("frost_augment") and panel.selected_tier == 2, "craft overwrote observer's new recipe selection")
+			else:
+				_check(panel.selected_recipe == null and panel.selected_tier == 3, "craft overwrote observer's cleared recipe selection")
+
+		GameEvent.item_crafted.disconnect(on_global_crafted)
+		inventory.inventory_changed.disconnect(on_inventory_changed)
+		panel.free()
 
 
 func _test_quest305_claim_transaction() -> void:

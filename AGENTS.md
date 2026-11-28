@@ -70,6 +70,20 @@ Every visual feature follows:
 
 Do not claim pixel parity without comparison evidence.
 
+### Art execution preference — owner confirmation 2026-11-28
+
+- Build art/UI from matching assets already in the project or the authorized
+  supplied asset library. Reuse the actual sprites, icons, frames, panels and
+  fonts instead of drawing approximate replacements when those assets exist.
+- Use reference screenshots to verify placement, dimensions, spacing and visual
+  states. Screenshots guide layout; they are not replacement artwork.
+- Reuse existing verified captures and metadata when sufficient. Capture again
+  only to resolve a specific missing layout/state fact or validate a change;
+  do not revisit completed screens such as login without a relevant defect.
+- Resume the unfinished art item from status/handoff and continue through the
+  permitted stages. Apply this preference automatically in later art sessions,
+  preserving provenance, ownership and approval gates.
+
 ## Implementation Boundaries
 
 - Keep gameplay IDs stable unless an approved migration covers saves, quests,

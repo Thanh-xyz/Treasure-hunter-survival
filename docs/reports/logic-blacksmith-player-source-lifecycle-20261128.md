@@ -1,7 +1,7 @@
 # Blacksmith Player Source Lifecycle
 
-Date: 2026-11-28  
-Stage: REVIEW complete; PR blocked on integration-target confirmation  
+Date: 2026-11-28
+Stage: REVIEW complete; PR ready after target reconciliation
 Branch: `fix/th-logic-blacksmith-player-lifecycle`
 
 ## Problem and evidence
@@ -94,3 +94,14 @@ subsequent screenshot command found no device and produced no valid capture;
 no new runtime reference, physical-input or visual-parity result is claimed.
 Agent A has active BackSlot presentation changes in its separate art worktree;
 these and its stat-cell changes are disjoint and untouched.
+
+## Publication-target reconciliation
+
+The earlier provisional target block is resolved by the existing recorded
+`develop` PR/INTEGRATION approval and verified current remote/PR history.
+Reconciliation is recorded in Agent B-owned status/handoff and
+`/tmp/th-logic-loop-20261128/target-reconciliation.json`; no new target strategy
+or shared-contract change is introduced. Continue PR/INTEGRATION into develop;
+MAIN remains excluded. Pre-publication full-branch whitespace validation caught
+Markdown hard-break trailing spaces in this report; these are removed in a
+documentation-only follow-up, with tested gameplay code unchanged.

@@ -11,6 +11,17 @@ class StubPlayer:
 		return inventory
 
 
+class LifecycleStubPlayer:
+	extends Node
+	var inventory: InventoryData
+	func _init(source: InventoryData) -> void:
+		inventory = source
+	func _ready() -> void:
+		add_to_group("player")
+	func get_inventory() -> InventoryData:
+		return inventory
+
+
 func _ready() -> void:
 	SaveService.SAVE_PATH = "user://saves/inventory_transaction_profile.json"
 	SaveService.enabled = true
@@ -37,6 +48,7 @@ func _ready() -> void:
 	_test_inventory_removal_invariants()
 	_test_recipe_catalog_validation()
 	_test_crafting_panel_inventory_binding()
+	await _test_smith_shop_player_source_lifecycle()
 	_test_inventory_panel_source_lifecycle()
 	_test_augment_panel_source_lifecycle()
 	await _test_augment_child_source_context()
@@ -1339,6 +1351,68 @@ func _test_crafting_panel_inventory_binding() -> void:
 	_check(not new_inventory.inventory_changed.is_connected(panel._refresh_all), "clearing crafting inventory left its signal connected")
 	_check(panel.player_inventory == null, "clearing crafting inventory retained the old resource")
 	panel.free()
+
+
+func _test_smith_shop_player_source_lifecycle() -> void:
+	_player.remove_from_group("player")
+	var old_inventory := InventoryData.new()
+	old_inventory.gold = 100
+	old_inventory.add_item(ItemDatabase.get_item("fire_shard"), 2)
+	var old_player := LifecycleStubPlayer.new(old_inventory)
+	add_child(old_player)
+
+	var popup_scene: PackedScene = load("res://sense/entities/npcs/blacksmith/smith_shop_popup.tscn")
+	var popup := popup_scene.instantiate() as SmithShopPopup
+	add_child(popup)
+	await get_tree().process_frame
+	_check(popup.gold_label.text == "100 G", "smith popup did not read gold from its current player")
+	popup._setup_crafting_view()
+	var embedded := popup.inventory_container.get_child(0) as EmbeddedInventoryPanel
+	_check(popup.crafting_panel.player_inventory == old_inventory, "smith crafting view did not bind its current player")
+	_check(embedded.inventory_data == old_inventory, "smith embedded inventory did not bind its current player")
+	_check(embedded.inventory_slots[0].get_node("Icon").texture != null, "smith embedded inventory missed its initial item")
+	_check(old_inventory.inventory_changed.get_connections().size() == 2, "smith crafting views duplicated or missed their initial subscriptions")
+
+	old_player.queue_free()
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(popup.crafting_panel.player_inventory == null, "smith crafting view retained a removed player's inventory")
+	_check(embedded.inventory_data == null, "smith embedded inventory retained a removed player's inventory")
+	_check(embedded.inventory_slots[0].get_node("Icon").texture == null, "smith embedded inventory showed a stale item without a player")
+	_check(popup.gold_label.text == "0 G", "smith popup did not clear gold after its player exited")
+	_check(not old_inventory.gold_changed.is_connected(popup._on_gold_changed), "smith popup stayed connected to retired gold")
+	_check(old_inventory.inventory_changed.get_connections().is_empty(), "smith crafting views stayed connected to retired inventory")
+	old_inventory.gold = 25
+	_check(popup.gold_label.text == "0 G", "retired inventory changed smith popup gold")
+
+	var current_inventory := InventoryData.new()
+	current_inventory.gold = 250
+	var current_player := LifecycleStubPlayer.new(current_inventory)
+	add_child(current_player)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check(popup.gold_label.text == "250 G", "smith popup did not bind gold after a replacement player entered")
+	_check(popup.crafting_panel.player_inventory == current_inventory, "smith crafting view did not rebind after player replacement")
+	_check(embedded.inventory_data == current_inventory, "smith embedded inventory did not rebind after player replacement")
+	_check(current_inventory.gold_changed.get_connections().size() == 1, "smith popup duplicated its gold listener after replacement")
+	_check(current_inventory.inventory_changed.get_connections().size() == 2, "smith crafting views duplicated or missed replacement subscriptions")
+	current_inventory.gold = 275
+	_check(popup.gold_label.text == "275 G", "current inventory changes did not refresh smith popup gold")
+	current_inventory.add_item(ItemDatabase.get_item("iron_ore"), 3)
+	_check(embedded.inventory_slots[0].get_node("Icon").texture != null, "replacement inventory did not refresh the embedded display")
+	old_inventory.gold = 5
+	_check(popup.gold_label.text == "275 G", "retired inventory overwrote replacement player's gold")
+
+	popup._switch_main_tab("CRAFTING")
+	popup._switch_main_tab("BUY_SELL")
+	popup._switch_main_tab("CRAFTING")
+	_check(current_inventory.gold_changed.get_connections().size() == 1, "repeated smith tab changes duplicated gold listeners")
+	_check(current_inventory.inventory_changed.get_connections().size() == 2, "repeated smith tab changes duplicated crafting listeners")
+
+	popup.hide_popup()
+	current_player.queue_free()
+	_player.add_to_group("player")
+	await get_tree().process_frame
 
 
 func _hotbar_for_inventory(inventory: InventoryData) -> Hotbar:

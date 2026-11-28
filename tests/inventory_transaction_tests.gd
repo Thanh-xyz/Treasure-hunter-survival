@@ -48,6 +48,7 @@ func _ready() -> void:
 	_test_hud_hotbar_source_lifecycle()
 	_test_hud_stats_source_lifecycle()
 	_test_hud_buff_source_lifecycle()
+	_test_buff_expiry_context()
 	_test_reward_box_resolver()
 	_test_reward_box_checkbox_resolver()
 	_test_reward_box_catalog()
@@ -1533,6 +1534,62 @@ func _test_hotbar_source_lifecycle() -> void:
 	hotbar.free()
 	old_skills.free()
 	new_skills.free()
+
+
+func _test_buff_expiry_context() -> void:
+	for mode: String in ["refresh", "replace", "permanent", "normal"]:
+		var buffs := BuffComponent.new()
+		var first := ItemDatabase.get_item_copy("vitality_tonic_t1")
+		var second := ItemDatabase.get_item_copy("speed_elixir_t1")
+		first.buff_duration = 1.0
+		second.buff_duration = 1.0
+		var permanent := ItemData.new()
+		permanent.id = "expiry_permanent_control"
+		permanent.buff_duration = -1.0
+		permanent.attack_bonus = 7
+		buffs.apply_buff(first)
+		buffs.apply_buff(second)
+		buffs.apply_buff(permanent)
+		var local_expired: Array[String] = []
+		var global_expired: Array[String] = []
+		var changes := {"count": 0}
+		var on_local_expired := func(buff_id: String) -> void:
+			local_expired.append(buff_id)
+			if buff_id == first.id and mode != "normal":
+				if mode == "replace":
+					buffs.remove_buff(second.id)
+				if mode == "permanent":
+					second.buff_duration = -1.0
+				buffs.apply_buff(second)
+		var on_global_expired := func(buff_id: String) -> void:
+			global_expired.append(buff_id)
+		buffs.buff_expired.connect(on_local_expired)
+		buffs.buffs_changed.connect(func() -> void: changes["count"] += 1)
+		GameEvent.buff_expired.connect(on_global_expired)
+
+		buffs._process(1.1)
+		var expected_second_expiries := 1 if mode in ["replace", "normal"] else 0
+		_check(local_expired.count(first.id) == 1 and global_expired.count(first.id) == 1, mode + " first buff expiry count changed")
+		_check(local_expired.count(second.id) == expected_second_expiries and global_expired.count(second.id) == expected_second_expiries, mode + " stale pending expiry removed a current buff or duplicated an event")
+		_check(local_expired.size() == 1 + expected_second_expiries and global_expired.size() == 1 + expected_second_expiries, mode + " expired an unrelated buff")
+		var expected_changes := 3 if mode == "replace" else (1 if mode == "normal" else 2)
+		_check(int(changes["count"]) == expected_changes, mode + " changed aggregate buff notification count")
+		_check(buffs.get_total_buff_health() == 0 and buffs.get_total_buff_attack() == 7, mode + " changed expired/permanent buff stat aggregation")
+		_check(is_equal_approx(buffs.get_total_buff_speed(), 0.0 if mode == "normal" else 20.0), mode + " removed fresh buff stats")
+		_check(buffs.active_buffs.size() == (1 if mode == "normal" else 2), mode + " retained the wrong number of buffs")
+		var kept: Dictionary = {}
+		for buff: Dictionary in buffs.active_buffs:
+			if buff.get("id", "") == second.id:
+				kept = buff
+		if mode != "normal":
+			_check(not kept.is_empty() and is_equal_approx(float(kept.get("remaining_time", 0.0)), -1.0 if mode == "permanent" else 1.0), mode + " lost refreshed buff duration")
+		buffs._process(0.25)
+		if mode != "normal":
+			_check(not kept.is_empty() and is_equal_approx(float(kept.get("remaining_time", 0.0)), -1.0 if mode == "permanent" else 0.75), mode + " did not tick the refreshed buff exactly once next frame")
+		_check(local_expired.size() == 1 + expected_second_expiries and global_expired.size() == 1 + expected_second_expiries, mode + " emitted another expiry on the next tick")
+
+		GameEvent.buff_expired.disconnect(on_global_expired)
+		buffs.free()
 
 
 func _test_hud_buff_source_lifecycle() -> void:

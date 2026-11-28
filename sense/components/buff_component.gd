@@ -40,7 +40,7 @@ var active_buffs: Array[Dictionary] = []
 
 
 func _process(delta: float) -> void:
-	var expired_ids: Array[String] = []
+	var expired_buffs: Array[Dictionary] = []
 
 	for buff: Dictionary in active_buffs:
 		var remaining: float = buff.get("remaining_time", -1.0)
@@ -48,11 +48,12 @@ func _process(delta: float) -> void:
 			continue  # Permanent buff (from augment), skip tick
 		buff["remaining_time"] = remaining - delta
 		if buff["remaining_time"] <= 0.0:
-			expired_ids.append(buff.get("id", ""))
+			expired_buffs.append({"entry": buff, "remaining_time": buff["remaining_time"]})
 
-	if expired_ids.size() > 0:
-		for buff_id: String in expired_ids:
-			_remove_buff_internal(buff_id)
+	if expired_buffs.size() > 0:
+		for pending_expiry: Dictionary in expired_buffs:
+			var buff: Dictionary = pending_expiry["entry"]
+			_remove_buff_internal(buff.get("id", ""), pending_expiry)
 		buffs_changed.emit()
 
 
@@ -149,9 +150,13 @@ func get_active_passive_effects() -> Array[Dictionary]:
 	return effects
 
 
-func _remove_buff_internal(buff_id: String) -> void:
+func _remove_buff_internal(buff_id: String, pending_expiry: Dictionary = {}) -> void:
 	for i: int in range(active_buffs.size() - 1, -1, -1):
 		if active_buffs[i].get("id", "") == buff_id:
+			# An earlier expiry observer may refresh or replace this pending buff.
+			if not pending_expiry.is_empty():
+				if not is_same(active_buffs[i], pending_expiry["entry"]) or active_buffs[i].get("remaining_time") != pending_expiry["remaining_time"]:
+					return
 			active_buffs.remove_at(i)
 			buff_expired.emit(buff_id)
 			GameEvent.buff_expired.emit(buff_id)

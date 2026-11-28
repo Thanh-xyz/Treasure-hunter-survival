@@ -84,6 +84,19 @@ Do not claim pixel parity without comparison evidence.
   permitted stages. Apply this preference automatically in later art sessions,
   preserving provenance, ownership and approval gates.
 
+### Grouped asset library — owner confirmation 2026-11-28
+
+- First look for design assets in the user's grouped library at
+  `/home/thanh/Documents/1.Projects/emberfield/assets/treasure_hunter`.
+  Its group index and verified lookups are in
+  `docs/architecture/treasure-hunter-asset-library.md`.
+- Treat that main-checkout folder as read-only source material. Stay in the
+  assigned Agent A art worktree; do not edit or reorganize the main checkout.
+- Reuse matching worktree assets/IDs when already imported; selectively import
+  verified missing files only. Consult raw assets-ths for missing assets or
+  source metadata, preserving provenance, alpha, dimensions and local_only scope.
+- Later sessions apply this source preference automatically when designing art.
+
 ## Implementation Boundaries
 
 - Keep gameplay IDs stable unless an approved migration covers saves, quests,

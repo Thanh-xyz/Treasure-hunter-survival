@@ -3,6 +3,61 @@
 Date: 2026-11-04
 Status: startup/auth presentation integrated; broader asset registry remains proposed.
 
+## 2026-11-28 Stat-cell PR target reconciled
+
+- Durable existing approval plus current GitHub refs/PR history confirm
+  `develop` as the recreation integration target. Agent B documented the
+  reconciliation in its owned status/handoff; Agent A verified the evidence.
+- This supersedes the provisional missing-target blocks below. Resume the
+  already reviewed stat-cell feature with base synchronization and validation.
+  BackSlot production remains separately gated; main remains excluded.
+
+## 2026-11-27 Equipment Detail Stat Cells REVIEW
+
+- The two-column, flat `#322F3C` stat cells are implemented and pass the
+  equipment detail render/action suite on Godot 4.6 at 360x800, including
+  two-stat, four-stat, and empty states.
+- Baseline-to-updated pixel changes are confined to the stats region. No item,
+  gameplay, inventory, save, signal, or LAN contract changed; Agent B requires
+  no implementation or validation work.
+- The direct capture crop and doubled local render crop were inspected. The
+  existing global modal position differs and full-screen parity is not claimed.
+- The empty-stat label is visually legible within the existing stats area.
+- REVIEW found no defect or Agent B dependency. `origin/develop` has no newer
+  commits touching the equipment panel or render harness.
+- Local PR readiness is blocked: the shared coordination register has no
+  confirmed remote integration target, and the feature branch is 16 commits
+  behind `origin/develop`. Hold publication and synchronization until that
+  target is established.
+
+## 2026-11-27 — Art loop checkpoint
+
+- Cinderwild equipment detail PR #153 is integrated and verified on
+  `feature/p0-8-save-v6`; see the Agent A status and preview report.
+- Equipment stat cells are REVIEW complete, but PR is blocked by the missing
+  integration target; the feature branch is now 16 commits behind
+  `origin/develop`. Do not publish or synchronize until the target is confirmed.
+- The BackSlot/Card161/Card162 scout remains blocked by the unresolved shared
+  icon/slot contract. The reference device currently reports `unauthorized`, so
+  new runtime screenshots cannot be collected in this turn. No gameplay or art
+  contract is proposed here.
+- No independent implementation task is ready. Resume after the stat-cell
+  integration target is confirmed or the BackSlot contract/device evidence gate
+  is resolved.
+
+## 2026-11-21 Equipment Detail Stat Cells PLAN
+
+- Direct source capture `inventory-pants-detail.png` shows two item-detail stat
+  cells with flat fill `#322F3C`; scene inventory confirms the shared item-detail
+  `StatPanel` uses a grid of `StatUI` image/button cells with icon/text children.
+- PLAN selects a two-column presentation grid with square, borderless `#322F3C`
+  cells. Existing stat values, icons, actions, save/network behavior, and
+  inventory authority remain unchanged.
+- No Agent B adaptation or gameplay contract change is requested. Existing
+  stat values, item actions, and inventory authority remain outside this art
+  feature.
+- COOK next; see `docs/reports/equipment-detail-stat-cells-art.md`.
+
 ## 2026-11-17 Equipment red Sell artwork — REVIEW complete
 
 - Exact local_only ui.reference.button.red (32x32 Button_Red source) supplies

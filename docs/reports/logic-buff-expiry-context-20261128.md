@@ -1,7 +1,7 @@
 # Preserve refreshed buffs during expiry callbacks
 
 Date: 2026-11-28
-Stage: REVIEW complete; PR blocked
+Stage: synchronized TEST/REVIEW complete; PR ready
 Branch: `fix/th-logic-buff-expiry-context`
 Base: `origin/develop@5c7ffed083d48ab6b7a3ca494b38490a4478d381`
 
@@ -50,10 +50,11 @@ XDG_DATA_HOME. Full logs/exit-code summary:
 shutdown-resource warnings remain. `git diff --check` passes. No renderer, LAN,
 physical-device or source-parity validation claimed. ADB is disconnected.
 
-## Publication
+## Initial publication gate
 
-Push/PR/integration remain blocked on the unreconciled shared integration-target
-record. MAIN excluded. Rollback this isolated feature; no migration required.
+Publication was initially held by the stale integration-target record. The
+existing approved develop strategy is now recovered and verified, as recorded
+below and in Agent B-owned handoff. MAIN excluded; rollback needs no migration.
 
 ## REVIEW closeout
 
@@ -64,4 +65,26 @@ notification behavior remain covered by passing new controls and Legacy tests.
 New regression covers refresh, replacement, permanence and subsequent ticking
 without changing source data. Agent A diffs/handoff were rechecked, disjoint.
 This is not an independent-agent review. Local checkpoint is ready; publication
-and integration remain pending at the shared gate above.
+and integration were then held by the initial gate, now reconciled below.
+
+## Existing target resolved; synchronized validation
+
+Recovered standing develop approval and current remote evidence resolve the
+initial provisional target block; Agent B-owned status/handoff records the
+reconciliation. PR165 blacksmith and PR166 craft-event are now integrated.
+This branch merged that develop base without conflicts or scope expansion.
+Run fresh combined import/gameplay tests before PR, including all three new
+regressions. Owner/Agent A work remains untouched; MAIN stays excluded.
+
+On synchronized runtime commit `6cc7477776ab9f396250997bf3e3cf1b1941ac88`, all combined gates pass:
+Godot4.6 import, InventoryTransaction (blacksmith, craft-event and buff-expiry
+regressions), Survival and Legacy1–7+embedded Survival all exit0; suites
+ALL PASSED with no script/parse/compile errors. Receipts:
+`/tmp/th-logic-loop-20261128/buff-combined/`. Expected fixture/shutdown warnings
+remain. Only report metadata changes after this runtime validation. Refresh
+full synchronized-delta review before PR; no renderer/LAN/device/parity claim.
+
+The full synchronized three-file delta was reviewed with no high/medium
+finding, ownership conflict or unrelated change. The automatic test-file merge
+preserves blacksmith and craft-event regressions; combined suites pass. Only
+report metadata changes after the runtime validation above; PR is ready.

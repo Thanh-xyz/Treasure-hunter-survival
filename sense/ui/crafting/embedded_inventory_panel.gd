@@ -103,24 +103,25 @@ func _create_slot(_index: int) -> Panel:
 
 ## Set inventory data and refresh display
 func set_inventory_data(inv_data: InventoryData) -> void:
-	if inventory_data and inventory_data.inventory_changed.is_connected(_refresh_display):
+	if inventory_data != inv_data and inventory_data and inventory_data.inventory_changed.is_connected(_refresh_display):
 		inventory_data.inventory_changed.disconnect(_refresh_display)
 	
 	inventory_data = inv_data
 	
-	if inventory_data:
+	if inventory_data and not inventory_data.inventory_changed.is_connected(_refresh_display):
 		inventory_data.inventory_changed.connect(_refresh_display)
-		_refresh_display()
+	_refresh_display()
 
 ## Refresh the inventory display
 func _refresh_display() -> void:
-	if not inventory_data:
-		return
-	
 	for i in range(inventory_slots.size()):
 		var slot := inventory_slots[i]
 		var icon_rect: TextureRect = slot.get_node("Icon")
 		var qty_label: Label = slot.get_node("Quantity")
+		if not inventory_data:
+			icon_rect.texture = null
+			qty_label.visible = false
+			continue
 		
 		if i < inventory_data.inventory_slots.size():
 			var inv_slot := inventory_data.inventory_slots[i]

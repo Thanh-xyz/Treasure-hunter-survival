@@ -88,3 +88,23 @@ The full synchronized three-file delta was reviewed with no high/medium
 finding, ownership conflict or unrelated change. The automatic test-file merge
 preserves blacksmith and craft-event regressions; combined suites pass. Only
 report metadata changes after the runtime validation above; PR is ready.
+
+## Concurrent PR168 base adaptation
+
+PR167 premerge first returned transient UNKNOWN, then CLEAN; the independent
+live-base guard found Agent A stat-cell PR168 had advanced develop to
+5d3f977d1f86e3622fb3bad54dcc08889ec6566c. No merge request was sent.
+Its five-file art-owned delta/history/handoff was inspected and is disjoint.
+This branch merged that approved base without conflicts; buff feature delta
+remains exactly three files. Validate this new combined runtime before updating
+the existing PR167. This is continuation of INTEGRATION after a base advance,
+not a restart of completed feature stages. MAIN remains excluded.
+
+Final combined runtime validation `50ad642c154df26626e09deaad71613ca16a2fea` includes approved Agent A PR168
+base `5d3f977d1f86e3622fb3bad54dcc08889ec6566c` and all three logic fixes. Import, InventoryTransaction, Survival,
+Legacy1–7+embedded Survival all exit0/ALL PASSED, no script/parse/compile errors;
+logs `/tmp/th-logic-loop-20261128/buff-final-base/`. The runtime/test feature
+delta is byte-identical to the previously reviewed delta; only base/art and
+this report changed. Adaptation review and whitespace check pass. Update the
+existing PR167 and verify live base/head before merge. No renderer/LAN/device
+or source-parity claim. MAIN remains excluded.

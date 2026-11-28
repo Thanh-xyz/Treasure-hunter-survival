@@ -10,6 +10,7 @@ signal item_used(result: Dictionary)
 const GRID_COLUMNS := 8
 const INVENTORY_SIZE := 32
 const EQUIPMENT_DETAIL_SCENE := preload("res://sense/ui/inventory/EquipmentDetailPanel.tscn")
+const NAVIGATION_BACK := preload("res://assets/treasure_hunter/ui/reference/button_back.png")
 
 ## Tab filter types
 enum TabFilter { ALL, EQUIP, MATERIAL }
@@ -83,15 +84,18 @@ func _setup_equipment_detail_panel() -> void:
 
 func _add_touch_close_button() -> void:
 	var close_button := Button.new()
-	close_button.text = "X"
+	close_button.name = "InventoryBackButton"
 	close_button.focus_mode = Control.FOCUS_NONE
-	close_button.anchor_left = 1.0
-	close_button.anchor_right = 1.0
-	close_button.offset_left = -76
-	close_button.offset_right = -16
-	close_button.offset_top = 16
-	close_button.offset_bottom = 72
-	close_button.add_theme_font_size_override("font_size", 26)
+	close_button.position = Vector2(38, 44)
+	close_button.size = Vector2(64, 64)
+	var style := StyleBoxTexture.new()
+	style.texture = NAVIGATION_BACK
+	style.texture_margin_left = 12
+	style.texture_margin_top = 12
+	style.texture_margin_right = 12
+	style.texture_margin_bottom = 12
+	for state in ["normal", "hover", "pressed", "hover_pressed"]:
+		close_button.add_theme_stylebox_override(state, style)
 	close_button.pressed.connect(close_inventory)
 	add_child(close_button)
 

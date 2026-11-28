@@ -556,12 +556,15 @@ func _execute_craft() -> bool:
 	if result_item == null or result_qty <= 0:
 		return false
 	var additions: Array[Dictionary] = [{"item": result_item, "quantity": result_qty}]
+	# Transaction and local success observers can change the current selection.
+	var crafted_recipe_id := selected_recipe.id
+	var crafted_tier := selected_tier
 	if not player_inventory.transact_items(removals, additions):
 		GameEvent.toast.emit("Inventory full", Color(1.0, 0.55, 0.45))
 		return false
 
 	item_crafted.emit(result_id)
-	GameEvent.item_crafted.emit(selected_recipe.id, selected_tier)
+	GameEvent.item_crafted.emit(crafted_recipe_id, crafted_tier)
 	_refresh_all()
 	return true
 

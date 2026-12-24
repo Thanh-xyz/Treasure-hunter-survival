@@ -1,0 +1,49 @@
+{
+  "task_id": "T044",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "review",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "partial",
+  "summary_vi": "Đã audit develop 2e785386: gate 35/35, 0 SCRIPT ERROR/Parse Error; SAVE/PROTOCOL đều v8. Đủ load/query/test cho 25 dataset gameplay; file thứ 26 là manifest. Có 16 pure systems + Audio Node, không phải 17 pure services. Phát hiện 4 metadata manifest sai số lượng, công thức crafting/upgrade chưa chứng minh nguồn, lỗi đường cấp thưởng rương, thiếu transport meta thực và thiếu sweep Gear/Progression. Browser không đồng nghĩa gameplay hay parity Android.",
+  "proposal_vi": "Đề xuất 6 việc tách scope: worker8 xác minh và làm transaction gear, rồi bridge encounter/drop và sửa cấp thưởng rương; worker9 triển khai Arena host-owned có kiểm thử hai peer, rồi bổ sung guard provenance/save/integration và acceptance E2E; worker7 nối UI gear/paperdoll vào API transaction, rồi chứng minh HUD gameplay trên Android bằng ảnh cùng trạng thái. Giữ v8; xin duyệt rõ shared files/manifest và mọi policy chưa công bố, không bịa số Viking/VIP/crafting. Chi tiết ownership, dependency và acceptance trong report.md.",
+  "files_changed": [
+    "docs/coordination/tasks/T044/report.md",
+    "docs/coordination/tasks/T044/result.json"
+  ],
+  "evidence": [
+    "Audit checkout HEAD 2e785386bd4497f61153de57bdf47dd358624a07; develop later advanced to 6f596302a9575262dcd9cf1f7d24aa34002b5c3d via T043/T045; no new-head validation claimed",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T044/gate -> exit 0, 35 passed, 0 failed; Godot 4.6.stable.official.89cea1439",
+    "/tmp/opencode/T044/cold-class-cache-summary.log -> class-cache-missing bootstrap run, 35 passed, 0 failed, exit 0; cold global script cache only",
+    "/tmp/opencode/T044/cold-class-cache-diagnostics.txt -> 0 SCRIPT ERROR:, 0 Parse Error:, 0 FAIL:; same fixture/harness diagnostics as standard gate",
+    "/tmp/opencode/T044/cold-cache-summary.log -> broader .godot-absent bootstrap interrupted with Shell.NotFoundError; no complete cold import gate claimed",
+    "/tmp/opencode/T044/diagnostic-scan.txt -> 0 SCRIPT ERROR:, 0 Parse Error:, 0 FAIL:; 62 WARNING:, 25 ERROR:, 7 ObjectDB leak warnings, 1 resource-in-use diagnostic",
+    "/tmp/opencode/T044/gate/validate_ths_data.log -> 0 Errors, 2 Warnings, 25 manifest target entries",
+    "/tmp/opencode/T044/source-audit.txt -> parsed all 26 THS JSON files; SHA-256 inventory; full upstream equality for 6 Wave-2 catalogs, including all skin/cosmetic sections",
+    "/tmp/opencode/T044/gate/ThsSaveCompatibilityTests.log -> 245 public APIs, 708 round-trips, 675725 assertions, 0 failures; Gear and LeaderboardsProgression absent from sweep",
+    "/tmp/opencode/T044/gate/ThsMetaIntegrationTests.log -> 10 groups, 514 mutation cases, 13530 assertions, 0 failures",
+    "sense/globals/save_service.gd:12; sense/network/lan_session.gd:12 -> SAVE_VERSION == 8, PROTOCOL_VERSION == 8",
+    "Read docs/coordination/tasks/T010/report.md and existing T010_live_hud.png -> partial original-vs-recreation HUD evidence; missing rows/actions and different scene state; no new capture/render executed",
+    "python3 tools/worker_brief.py --validate docs/coordination/tasks/T044/result.json -> VALID; git diff --check -> exit 0; tracked production/test/tool diff empty",
+    "/tmp/opencode/T044/scope-check.txt -> whole-worktree scope guard exit 1 on 40 pre-existing untracked paths; initial/final status adds only T044 report/result"
+  ],
+  "handoff_contracts": [
+    "ThsContentDatabase: 21 direct dataset loaders + facades to ThsCardDatabase/ThsBoxResolver/ThsQuestDatabase/ThsTitleDatabase; manifest intentionally validation-only",
+    "T044 HEAD ThsMetaPanel.VIEWS: 13 reference-only routes; T045/T043 later merge requires updated-source inspection before making current-develop UI claims",
+    "ThsLanMetaAuthority.dispatch_intent(state, intent, host): opt-in pure plans; production transport must bind actor, derive facts, atomically commit effects and avoid replay debits",
+    "Post-audit develop T043 adds ThsMetaRuntimeController transient trusted host/local commands; see logic/docs/coordination/tasks/T043/report.md; no RPC or SaveService contract",
+    "ThsCharacterAppearanceService.resolve_paperdoll_layers: pure descriptors; live CharacterPaperdoll already exists but is not a production consumer of this service",
+    "docs/coordination/tasks/T044/report.md sections 5-6: system-by-system parity matrix and six scoped next-wave briefs, two per worker"
+  ],
+  "risks": [
+    "Green gate does not certify zero fabricated runtime formulas: hard-coded THS card growth/cost/craft coefficients remain unverified; upgrade eligibility guard is missing in reviewed path.",
+    "Static chest reward path calls absent GameState currency add methods, rerolls card instances, and drops unsupported currency classes; existing chest tests do not assert reward application.",
+    "Manifest count/selectors are stale for season events, skins, collections and cosmetics despite validator exit 0.",
+    "Pure authority/controller tests are not live LAN transport/atomic external wallet commits; T043 exists only on later develop, not audited HEAD; earlier save/integration sweeps omit newer service classes.",
+    "No new ADB/capture/render or same-state Android gameplay parity evidence; prior T010 composite establishes partial HUD differences, not full parity. Viking/VIP remain unresolved; audio defaults are silent.",
+    "Full resource cold-import attempt was interrupted with Shell.NotFoundError; separate cold-class-cache bootstrap passes, but no completed blank-.godot import gate.",
+    "Pre-existing untracked task artifacts and UID sidecars were not modified or claimed; no commits or production edits authorized."
+  ],
+  "next_step_vi": "Coordinator duyệt 6 brief trong report, ưu tiên transaction nguồn chuẩn và cấp thưởng thật trước khi mở thêm browser."
+}

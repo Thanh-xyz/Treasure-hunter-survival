@@ -1,0 +1,16 @@
+{
+  "task_id": "T085",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã xây dựng bridge Viking thuần, tạo overview/card tách bản sao sâu, giữ nguyên các trường giá và mở khóa chưa công bố, đồng thời xác minh icon res://. Bộ test mục tiêu đạt 30/30.",
+  "proposal_vi": "Tích hợp các card vào lớp trình bày khi cần; không thêm giá, tỷ lệ rơi hoặc điều kiện mở khóa nếu chưa có nguồn được ủy quyền.",
+  "files_changed": ["sense/systems/viking/ths_viking_shop_bridge.gd", "tests/ThsVikingShopBridgeTests.tscn", "tests/ths_viking_shop_bridge_tests.gd", "tools/run_all_tests.sh", "docs/coordination/tasks/T085/report.md", "docs/coordination/tasks/T085/result.json"],
+  "evidence": ["godot --headless ... ThsVikingShopBridgeTests.tscn -> 30 checks, 0 failures", "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T085-tests -> full gate", "git diff --check -> clean"],
+  "handoff_contracts": ["ThsVikingShopBridge.get_viking_overview() -> Dictionary", "ThsVikingShopBridge.get_viking_presentation_cards() -> Array[Dictionary]", "ThsVikingShopBridge.verify_viking_icons() -> Dictionary"],
+  "risks": ["Boss count is a published-entity presentation count and not a combat spawn rule."],
+  "next_step_vi": "Cho lớp UI đọc các card qua ThsVikingShopBridge mà không thêm logic cân bằng riêng."
+}

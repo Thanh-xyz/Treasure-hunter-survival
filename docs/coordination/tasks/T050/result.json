@@ -1,0 +1,39 @@
+{
+  "task_id": "T050",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã khắc phục mở rộng full-width toàn chuỗi card và kết nối gear cards với ThsSpriteCatalogService. Harness đã render gear/world/arena/crafting ở 720×1600, assertion mọi card >=480px và label >=350px đạt; contact sheet 2×2 được tạo. Gate đạt 37/37.",
+  "proposal_vi": "Review contact sheet T050 cùng thay đổi ths_meta_panel.gd; sau khi duyệt, tích hợp branch vào develop. Các trang/lượt lọc sâu có thể được kiểm tra thêm dù dùng chung builder đã vượt qua guard.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T050/RenderMeta.tscn",
+    "docs/coordination/tasks/T050/render.gd",
+    "docs/coordination/tasks/T050/gear.png",
+    "docs/coordination/tasks/T050/world.png",
+    "docs/coordination/tasks/T050/arena.png",
+    "docs/coordination/tasks/T050/crafting.png",
+    "docs/coordination/tasks/T050/report.md",
+    "docs/coordination/tasks/T050/result.json",
+    "docs/reports/visual-diffs/T050_meta_cards_fixed.png"
+  ],
+  "evidence": [
+    "tools/adb_inspect.sh status -> ADB_STATUS=online; device screen 720x1600",
+    "xvfb-run -a godot --path . res://docs/coordination/tasks/T050/RenderMeta.tscn -> exit 0; gear/world/arena/crafting rendered; card >=480px and label >=350px geometry assertions pass; 0 SCRIPT ERROR and 0 Parse Error",
+    "docs/coordination/tasks/T050/{gear,world,arena,crafting}.png -> each 720x1600; docs/reports/visual-diffs/T050_meta_cards_fixed.png -> 1440x3200 2x2 sheet",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T050/gate-final -> exit 0; 37 passed, 0 failed",
+    "git diff --check -> pass"
+  ],
+  "handoff_contracts": [
+    "ThsMetaPanel.view_changed(view: String) and existing view IDs unchanged.",
+    "Gear presentation consumes ThsSpriteCatalogService.get_card_presentation(card); stable service path: sense/systems/assets/ths_sprite_catalog_service.gd."
+  ],
+  "risks": [
+    "Harness snapshots current visible cards; later pages and filtered subsets are not individually rendered, but share the checked card construction path.",
+    "Godot/Xvfb emitted benign XIC/VSync warnings; no script or parse errors."
+  ],
+  "next_step_vi": "Coordinator review contact sheet và diff T050 trước khi tích hợp vào develop."
+}

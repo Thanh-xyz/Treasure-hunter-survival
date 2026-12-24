@@ -1,0 +1,38 @@
+{
+  "task_id": "T055",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm ThsEncounterDropBridge thuần cho ngữ cảnh giao chiến, pha boss, ứng viên loot có seed và hình phạt tử vong. Suite mới đạt 153 checks, 0 failures; strict gate đạt 38 passed, 0 failed; không có SCRIPT ERROR hoặc Parse Error. Không suy diễn liên kết box, tỷ lệ thiếu, slot trang bị hay chính sách làm tròn vàng.",
+  "proposal_vi": "Coordinator review và đăng ký ThsEncounterDropBridgeTests sau khi tích hợp T054. Chỉ tích hợp cấp thưởng thực tế khi có nguồn xác nhận liên kết entity→box, điều kiện vật phẩm và làm tròn. Giữ nguyên runner, SAVE_VERSION=8 và PROTOCOL_VERSION=8.",
+  "files_changed": [
+    "sense/systems/combat/ths_encounter_drop_bridge.gd",
+    "tests/ThsEncounterDropBridgeTests.tscn",
+    "tests/ths_encounter_drop_bridge_tests.gd",
+    "docs/coordination/tasks/T055/report.md",
+    "docs/coordination/tasks/T055/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T055-target/target.log -> exit 0; 153 checks, 0 failures; isolated XDG",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T055-tests -> exit 0; 38 passed, 0 failed",
+    "Retained targeted/full logs -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0",
+    "docs/coordination/tasks/T055/report.md -> source audit, API contracts, harness diagnostics and limitations"
+  ],
+  "handoff_contracts": [
+    "ThsEncounterDropBridge.resolve_encounter_context(zone_id: String, entity_id: Variant, hp_ratio: float = 1.0) -> Dictionary: zone/entity/boss_phase/pvp_enabled/danger_zone/source_status; unknown flags and unpublished phase are null; separate mob/major/card records.",
+    "ThsEncounterDropBridge.resolve_encounter_drops(entity_id: Variant, rng_seed: int = 1) -> Dictionary: seeded ordered text candidates with entitlement/probability/selected/source_status; missing probabilities null; unpublished_drop_rates=true; no inferred box links or grants.",
+    "ThsEncounterDropBridge.resolve_player_death_outcome(zone_id: String, current_gold: int, equipped_item_count: int = 0) -> Dictionary: ok/error, source penalty, gold_drop_amount, nullable integer gold_dropped/gold_remaining, item_drop_count/includes_ingredients; item_eligibility=unspecified_in_source; selected_item_slots=null.",
+    "No signals or persisted fields; all public results detached. Standalone test scene: res://tests/ThsEncounterDropBridgeTests.tscn. Detailed return contracts in docs/coordination/tasks/T055/report.md."
+  ],
+  "risks": [
+    "Encounter sources publish no entity-to-box linkage; box_candidates/grants intentionally empty. Authentic boss phases and most drop probabilities remain unpublished.",
+    "Gold rounding is absent from source: fractional settlements expose a mathematical preview but null integer settlement; slot eligibility is unspecified, and equipped count does not cap ingredient drops.",
+    "Existing full-gate fixture diagnostics, TypedArray validation errors, HUD fallback and ObjectDB/resource warnings are recorded in report; new targeted suite is clean.",
+    "Coordinator must register suite after T054; independent review/integration remains pending. Pre-existing unrelated worktree changes excluded."
+  ],
+  "next_step_vi": "Coordinator review commit T055, đăng ký suite sau T054 rồi tích hợp nếu được duyệt."
+}

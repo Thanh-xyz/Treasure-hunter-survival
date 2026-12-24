@@ -1,0 +1,308 @@
+[
+  {
+    "name": "Undead Land",
+    "utc_asia": [
+      "From Day 3. Time (UTC)",
+      "Asia",
+      "12:00 -> 14:00",
+      "EU/US",
+      "19:00 -> 21:00",
+      "00:00 -> 02:00"
+    ],
+    "utc_eu_us": [
+      "Event mount/petFly Horse Ingredients tier 4...."
+    ]
+  },
+  {
+    "name": "World Boss",
+    "utc_asia": [
+      "From Day 2. Time (UTC)",
+      "Every 2 hours, 30 min each",
+      "Asia",
+      "1:00 -> 13:30",
+      "EU/US",
+      "8:00 -> 20:30"
+    ],
+    "utc_eu_us": [
+      "Legendary IngredientEpic Ingredient10 Diamond"
+    ]
+  },
+  {
+    "name": "ORC Village",
+    "utc_asia": [
+      "From Day 7",
+      "All Day"
+    ],
+    "utc_eu_us": [
+      "Clan opens for register and you have to kill to Orc, occupy village"
+    ]
+  },
+  {
+    "name": "Hunting",
+    "utc_asia": [
+      "From Day 10. Time (UTC)",
+      "Asia",
+      "15:45 -> 16:45",
+      "22:30 -> 23:30",
+      "EU/US",
+      "22:45 -> 23:45",
+      "03:45 -> 04:45"
+    ],
+    "utc_eu_us": [
+      "Bear Embryo (from common to epic)"
+    ]
+  },
+  {
+    "name": "Event Boss",
+    "utc_asia": [
+      "From Day 4. Time (UTC)",
+      "Every 2 hours, 30 min each",
+      "Asia",
+      "0:30 -> 15:00",
+      "EU/US",
+      "7:30 -> 22:00"
+    ],
+    "utc_eu_us": [
+      "Last Hit:",
+      "- 1 Rare &#x26; 1 Epic Poison/AOE Ingredients",
+      "- 5K Diamond",
+      "Participation:",
+      "- 1 Rare AOE/Poison Ingredient"
+    ]
+  },
+  {
+    "name": "Undead Trex",
+    "utc_asia": [
+      "From Day 8. Time (UTC)",
+      "Asia",
+      "09:30 -> 10:30",
+      "15:30 -> 16:30",
+      "EU/US",
+      "16:30 -> 17:30",
+      "21:30 -> 22:30"
+    ],
+    "utc_eu_us": [
+      "Legendary Ingredient",
+      "Epic Ingredient",
+      "300 Clan Diamond",
+      "300 Clan Scores",
+      "300 Member Scores",
+      "** Note:",
+      "Clan &#x3C; 150 Trophy | 5 Clan Trophy",
+      "Clan >= 150 Trophy | 2 Clan Trophy"
+    ]
+  },
+  {
+    "name": "PvP 1-1",
+    "utc_asia": [
+      "From Day 9. Time (UTC)",
+      "Asia",
+      "08:30 -> 09:30",
+      "13:30 -> 15:30",
+      "EU/US",
+      "15:30 -> 16:30",
+      "20:30 -> 21:30"
+    ],
+    "utc_eu_us": [
+      "Receive Arene PointJoin to 100 Arena will receive 1 Legendary Pet"
+    ]
+  },
+  {
+    "name": "Clan Arena",
+    "utc_asia": [
+      "From Day 10. Time (UTC)",
+      "Asia",
+      "10:00 -> 11:00",
+      "16:00 -> 17:00",
+      "EU/US",
+      "17:00 -> 18:00",
+      "22:00 -> 23:00"
+    ],
+    "utc_eu_us": [
+      "Receive Arena PointJoin to 100 Arena will receive 1 Legendary Pet"
+    ]
+  },
+  {
+    "name": "ORC Revenger",
+    "utc_asia": [
+      "From Day 27. Time (UTC)",
+      "Asia",
+      "07:00 -> 08:00",
+      "13:00 -> 14:00",
+      "EU/US",
+      "14:00 -> 15:00",
+      "19:00 -> 20:00"
+    ],
+    "utc_eu_us": [
+      "Kill Orc to complete quest season"
+    ]
+  },
+  {
+    "name": "Event x2 Gold",
+    "utc_asia": [
+      "Every Saturday. Time (UTC)",
+      "Asia",
+      "07:00 -> 10:00",
+      "13:00 -> 16:00",
+      "EU/US",
+      "14:00 -> 17:00",
+      "19:00 -> 22:00"
+    ],
+    "utc_eu_us": [
+      "x2 gold in this time"
+    ]
+  },
+  {
+    "name": "Event x2 Shard",
+    "utc_asia": [
+      "Day 16 - 17 and Day 21 - 22. Time (UTC)",
+      "1:00 -> 23:59 (all servers)"
+    ],
+    "utc_eu_us": [
+      "Receive double the shards when exchanging mounts, pet, skins."
+    ]
+  },
+  {
+    "name": "Event x2 Ingredient",
+    "utc_asia": [
+      "Every Sunday. Time (UTC)",
+      "Asia",
+      "07:00 -> 10:00",
+      "13:00 -> 16:00",
+      "EU/US",
+      "14:00 -> 17:00",
+      "19:00 -> 22:00"
+    ],
+    "utc_eu_us": [
+      "x2 Ingredients in this time"
+    ]
+  },
+  {
+    "name": "Chaos Event",
+    "utc_asia": [
+      "Last Day of Month. Time (UTC)",
+      "Asia",
+      "7:00 -> 10:00",
+      "13:00 -> 16:00",
+      "EU/US",
+      "14:00 -> 17:00",
+      "19:00 -> 22:00"
+    ],
+    "utc_eu_us": [
+      "x3 diamond when kill mobs at gray zone and ice zone."
+    ]
+  },
+  {
+    "name": "Team Arena",
+    "utc_asia": [
+      "From Day 31. Time (UTC)",
+      "7:40 -> 8:15",
+      "13:40 -> 14:15"
+    ],
+    "utc_eu_us": [
+      "Team battlefield",
+      "NPC Boney at Village main -> entrance to Team Arena"
+    ]
+  },
+  {
+    "name": "Wolf Night",
+    "utc_asia": [
+      "From Day 2. Time (UTC)",
+      "Asia",
+      "15:00 -> 17:00",
+      "EU/US",
+      "22:00 -> 23:59",
+      "03:00 -> 04:59"
+    ],
+    "utc_eu_us": [
+      "20 DiamondEpic Ingredient"
+    ]
+  },
+  {
+    "name": "War Faction",
+    "utc_asia": [
+      "From Day 5. Time (UTC)",
+      "Asia",
+      "07:30 -> 08:30",
+      "13:45 -> 14:30",
+      "EU/US",
+      "14:30 -> 15:30",
+      "19:30 -> 20:30"
+    ],
+    "utc_eu_us": [
+      "Legendary IngredientEntry: 2 Diamond"
+    ]
+  },
+  {
+    "name": "Clan Merchandise",
+    "utc_asia": [
+      "From Day 7. Time (UTC)",
+      "Asia",
+      "01:15 -> 01:16",
+      "13:15 -> 13:16",
+      "EU/US",
+      "08:15 -> 08:16",
+      "13:15 -> 13:16"
+    ],
+    "utc_eu_us": [
+      "Clan DiamondClan ScoreClan Trophy"
+    ]
+  },
+  {
+    "name": "Clan Raid",
+    "utc_asia": [
+      "From Day 9. Time (UTC)",
+      "Asia",
+      "12:00 -> 14:00",
+      "EU/US",
+      "19:00 -> 21:00",
+      "00:00 -> 02:00"
+    ],
+    "utc_eu_us": [
+      "Clan Raid leaderboard points (destroy rival clan buildings)"
+    ]
+  },
+  {
+    "name": "Area Clash",
+    "utc_asia": [
+      "From Day 11. Time (UTC)",
+      "Asia",
+      "12:00 -> 13:00",
+      "EU/US",
+      "19:00 -> 20:00",
+      "00:00 -> 01:00"
+    ],
+    "utc_eu_us": [
+      "Arena CoinClan Trophy"
+    ]
+  },
+  {
+    "name": "Survival Land",
+    "utc_asia": [
+      "From Day 12. Time (UTC)",
+      "Asia",
+      "06:15 -> 06:45",
+      "12:15 -> 12:45",
+      "EU/US",
+      "13:15 -> 13:45",
+      "18:15 -> 18:45"
+    ],
+    "utc_eu_us": [
+      "500 GoldEpic IngredientLegendary IngredientEntry: 2 Diamond"
+    ]
+  },
+  {
+    "name": "Viking Rush",
+    "utc_asia": [
+      "From Day 12. Time (UTC)",
+      "Asia",
+      "10:50 -> 11:50",
+      "EU/US",
+      "17:50 -> 18:50",
+      "22:50 -> 23:50"
+    ],
+    "utc_eu_us": [
+      "Viking is coming"
+    ]
+  }
+]

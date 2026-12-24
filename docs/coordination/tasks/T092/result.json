@@ -1,0 +1,39 @@
+{
+  "task_id": "T092",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm bridge static thuần cho Daily/Game/Season/VIP: 21/98/8/3 bản ghi, 130 icon PNG được xác minh, không tạo tier/giá/phần thưởng VIP hay lịch giả. Suite mới đạt 1453 checks, 0 failures; strict gate đạt 54 passed, 0 failed; 0 SCRIPT ERROR và 0 Parse Error. Giữ nguyên save/protocol v8.",
+  "proposal_vi": "Coordinator review và tích hợp commit T092; worker art có thể gọi ba API static để dựng thẻ UI ở task riêng. Giữ nhãn config_only, unpublished_on_wiki và giới hạn bộ đếm UTC; không dùng bridge làm quyền tham gia hoặc cấp thưởng.",
+  "files_changed": [
+    "sense/systems/events/ths_events_vip_presentation_bridge.gd",
+    "tests/ThsEventsVipPresentationBridgeTests.tscn",
+    "tests/ths_events_vip_presentation_bridge_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T092/report.md",
+    "docs/coordination/tasks/T092/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T092-targeted/targeted.log -> isolated targeted run exit 0; 1453 checks, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T092-tests -> exit 0; 54 passed, 0 failed; /tmp/opencode/T092-gate.log",
+    "All full-gate logs and targeted log scanned -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "verify_events_vip_icons() -> ok=true, checked=130, missing=[]",
+    "bash -n tools/run_all_tests.sh; git diff --check; git diff --cached --check -> passed"
+  ],
+  "handoff_contracts": [
+    "ThsEventsVipPresentationBridge.get_events_vip_overview(unix_time_sec: int = 0) -> detached Dictionary: daily_count, game_event_count, season_event_count, vip_rule_count, daily_reset, next_world_event, vip_tiers_status=unpublished_on_wiki; 0 means Unix epoch, never system clock.",
+    "ThsEventsVipPresentationBridge.get_event_cards(category: String = daily) -> detached Array[Dictionary]; exact categories daily/game/season/vip; invalid -> []; fields id/title/subtitle/icon_path/details:Array[String]/source_status; daily IDs=source names, config IDs=numeric source IDs, VIP IDs=rule keys; source order preserved.",
+    "source_status=published_wiki for daily/VIP, config_only for game/season; icons resolve via ThsSpriteCatalogService with verified question-icon fallback, not asserted event/reward art.",
+    "ThsEventsVipPresentationBridge.verify_events_vip_icons() -> detached {ok:bool, checked:int, missing:Array[String]}; checked counts all card references including repeats (130).",
+    "No new signals, save fields, protocol changes, UI wiring, eligibility checks, purchase actions or reward grants."
+  ],
+  "risks": [
+    "Existing harness emits tracked duplicate-data/negative-fixture/HUD warnings and six ObjectDB leak warnings; InventoryTransaction reports four resources still in use. Full details retained in report and logs; new suite has no warnings.",
+    "VIP tier quantities/prices and unresolved event calendars remain intentionally unpublished; daily reset is a mathematical UTC boundary, not verified server reset.",
+    "Pre-existing unrelated worktree changes are left untouched and excluded from the task commit; no visual/UI integration tested."
+  ],
+  "next_step_vi": "Coordinator review commit T092 và giao task nối UI bằng ba API đã ghi trong handoff_contracts."
+}

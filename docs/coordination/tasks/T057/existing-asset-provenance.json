@@ -1,0 +1,98 @@
+[
+  {
+    "asset_id": "th.character.boots.boot_0",
+    "category": "character",
+    "source_path": null,
+    "target_path": "assets/treasure_hunter/character/boots/boot_0.png",
+    "file_format": "png",
+    "dimensions": [
+      26,
+      20
+    ],
+    "transparency": "transparent_or_partial",
+    "animation": null,
+    "usage": [],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    },
+    "evidence_status": "verified_file_metadata",
+    "integration_status": "selected",
+    "notes": [
+      "Extracted from assets/assets-ths/exports/TreasureHunter_UnityPy_images/addressables/sprites/CAB-b92c92195813e4e1578097b033365d5d/Boot_0__3908474306766181289.png under authorized owner license agreement."
+    ]
+  },
+  {
+    "asset_id": "th.pets.frames.skin_pet_2_idle_1",
+    "category": "pets",
+    "source_path": null,
+    "target_path": "assets/treasure_hunter/pets/frames/skin_pet_2_idle_1.png",
+    "file_format": "png",
+    "dimensions": [
+      50,
+      50
+    ],
+    "transparency": "transparent_or_partial",
+    "animation": null,
+    "usage": [],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    },
+    "evidence_status": "verified_file_metadata",
+    "integration_status": "selected",
+    "notes": [
+      "Extracted from assets/assets-ths/exports/TreasureHunter_UnityPy_images/addressables/textures/CAB-7d1bea99488dcbb08f06011ff0ad7e55/Skin Pet 2 Idle_1__4086325280876961316.png under authorized owner license agreement."
+    ]
+  },
+  {
+    "asset_id": "th.mounts.frames.horse_1_common",
+    "category": "mounts",
+    "source_path": null,
+    "target_path": "assets/treasure_hunter/mounts/frames/horse_1_common.png",
+    "file_format": "png",
+    "dimensions": [
+      41,
+      43
+    ],
+    "transparency": "transparent_or_partial",
+    "animation": null,
+    "usage": [],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    },
+    "evidence_status": "verified_file_metadata",
+    "integration_status": "selected",
+    "notes": [
+      "Extracted from assets/assets-ths/exports/TreasureHunter_UnityPy_images/addressables/sprites/CAB-6a0c018708113f4b54a4911f0dfc0246/Horse_1_Common__-5912033922565843471.png under authorized owner license agreement."
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "worker8/gpt-6.1-sol#medium",
+  "permissions": [
+    {
+      "action": "*",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "read",
+      "resource": "*.env",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.env.*",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": ".secrets/*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git reset *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git clean *",
+      "effect": "deny"
+    }
+  ],
+  "agents": {
+    "ths_adb_art": {
+      "description": "Worker 7 — ADB Android live UI inspection + Treasure Hunter Art/UI/Animation parity in Godot",
+      "mode": "primary",
+      "model": "worker7/gpt-6.1-sol#medium"
+    },
+    "ths_core_logic": {
+      "description": "Worker 8 — Treasure Hunter core gameplay, world, combat, boss, items, crafting, and headless tests",
+      "mode": "primary",
+      "model": "worker8/gpt-6.1-sol#medium"
+    },
+    "ths_meta_qa": {
+      "description": "Worker 9 — Treasure Hunter meta systems (Arena/Clan/FinalWar/Viking/Events/VIP/Audio/LAN) and QA",
+      "mode": "primary",
+      "model": "worker9/gpt-6.1-sol#medium"
+    },
+    "ths_reviewer": {
+      "description": "Independent read-only cross-reviewer checking plan fidelity, diff scope, save safety, and evidence",
+      "mode": "primary",
+      "model": "worker9/gpt-6.1-sol#high",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "write",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    }
+  }
+}

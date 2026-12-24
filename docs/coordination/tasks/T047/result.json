@@ -1,0 +1,52 @@
+{
+  "task_id": "T047",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thay lưới 15 nút bằng tab cuộn ngang, làm gọn điều khiển, thêm khung icon pixel/viền độ hiếm, nhãn dễ đọc và badge đỏ ở drawer. Render gear/world/arena/crafting/drawer ở 720×1600; harness 328 checks và gate 36/36 pass.",
+  "proposal_vi": "Review ảnh contact sheet và các preview catalog ít phổ biến trước khi tích hợp; icon hiện là icon nhận diện tính năng đã cấp phép, không khẳng định là icon chính xác cho từng vật phẩm.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "sense/ui/mobile/game_menu.gd",
+    "docs/coordination/tasks/T047/RenderMeta.tscn",
+    "docs/coordination/tasks/T047/render.gd",
+    "docs/coordination/tasks/T047/before.log",
+    "docs/coordination/tasks/T047/after.log",
+    "docs/coordination/tasks/T047/gate.log",
+    "docs/coordination/tasks/T047/gate.exit",
+    "docs/coordination/tasks/T047/gate2.log",
+    "docs/coordination/tasks/T047/gate2.exit",
+    "docs/coordination/tasks/T047/before_gear.png",
+    "docs/coordination/tasks/T047/before_world.png",
+    "docs/coordination/tasks/T047/before_arena.png",
+    "docs/coordination/tasks/T047/before_crafting.png",
+    "docs/coordination/tasks/T047/before_drawer.png",
+    "docs/coordination/tasks/T047/after_gear.png",
+    "docs/coordination/tasks/T047/after_world.png",
+    "docs/coordination/tasks/T047/after_arena.png",
+    "docs/coordination/tasks/T047/after_crafting.png",
+    "docs/coordination/tasks/T047/after_drawer.png",
+    "docs/coordination/tasks/T047/live_20261223-181410.png",
+    "docs/coordination/tasks/T047/report.md",
+    "docs/coordination/tasks/T047/result.json",
+    "docs/reports/visual-diffs/T047_meta_ui_redesign.png"
+  ],
+  "evidence": [
+    "tools/adb_inspect.sh status -> ADB_STATUS=online, screen 720x1600; read-only capture docs/coordination/tasks/T047/live_20261223-181410.png",
+    "Xvfb render at 720x1600 with gl_compatibility -> exit 0; 328 scoped checks PASS; zero script/parse errors in successful after.log",
+    "docs/reports/visual-diffs/T047_meta_ui_redesign.png -> 4-column before/after comparison for gear, world, arena and drawer",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T047/gate2 -> exit 0; 36 passed, 0 failed",
+    "git diff --check -> pass"
+  ],
+  "handoff_contracts": [
+    "Preserved ThsMetaPanel.view_changed(view: String), all 15 ThsMetaPanel.VIEWS IDs, GameMenu.TABS (7), ThsMetaPanelScript preload, and GemPanel.apply_panel_chrome()."
+  ],
+  "risks": [
+    "Feature-category icons are licensed verified feature icons, not exact item-specific sprite mappings.",
+    "Some secondary catalog views still display structured source descriptions; item-by-item visual fit needs review."
+  ],
+  "next_step_vi": "Coordinator review contact sheet and commit on worker/art/base before integration."
+}

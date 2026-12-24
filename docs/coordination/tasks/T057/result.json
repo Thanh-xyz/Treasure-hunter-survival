@@ -1,0 +1,49 @@
+{
+  "task_id": "T057",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối HUD với WorldSchedule ở 1 Hz, giữ ưu tiên đếm ngược boss trực tiếp; chest chưa công bố vẫn --:--:--. Sửa nhãn stat theo enum và icon Mount/Pet/Boots bằng tài nguyên đã xác minh. Render 15 view, mọi dataset/trang companion: 595 thẻ, 0 lỗi. Gate đầy đủ: 39 passed, 0 failed; 40 log không có SCRIPT ERROR/Parse Error. Có ảnh 720×1600 và ảnh ghép.",
+  "proposal_vi": "Coordinator review và tích hợp commit T057; không cần đổi data, service hay manifest. Giữ Crit Rate cho statType 2 theo catalog; daily reset tooltip chỉ mô tả ranh giới UTC, không suy diễn lịch chest/reset server.",
+  "files_changed": [
+    "sense/ui/mobile/mobile_hud.gd",
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T057/RenderProof.tscn",
+    "docs/coordination/tasks/T057/render.gd",
+    "docs/coordination/tasks/T057/stitch.py",
+    "docs/coordination/tasks/T057/render.log",
+    "docs/coordination/tasks/T057/gate.log",
+    "docs/coordination/tasks/T057/diagnostics.log",
+    "docs/coordination/tasks/T057/existing-asset-provenance.json",
+    "docs/coordination/tasks/T057/hud.png",
+    "docs/coordination/tasks/T057/companions.png",
+    "docs/coordination/tasks/T057/crafting.png",
+    "docs/coordination/tasks/T057/live_reference_20261223-194338.png",
+    "docs/coordination/tasks/T057/live_hud_comparison.png",
+    "docs/coordination/tasks/T057/report.md",
+    "docs/coordination/tasks/T057/result.json",
+    "docs/reports/visual-diffs/T057_live_timers_companions.png"
+  ],
+  "evidence": [
+    "adb_state: online; SM_A047F 720x1600; read-only live_reference_20261223-194338.png",
+    "T057/RenderProof.tscn under isolated Xvfb -> exit 0; 15 views, 595 cards, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T057/gate -> exit 0; 39 passed, 0 failed",
+    "T057/diagnostics.log -> 40 logs: 0 SCRIPT ERROR:, 0 Parse Error:",
+    "T057/hud.png, companions.png, crafting.png -> each 720x1600; stitched proof 2192x1636",
+    "git diff --check -> pass; public function/signals comparison -> unchanged"
+  ],
+  "handoff_contracts": [
+    "MobileHUD public APIs/signals and 7 legacy tabs unchanged; ThsMetaPanel retains 15 views",
+    "ThsWorldScheduleService.resolve_hud_event_timers unchanged; presentation clock only, no persistence/network changes",
+    "Existing verified assets: th.mounts.frames.horse_1_common, th.pets.frames.skin_pet_2_idle_1, th.character.boots.boot_0"
+  ],
+  "risks": [
+    "Existing XIC/VSync, player HUD parenting, ObjectDB shutdown and negative-fixture warnings listed in diagnostics.log",
+    "Real-clock countdowns differ on rerun; boss schedule fallback denotes supported world events, not an invented recurrence",
+    "Rows sharing Horse_1 source icon share the same licensed preview; no per-row art identity inferred"
+  ],
+  "next_step_vi": "Coordinator review commit T057 và tích hợp theo quy trình; chưa push/PR."
+}

@@ -1,0 +1,42 @@
+{
+  "task_id": "T066",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã triển khai bridge LAN thuần kết hợp runtime/codec, watermark riêng từng peer, import snapshot nguyên tử và broadcast khi mutation. Suite T066: 66 assertions, 0 failures; T065: 55 assertions, 0 failures. Full strict gate: 42 passed, 0 failed; toàn bộ log gate có 0 SCRIPT ERROR và 0 Parse Error. Giữ save/protocol v8, không sửa transport hoặc runner.",
+  "proposal_vi": "Coordinator review và đăng ký hai scene T065/T066 vào runner theo kế hoạch. Khi nối LanSession, phải xác thực host/sender và phân quyền command trước khi chuyển cho bridge; checksum không thay thế authentication. Chỉ gửi snapshot chứa host facts/receipts cho peer được tin cậy.",
+  "files_changed": [
+    "sense/systems/lan/ths_lan_host_session_bridge.gd",
+    "tests/ThsLanHostSessionBridgeTests.tscn",
+    "tests/ths_lan_host_session_bridge_tests.gd",
+    "docs/coordination/tasks/T066/report.md",
+    "docs/coordination/tasks/T066/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T066-targeted/test.log -> exit 0; 66 assertions, 0 failures; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "/tmp/opencode/T066-targeted/codec.log -> exit 0; 55 assertions, 0 failures; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T066-tests -> exit 0; 42 passed, 0 failed; 42 logs contain 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check; git diff --cached --check -> exit 0",
+    "sense/network/lan_session.gd:12 and sense/globals/save_service.gd:12 -> PROTOCOL_VERSION := 8 and SAVE_VERSION := 8 unchanged"
+  ],
+  "handoff_contracts": [
+    "ThsLanHostSessionBridge extends RefCounted; no public signals; pure session-local state, no transport/save/autoload calls.",
+    "create_host(host_peer_id: int = 1) -> ThsLanHostSessionBridge; create_client(local_peer_id: int) -> ThsLanHostSessionBridge.",
+    "build_snapshot_broadcast() -> Dictionary and build_intent_wire(command: Dictionary) -> Dictionary return codec pack results with wire_json/envelope; outbound_seq starts -1, first packet 0, advances only on pack success.",
+    "receive_client_intent_wire(authenticated_sender_peer_id: int, wire_json: String) -> Dictionary: per-peer unpack watermark; successful unpack consumes seq even when command fails; mutation returns {ok:true, reason:'', revision, broadcast}; no-op broadcast is {}.",
+    "receive_host_snapshot_wire(wire_json: String) -> Dictionary: advances last_applied_seq only after successful unpack and atomic runtime import; success {ok:true, reason:'', revision}.",
+    "get_summary() -> detached {role, peer_id, revision, outbound_seq, last_applied_seq, meta_summary}; bridge role stays client while replicated meta_summary retains host runtime role for exact shared facts.",
+    "Host-only API rejects with host_required; client-only API rejects with client_required; codec/runtime reasons forwarded. Broadcast-pack failure after mutation reports false with committed revision and failed broadcast; retry build_snapshot_broadcast rather than replay command.",
+    "docs/coordination/tasks/T066/report.md documents full API/trust boundary: transport authenticates snapshot host and sender connection and authorizes commands; full snapshots may contain private host receipts. Recreate bridge per session."
+  ],
+  "risks": [
+    "Bridge is not an untrusted RPC endpoint or per-player authority layer; authenticated transport and command authorization remain caller responsibilities.",
+    "T065/T066 scenes are not registered in the unified runner by design; coordinator will register them together.",
+    "Unified gate retains existing fixture errors/warnings and ObjectDB/resource leak diagnostics, detailed in report; no GDScript/parse errors.",
+    "Initial targeted attempt required refreshing stale Godot class cache; final targeted runs passed. Unrelated pre-existing changes and generated UID/cache artifacts are excluded from the five-file commit."
+  ],
+  "next_step_vi": "Coordinator review commit T066, đăng ký suite rồi nối transport với xác thực và phân quyền phù hợp."
+}

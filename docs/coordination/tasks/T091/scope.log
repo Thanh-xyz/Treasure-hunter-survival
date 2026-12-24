@@ -1,0 +1,5 @@
+branch: worker/art/base
+Tracked source changes: sense/ui/mobile/ths_meta_panel.gd
+Proof and task artifacts remain inside authorized paths.
+git diff --check: exit 0
+Unrelated pre-existing untracked files are not staged.

@@ -1,0 +1,153 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+[ItemDatabase] Icon atlas initialized: 16x28 icons (32x32 each)
+[ItemDatabase] Sprite sheet: 512x867 pixels
+[TESTS] Running legacy system tests...
+✅ Phase 1 — All tests passed!
+✅ Phase 2 — All tests passed!
+✅ Phase 4 — All tests passed!
+✅ Phase 3 — All tests passed!
+✅ Phase 5 — All tests passed!
+✅ Phase 6 — All tests passed!
+✅ Phase 7 — All tests passed!
+[TESTS] Legacy system tests: ALL PASSED
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:624)
+   GDScript backtrace (most recent call first):
+       [0] read_snapshot (res://sense/globals/save_service.gd:251)
+       [1] _test_save_roundtrip (res://tests/survival_tests.gd:476)
+       [2] run_all (res://tests/survival_tests.gd:69)
+       [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:476)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:484)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:491)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:502)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:510)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:530)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:537)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:543)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:550)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:562)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:569)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:578)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Refusing to write an invalid snapshot
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _write_live_snapshot (res://sense/globals/save_service.gd:126)
+         [1] save_game (res://sense/globals/save_service.gd:120)
+         [2] _test_save_roundtrip (res://tests/survival_tests.gd:641)
+         [3] run_all (res://tests/survival_tests.gd:69)
+         [4] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:644)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:624)
+   GDScript backtrace (most recent call first):
+       [0] _is_valid_save_file (res://sense/globals/save_service.gd:686)
+       [1] _write_live_snapshot (res://sense/globals/save_service.gd:146)
+       [2] save_game (res://sense/globals/save_service.gd:120)
+       [3] _test_save_roundtrip (res://tests/survival_tests.gd:652)
+       [4] run_all (res://tests/survival_tests.gd:69)
+       [5] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:624)
+   GDScript backtrace (most recent call first):
+       [0] read_snapshot (res://sense/globals/save_service.gd:251)
+       [1] _test_save_roundtrip (res://tests/survival_tests.gd:657)
+       [2] run_all (res://tests/survival_tests.gd:69)
+       [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] read_snapshot (res://sense/globals/save_service.gd:256)
+         [1] _test_save_roundtrip (res://tests/survival_tests.gd:657)
+         [2] run_all (res://tests/survival_tests.gd:69)
+         [3] _test_resource_node_overflow (res://tests/survival_tests.gd:409)
+WARNING: Player: HUD not found, adding inventory panel to self
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _add_inventory_to_hud (res://sense/entities/player/player.gd:1134)
+WARNING: Player: HUD not found, adding inventory panel to self
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _add_inventory_to_hud (res://sense/entities/player/player.gd:1134)
+[SURVIVAL TEST] ALL PASSED
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2641)

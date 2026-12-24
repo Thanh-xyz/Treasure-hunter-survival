@@ -62,12 +62,18 @@ func hide_popup() -> bool:
 	# Close paired inventory BEFORE removing shop UI
 	_close_paired_inventory()
 	
-	var hud = get_tree().root.get_node_or_null("Main/HUD")
+	if not is_inside_tree():
+		return false
+	var tree = get_tree()
+	if not tree or not tree.root:
+		return false
+	
+	var hud = tree.root.get_node_or_null("Main/HUD")
 	if not hud:
 		return false
 	
 	var ui_instance = hud.get_node_or_null(ui_node_name)
-	if ui_instance:
+	if ui_instance and is_instance_valid(ui_instance):
 		# Call hide_popup method if exists, otherwise just remove
 		if ui_instance.has_method("hide_popup"):
 			ui_instance.hide_popup()
@@ -85,20 +91,26 @@ func setup_auto_close(interaction_area: InteractionArea) -> void:
 
 ## Open the player's inventory panel docked to the right side
 func _open_paired_inventory() -> void:
-	var player = get_tree().get_first_node_in_group("player")
+	if not is_inside_tree():
+		return
+	var tree = get_tree()
+	if not tree:
+		return
+	var player = tree.get_first_node_in_group("player")
 	if player and player.get("inventory_panel"):
 		_paired_inventory_panel = player.inventory_panel
-		if _paired_inventory_panel.has_method("open_inventory_docked_right"):
-			_paired_inventory_panel.open_inventory_docked_right()
-		else:
-			_paired_inventory_panel.open_inventory()
-		# Ensure inventory renders above the shop popup by moving it to the end of HUD children
-		var parent = _paired_inventory_panel.get_parent()
-		if parent:
-			parent.move_child(_paired_inventory_panel, -1)
+		if is_instance_valid(_paired_inventory_panel):
+			if _paired_inventory_panel.has_method("open_inventory_docked_right"):
+				_paired_inventory_panel.open_inventory_docked_right()
+			else:
+				_paired_inventory_panel.open_inventory()
+			# Ensure inventory renders above the shop popup by moving it to the end of HUD children
+			var parent = _paired_inventory_panel.get_parent()
+			if parent:
+				parent.move_child(_paired_inventory_panel, -1)
 
 ## Close the paired inventory panel and reset its positioning
 func _close_paired_inventory() -> void:
-	if _paired_inventory_panel:
+	if _paired_inventory_panel and is_instance_valid(_paired_inventory_panel):
 		_paired_inventory_panel.close_inventory()
-		_paired_inventory_panel = null
+	_paired_inventory_panel = null

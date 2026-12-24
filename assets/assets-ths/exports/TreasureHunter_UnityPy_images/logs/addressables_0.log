@@ -1,0 +1,18 @@
+[addressables] Loading /home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/base/assets/aa/Android
+[addressables] Found 3645 Texture2D/Sprite objects
+[addressables] 250/3645 | textures=88 sprites=162 skipped=0 errors=0
+[addressables] 500/3645 | textures=171 sprites=329 skipped=0 errors=0
+[addressables] 750/3645 | textures=259 sprites=490 skipped=0 errors=1
+[addressables] 1000/3645 | textures=336 sprites=663 skipped=0 errors=1
+[addressables] 1250/3645 | textures=434 sprites=815 skipped=0 errors=1
+[addressables] 1500/3645 | textures=517 sprites=982 skipped=0 errors=1
+[addressables] 1750/3645 | textures=602 sprites=1147 skipped=0 errors=1
+[addressables] 2000/3645 | textures=692 sprites=1307 skipped=0 errors=1
+[addressables] 2250/3645 | textures=778 sprites=1471 skipped=0 errors=1
+[addressables] 2500/3645 | textures=858 sprites=1641 skipped=0 errors=1
+[addressables] 2750/3645 | textures=937 sprites=1812 skipped=0 errors=1
+[addressables] 3000/3645 | textures=1018 sprites=1981 skipped=0 errors=1
+[addressables] 3250/3645 | textures=1100 sprites=2149 skipped=0 errors=1
+[addressables] 3500/3645 | textures=1185 sprites=2314 skipped=0 errors=1
+[addressables] 3645/3645 | textures=1240 sprites=2404 skipped=0 errors=1
+addressables: textures=1240, sprites=2404, skipped=0, errors=1

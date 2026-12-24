@@ -1,0 +1,37 @@
+{
+  "task_id": "T072",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm ThsPlayerStatsBridge thuần static: tách base/gear/companion/effective, timer và 8 dòng HUD được chỉ định; không suy diễn power, roll hoặc synergy. Suite riêng: 176 assertions, 0 failures. Gate đầy đủ: 45 passed, 0 failed; 0 SCRIPT ERROR/Parse Error. Không đổi save/protocol v8, runner hoặc UI.",
+  "proposal_vi": "Coordinator đăng ký hai suite appearance/stats sau T071 rồi nối MobileHud/Character Details. Giữ dòng power thứ chín ở caller; companion hiện có value=0 nên không lấy min/max làm roll. Truyền summary runtime đã unwrap và giữ nguyên đơn vị stat.",
+  "files_changed": [
+    "sense/systems/player/ths_player_stats_bridge.gd",
+    "tests/ThsPlayerStatsBridgeTests.tscn",
+    "tests/ths_player_stats_bridge_tests.gd",
+    "docs/coordination/tasks/T072/report.md",
+    "docs/coordination/tasks/T072/result.json"
+  ],
+  "evidence": [
+    "Isolated Godot 4.6 targeted scene -> exit 0; 176 assertions, 0 failures; /tmp/opencode/T072-target/target.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T072-tests -> exit 0; 45 passed, 0 failed",
+    "Combined full/target logs -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check and staged scope/whitespace review -> pass; only five authorized files"
+  ],
+  "handoff_contracts": [
+    "ThsPlayerStatsBridge.compute_effective_stats(base_stats: Dictionary, runtime_summary: Dictionary) -> {base_stats, gear_bonus, companion_bonus, effective_stats, shield_timer, power_formula_status}; each stat dictionary has max_hp,hp,atk,speed,def,dodge,crit,lifesteal; all detached; no signals or mutation.",
+    "Input is ThsMetaRuntimeController.get_state_summary(), not outer LAN envelope. gear_stats.stats accepts enum int/canonical decimal-string keys; companions.stats accepts explicit finite value with statDataType=0/statValueType=0 only; no range-derived roll or synergy.",
+    "HEALTH -> max_hp only, MOVE_SPEED -> speed; no heal on equip. Base/effective nonnegative; signed bonuses preserved; effective HP capped to capacity. Finite overflow saturation, no unit/percent scaling; timer preserves nonempty guard.formatted_timer else 00:00:00; power_formula_status always unpublished_on_wiki.",
+    "format_hud_stat_rows(effective_bundle: Dictionary) -> Array[Dictionary], eight ordered keys hp,atk,speed,def,dodge,crit,lifesteal,shield_timer. Row {key,label,value,text}; HP adds max_value and hp/max_hp text; ninth power row stays caller-owned. See report.md for labels and normalization rules."
+  ],
+  "risks": [
+    "New suite registration deferred to coordinator after T071; targeted scene validated independently.",
+    "All 599 published companion stat rows have value=0; bounds are not rolls. Nonzero fixture values do not claim catalog balance.",
+    "Existing passing suites emit fixture diagnostics/resource warnings, itemized in report.md; targeted suite is clean.",
+    "Live UI integration/visual verification remains out of scope; base speed and chance units must be supplied consistently. Pre-existing unrelated worktree changes untouched."
+  ],
+  "next_step_vi": "Coordinator review commit T072, đăng ký suite sau T071 và nối HUD/Character Details theo contract."
+}

@@ -1,0 +1,38 @@
+{
+  "task_id": "T059",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm service thuần Guard/Shield và Dig, trả state deep-copy, timer HMS và metadata đào từ world service. Timing được đánh dấu local_provisional_default, không cấp thưởng hay giả số wiki. Suite riêng: 98 checks, 0 failures; strict gate: 39 passed, 0 failed; không SCRIPT ERROR/Parse Error. Giữ nguyên save/protocol v8 và runner.",
+  "proposal_vi": "Coordinator đăng ký suite sau tích hợp T056 và chuyển hợp đồng cho worker7 để nối HUD/player/LAN host. Cooldown chạy đồng thời từ lúc bật Guard. Dig chỉ trả metadata ứng viên, không roll loot hay cấp thưởng; cần tile/location và hợp đồng settlement riêng trước khi cấp vật phẩm.",
+  "files_changed": [
+    "sense/systems/combat/ths_guard_dig_action_service.gd",
+    "tests/ThsGuardDigActionTests.tscn",
+    "tests/ths_guard_dig_action_tests.gd",
+    "docs/coordination/tasks/T059/report.md",
+    "docs/coordination/tasks/T059/result.json"
+  ],
+  "evidence": [
+    "Isolated Godot 4.6 res://tests/ThsGuardDigActionTests.tscn -> exit 0; 98 checks, 0 failures; /tmp/opencode/T059-target/target.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T059-tests -> exit 0; 39 passed, 0 failed",
+    "Scan full and targeted logs -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "ThsGuardDigActionService at sense/systems/combat/ths_guard_dig_action_service.gd; static pure APIs, no signals or side effects; transition result IS detached next state plus ok/error, not an envelope.",
+    "create_guard_state() -> {active:false,remaining_sec:0.0,cooldown_sec:0.0,formatted_timer:'00:00:00',policy_source:'local_provisional_default'}; activate_guard(state,duration_sec=5.0,cooldown_sec=12.0); tick_guard(state,delta_sec). Cooldown runs concurrently from activation; formatted_timer is ceil remaining guard seconds through ThsWorldScheduleService.format_hms.",
+    "create_dig_state() -> {channeling:false,elapsed_sec:0.0,duration_sec:0.0,zone_id:'',completed:false}; start_dig(state,zone_id,duration_sec=2.5) validates world canonical/legacy IDs, stores canonical zone and policy_source:local_provisional_default; rejects reentry; resets old result.",
+    "tick_dig(state,delta_sec,rng_seed=1) completes once and attaches dig_metadata:{zone_id,rng_seed,source_status:'provisional_overworld',source,slice_source,tile_candidates:[{tile_id,definition,loot_table}],stone_chance,stone_tiers,stone_pool,grants:[]}. Seed is context only; no RNG roll or grant. Village metadata has empty candidates and null stone chance.",
+    "interrupt_dig(state,reason='damaged') cancels active channel, retains elapsed/zone, records interrupt_reason; completed/idle state remains unchanged. Start again explicitly. Error codes: invalid_state,invalid_duration,already_active,on_cooldown,invalid_delta,unknown_zone,already_channeling.",
+    "New targeted scene tests/ThsGuardDigActionTests.tscn requires coordinator runner registration; tools/run_all_tests.sh unchanged. Complete API/error/provenance notes in docs/coordination/tasks/T059/report.md."
+  ],
+  "risks": [
+    "Guard and Dig timings/transition policy are provisional local defaults, not published THS constants; Guard does not itself apply mitigation.",
+    "Dig completion provides source metadata only, never inventory entitlement; HUD/player/LAN wiring and suite registration are outside scope.",
+    "Existing full-suite fixture errors, leak/resource and fallback warnings remain; details in report. Unrelated pre-existing worktree changes are untouched."
+  ],
+  "next_step_vi": "Coordinator review commit, tích hợp service và đăng ký suite; worker7 nối HUD theo handoff_contracts."
+}

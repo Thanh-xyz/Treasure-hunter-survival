@@ -1,0 +1,139 @@
+{
+  "all_entities": [
+    {
+      "full_name": "Viking Archer",
+      "name": "Viking Archer",
+      "wiki_details": "Common: 3 Archers Rare: 4 Archers Epic : 4 Archers"
+    },
+    {
+      "full_name": "Viking Storage",
+      "name": "Viking Storage",
+      "wiki_details": "Common: 2 Storages Reward: 1 Epic Equipment Rare: 4 Storages Reward: 1 Epic Equipment Epic : 4 Storages Reward: 1 Epic Equipment"
+    },
+    {
+      "full_name": "Viking Village Main",
+      "name": "Viking Village Main",
+      "wiki_details": "Common/ Rare : Reward: 100 Diamond Epic: Reward: 200 Diamond"
+    },
+    {
+      "full_name": "Viking Warrior",
+      "name": "Viking Warrior",
+      "wiki_details": "Common: 1 Epic Ingredient Rare: 1 Epic Ingredient Epic: 1 Epic Ingredient"
+    },
+    {
+      "full_name": "Viking Mage",
+      "name": "Viking Mage",
+      "wiki_details": "Common: 400 Gold Reward: 1 common ingredient (AOE, Poison) Rare: 400 Gold Reward: 1 common ingredient (AOE, Poison) Epic: 400 Gold Reward: 1 common ingredient (AOE, Poison)"
+    },
+    {
+      "full_name": "Viking Priest",
+      "name": "Viking Priest",
+      "wiki_details": "Epic: 400 Gold Reward: 1 common ingredient"
+    },
+    {
+      "full_name": "Viking Knight",
+      "name": "Viking Knight",
+      "wiki_details": "Epic: 1 Rare Ingredient (Freeze)"
+    },
+    {
+      "full_name": "Viking Leader (From Common/ Rare Viking)",
+      "name": "Viking Leader",
+      "wiki_details": "Last hit : - 1 Rare Ingredient (Poison,AOE) - 1 Common Ingredient (Poison,AOE) - 100 member Scores - 100 Clan Scores, 100 Clan Diamond Participant: - 1 Common Ingredient (Poison,AOE) - 33 Member Scores"
+    },
+    {
+      "full_name": "Viking King (From Common/ Rare Viking)",
+      "name": "Viking King",
+      "wiki_details": "Last hit : - 1 Legendary Ingredient (AOE, Poison) - 1 Epic Ingredient (AOE, Poison) - 200 member Scores - 200 Clan Scores, 200 Clan Diamond - 200 Diamond - 1 Clan trophy Participant : - 1 Epic Ingredient (AOE, Poison) - 66 Member Scores"
+    },
+    {
+      "full_name": "Viking King Fury (From Epic Viking)",
+      "name": "Viking King Fury",
+      "wiki_details": "Last hit : - 1 Legendary Freeze Ingredient - 1 Epic Freeze Ingredient - 300 member Scores - 300 Clan Scores, 300 Clan Diamond - 300 Diamond - 3 Clan Trophy Participant : - 1 Epic Freeze Ingredient - 100 Member Scores"
+    },
+    {
+      "full_name": "Viking Leader Fury (From Epic Viking)",
+      "name": "Viking Leader Fury",
+      "wiki_details": "Last hit : - 1 Rare Freeze Ingredient - 1 Common Freeze Ingredient - 150 member Scores - 150 Clan Scores, 150 Clan Diamond - 150 Diamond Participant : - 1 Common Freeze Ingredient - 50 Member Scores"
+    }
+  ],
+  "all_entities_count": 11,
+  "buildings": [
+    {
+      "full_name": "Viking Storage",
+      "name": "Viking Storage",
+      "wiki_details": "Common: 2 Storages Reward: 1 Epic Equipment Rare: 4 Storages Reward: 1 Epic Equipment Epic : 4 Storages Reward: 1 Epic Equipment"
+    },
+    {
+      "full_name": "Viking Village Main",
+      "name": "Viking Village Main",
+      "wiki_details": "Common/ Rare : Reward: 100 Diamond Epic: Reward: 200 Diamond"
+    }
+  ],
+  "buildings_count": 2,
+  "location": "Ice Zone",
+  "provenance": {
+    "confidence": "exact",
+    "source": "docs/wiki_cache/viking.md",
+    "unsupported_fields_omitted": [
+      "hp",
+      "damage",
+      "cooldowns",
+      "Viking Grunt",
+      "Viking Boss"
+    ]
+  },
+  "scroll_source": "Break tiles at Ice Zone",
+  "units": [
+    {
+      "full_name": "Viking Archer",
+      "name": "Viking Archer",
+      "wiki_details": "Common: 3 Archers Rare: 4 Archers Epic : 4 Archers"
+    },
+    {
+      "full_name": "Viking Warrior",
+      "name": "Viking Warrior",
+      "wiki_details": "Common: 1 Epic Ingredient Rare: 1 Epic Ingredient Epic: 1 Epic Ingredient"
+    },
+    {
+      "full_name": "Viking Mage",
+      "name": "Viking Mage",
+      "wiki_details": "Common: 400 Gold Reward: 1 common ingredient (AOE, Poison) Rare: 400 Gold Reward: 1 common ingredient (AOE, Poison) Epic: 400 Gold Reward: 1 common ingredient (AOE, Poison)"
+    },
+    {
+      "full_name": "Viking Priest",
+      "name": "Viking Priest",
+      "wiki_details": "Epic: 400 Gold Reward: 1 common ingredient"
+    },
+    {
+      "full_name": "Viking Knight",
+      "name": "Viking Knight",
+      "wiki_details": "Epic: 1 Rare Ingredient (Freeze)"
+    },
+    {
+      "full_name": "Viking Leader (From Common/ Rare Viking)",
+      "name": "Viking Leader",
+      "wiki_details": "Last hit : - 1 Rare Ingredient (Poison,AOE) - 1 Common Ingredient (Poison,AOE) - 100 member Scores - 100 Clan Scores, 100 Clan Diamond Participant: - 1 Common Ingredient (Poison,AOE) - 33 Member Scores"
+    },
+    {
+      "full_name": "Viking King (From Common/ Rare Viking)",
+      "name": "Viking King",
+      "wiki_details": "Last hit : - 1 Legendary Ingredient (AOE, Poison) - 1 Epic Ingredient (AOE, Poison) - 200 member Scores - 200 Clan Scores, 200 Clan Diamond - 200 Diamond - 1 Clan trophy Participant : - 1 Epic Ingredient (AOE, Poison) - 66 Member Scores"
+    },
+    {
+      "full_name": "Viking King Fury (From Epic Viking)",
+      "name": "Viking King Fury",
+      "wiki_details": "Last hit : - 1 Legendary Freeze Ingredient - 1 Epic Freeze Ingredient - 300 member Scores - 300 Clan Scores, 300 Clan Diamond - 300 Diamond - 3 Clan Trophy Participant : - 1 Epic Freeze Ingredient - 100 Member Scores"
+    },
+    {
+      "full_name": "Viking Leader Fury (From Epic Viking)",
+      "name": "Viking Leader Fury",
+      "wiki_details": "Last hit : - 1 Rare Freeze Ingredient - 1 Common Freeze Ingredient - 150 member Scores - 150 Clan Scores, 150 Clan Diamond - 150 Diamond Participant : - 1 Common Freeze Ingredient - 50 Member Scores"
+    }
+  ],
+  "units_count": 9,
+  "viking_levels": [
+    "Common",
+    "Rare",
+    "Epic"
+  ]
+}

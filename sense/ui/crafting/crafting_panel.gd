@@ -72,19 +72,21 @@ func initialize(data: Dictionary) -> void:
 # =============================================================================
 
 func _build_ui() -> void:
+	GemPanel.apply_panel_chrome(self)
 	# Clear existing children (in case this is in a .tscn with placeholder nodes)
 	for child in get_children():
 		child.queue_free()
 
 	var margin := MarginContainer.new()
 	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	margin.add_theme_constant_override("margin_left", 10)
-	margin.add_theme_constant_override("margin_top", 10)
-	margin.add_theme_constant_override("margin_right", 10)
-	margin.add_theme_constant_override("margin_bottom", 10)
+	margin.add_theme_constant_override("margin_left", 18)
+	margin.add_theme_constant_override("margin_top", 18)
+	margin.add_theme_constant_override("margin_right", 18)
+	margin.add_theme_constant_override("margin_bottom", 18)
 	add_child(margin)
 
 	var root_vbox := VBoxContainer.new()
+	root_vbox.add_theme_constant_override("separation", 12)
 	root_vbox.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	margin.add_child(root_vbox)
 
@@ -92,7 +94,7 @@ func _build_ui() -> void:
 	var title := Label.new()
 	title.text = "Crafting Station"
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_font_size_override("font_size", 18)
+	title.add_theme_font_size_override("font_size", 24)
 	title.add_theme_color_override("font_color", Color(1.0, 0.85, 0.4, 1.0))
 	root_vbox.add_child(title)
 
@@ -151,6 +153,7 @@ func _build_ui() -> void:
 
 	# Detail: recipe name
 	detail_name_label = Label.new()
+	detail_name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	detail_name_label.add_theme_font_size_override("font_size", 16)
 	detail_name_label.add_theme_color_override("font_color", Color(1.0, 0.9, 0.5, 1.0))
 	detail_name_label.visible = false
@@ -207,7 +210,7 @@ func _build_ui() -> void:
 	# Craft button
 	craft_button = Button.new()
 	craft_button.text = "Craft"
-	craft_button.custom_minimum_size = Vector2(120, 36)
+	craft_button.custom_minimum_size = Vector2(150, 52)
 	craft_button.disabled = true
 	craft_button.visible = false
 	craft_button.pressed.connect(_on_craft_pressed)
@@ -221,7 +224,7 @@ func _create_category_tabs() -> void:
 	for child in category_tabs.get_children():
 		child.queue_free()
 
-	var categories := ["All", "Augments", "Buffs"]
+	var categories := ["All", "Stones", "Buffs"]
 	var btn_group := ButtonGroup.new()
 
 	for cat_name in categories:
@@ -229,8 +232,8 @@ func _create_category_tabs() -> void:
 		btn.text = cat_name
 		btn.toggle_mode = true
 		btn.button_group = btn_group
-		btn.custom_minimum_size = Vector2(80, 28)
-		btn.add_theme_font_size_override("font_size", 13)
+		btn.custom_minimum_size = Vector2(100, 48)
+		btn.add_theme_font_size_override("font_size", 18)
 		if cat_name == "All":
 			btn.button_pressed = true
 		btn.pressed.connect(_on_category_tab_pressed.bind(cat_name))
@@ -264,36 +267,39 @@ func _populate_recipe_list() -> void:
 func _create_recipe_list_row(recipe: CraftingRecipe) -> PanelContainer:
 	var row := PanelContainer.new()
 	row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	row.custom_minimum_size.y = 40
+	row.custom_minimum_size.y = 56
 
 	var is_selected := (selected_recipe != null and selected_recipe.id == recipe.id)
 	var can_craft_any := player_inventory != null and recipe.get_highest_craftable_tier(player_inventory) > 0
 
 	# Styles
 	var style_normal := StyleBoxFlat.new()
-	style_normal.set_corner_radius_all(4)
-	style_normal.set_border_width_all(1)
+	style_normal.set_corner_radius_all(0)
+	style_normal.set_border_width_all(2)
+	style_normal.set_content_margin_all(6)
 
 	if is_selected:
-		style_normal.bg_color = Color(0.2, 0.25, 0.35, 0.9)
-		style_normal.border_color = Color(0.6, 0.7, 1.0, 1.0)
+		style_normal.bg_color = Color("423940")
+		style_normal.border_color = UiTheme.C_GOLD
 	elif can_craft_any:
-		style_normal.bg_color = Color(0.12, 0.12, 0.12, 0.6)
+		style_normal.bg_color = Color("242126")
 		style_normal.border_color = Color(0.4, 0.5, 0.3, 0.8)
 	else:
-		style_normal.bg_color = Color(0.08, 0.08, 0.08, 0.5)
-		style_normal.border_color = Color(0.2, 0.2, 0.2, 0.6)
+		style_normal.bg_color = Color("242126")
+		style_normal.border_color = Color("69616c")
 
 	var style_hover := StyleBoxFlat.new()
-	style_hover.bg_color = Color(0.2, 0.22, 0.28, 0.8)
-	style_hover.border_color = Color(0.6, 0.6, 0.3, 1.0)
+	style_hover.bg_color = Color("423940")
+	style_hover.border_color = UiTheme.C_GOLD
 	style_hover.set_border_width_all(2)
-	style_hover.set_corner_radius_all(4)
+	style_hover.set_content_margin_all(6)
 
 	row.add_theme_stylebox_override("panel", style_normal)
 
 	var btn := Button.new()
 	btn.flat = true
+	for state in ["normal", "hover", "pressed", "disabled"]:
+		btn.add_theme_stylebox_override(state, StyleBoxEmpty.new())
 	btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	btn.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	btn.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
@@ -305,6 +311,9 @@ func _create_recipe_list_row(recipe: CraftingRecipe) -> PanelContainer:
 	# Recipe name label
 	var name_lbl := Label.new()
 	name_lbl.text = recipe.recipe_name
+	name_lbl.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	name_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	name_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	name_lbl.add_theme_font_size_override("font_size", 13)
 	name_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	if not can_craft_any:
@@ -316,7 +325,7 @@ func _create_recipe_list_row(recipe: CraftingRecipe) -> PanelContainer:
 
 func _get_filtered_recipes() -> Array:
 	match current_category:
-		"Augments":
+		"Stones":
 			return RecipeDatabase.get_recipes_by_category(CraftingRecipe.RecipeCategory.AUGMENT)
 		"Buffs":
 			return RecipeDatabase.get_recipes_by_category(CraftingRecipe.RecipeCategory.CONSUMABLE_BUFF)
@@ -431,6 +440,8 @@ func _rebuild_ingredients() -> void:
 		var has_enough := owned_qty >= required_qty
 		var lbl := Label.new()
 		lbl.text = "%s  (%d/%d)" % [display_name, owned_qty, required_qty]
+		lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		lbl.add_theme_font_size_override("font_size", 12)
 		lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		if has_enough:
@@ -465,6 +476,7 @@ func _rebuild_output_preview() -> void:
 	icon_rect.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
 	icon_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	icon_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	icon_rect.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	var icon: Texture2D = _get_item_icon(result_item)
 	if icon:
 		icon_rect.texture = icon
@@ -474,6 +486,8 @@ func _rebuild_output_preview() -> void:
 	var name_lbl := Label.new()
 	var qty_text := " x%d" % result_qty if result_qty > 1 else ""
 	name_lbl.text = result_item.name + qty_text
+	name_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	name_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	name_lbl.add_theme_font_size_override("font_size", 14)
 	name_lbl.add_theme_color_override("font_color", result_item.get_rarity_color())
 	name_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -486,6 +500,7 @@ func _rebuild_output_preview() -> void:
 	if stats_text != "":
 		var stats_lbl := Label.new()
 		stats_lbl.text = stats_text
+		stats_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		stats_lbl.add_theme_font_size_override("font_size", 11)
 		stats_lbl.modulate = Color(0.7, 0.9, 0.7, 1.0)
 		stats_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -495,23 +510,19 @@ func _rebuild_output_preview() -> void:
 func _get_output_stats_text(item: ItemData) -> String:
 	var parts: Array[String] = []
 
-	if item.attack_bonus > 0:
-		parts.append("+%d ATK" % item.attack_bonus)
-	if item.defense_bonus > 0:
-		parts.append("+%d DEF" % item.defense_bonus)
-	if item.health_bonus > 0:
-		parts.append("+%d HP" % item.health_bonus)
-	if item.speed_bonus > 0:
-		parts.append("+%.0f SPD" % item.speed_bonus)
+	if item.get_scaled_attack_bonus() > 0:
+		parts.append("+%d ATK" % item.get_scaled_attack_bonus())
+	if item.get_scaled_defense_bonus() > 0:
+		parts.append("+%d DEF" % item.get_scaled_defense_bonus())
+	if item.get_scaled_health_bonus() > 0:
+		parts.append("+%d HP" % item.get_scaled_health_bonus())
+	if item.get_scaled_speed_bonus() > 0:
+		parts.append("+%.0f SPD" % item.get_scaled_speed_bonus())
 
-	if item.item_type == ItemData.ItemType.AUGMENT:
-		match item.augment_type:
-			ItemData.AugmentType.PASSIVE_EFFECT:
-				parts.append(_get_passive_effect_text(item.passive_effect, item.passive_value))
-			ItemData.AugmentType.ACTIVE_SKILL:
-				parts.append("Skill: %s" % item.active_skill_id)
-			ItemData.AugmentType.TIMED_BUFF:
-				parts.append("Duration: %.0fs" % item.buff_duration)
+	if item.is_gem():
+		parts.append(GemCatalog.describe(item.id))
+	elif item.is_timed_buff():
+		parts.append("Duration: %.0fs" % item.buff_duration)
 
 	return "  ".join(parts)
 

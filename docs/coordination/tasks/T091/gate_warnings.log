@@ -1,0 +1,92 @@
+/home/thanh/Documents/1.Projects/treasure-hunter/art/docs/coordination/tasks/T091/render.log:2: WARNING: XCreateIC couldn't create wd.xic.
+/home/thanh/Documents/1.Projects/treasure-hunter/art/docs/coordination/tasks/T091/render.log:4: WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+/tmp/opencode/T091/gate/AppearanceTests.log:5: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/AppearanceTests.log:9: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/AudioServiceTests.log:6: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/BossTests.log:6: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/CombatTests.log:6: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/InventoryTransactionTests.log:8: ERROR: ShopComponent: Item 'missing_item' not found in ItemDatabase!
+/tmp/opencode/T091/gate/InventoryTransactionTests.log:14: WARNING: [SaveService] Refusing to write an invalid snapshot
+/tmp/opencode/T091/gate/InventoryTransactionTests.log:23: WARNING: [SaveService] Refusing to write an invalid snapshot
+/tmp/opencode/T091/gate/InventoryTransactionTests.log:33: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/InventoryTransactionTests.log:35: ERROR: 4 resources still in use at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/LegacySystemTests.log:14: ERROR: Parse JSON failed. Error at line 0: Expected key
+/tmp/opencode/T091/gate/LegacySystemTests.log:21: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:28: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:35: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:42: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:49: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:56: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:63: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:70: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:77: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:84: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:91: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:98: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:105: WARNING: [SaveService] Refusing to write an invalid snapshot
+/tmp/opencode/T091/gate/LegacySystemTests.log:113: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:120: ERROR: Parse JSON failed. Error at line 0: Expected key
+/tmp/opencode/T091/gate/LegacySystemTests.log:129: ERROR: Parse JSON failed. Error at line 0: Expected key
+/tmp/opencode/T091/gate/LegacySystemTests.log:136: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/LegacySystemTests.log:143: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/LegacySystemTests.log:147: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/LegacySystemTests.log:152: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/OverworldTests.log:11: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/SaveFixtureTests.log:5: ERROR: Parse JSON failed. Error at line 136: Unterminated string
+/tmp/opencode/T091/gate/SaveFixtureTests.log:12: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+/tmp/opencode/T091/gate/SaveFixtureTests.log:19: ERROR: Parse JSON failed. Error at line 136: Unterminated string
+/tmp/opencode/T091/gate/SaveFixtureTests.log:27: ERROR: Parse JSON failed. Error at line 136: Unterminated string
+/tmp/opencode/T091/gate/SaveFixtureTests.log:34: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+/tmp/opencode/T091/gate/SaveFixtureTests.log:41: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+/tmp/opencode/T091/gate/SaveFixtureTests.log:48: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+/tmp/opencode/T091/gate/SaveFixtureTests.log:55: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+/tmp/opencode/T091/gate/SaveFixtureTests.log:62: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:5: ERROR: Parse JSON failed. Error at line 0: Expected key
+/tmp/opencode/T091/gate/SurvivalTests.log:12: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:19: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:26: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:33: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:40: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:47: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:54: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:61: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:68: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:75: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:82: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:89: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:96: WARNING: [SaveService] Refusing to write an invalid snapshot
+/tmp/opencode/T091/gate/SurvivalTests.log:104: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:111: ERROR: Parse JSON failed. Error at line 0: Expected key
+/tmp/opencode/T091/gate/SurvivalTests.log:120: ERROR: Parse JSON failed. Error at line 0: Expected key
+/tmp/opencode/T091/gate/SurvivalTests.log:127: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+/tmp/opencode/T091/gate/SurvivalTests.log:134: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/SurvivalTests.log:138: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/SurvivalTests.log:143: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/ThsLanTwoPeerSimulationTests.log:5: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+/tmp/opencode/T091/gate/ThsLanTwoPeerSimulationTests.log:9: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+/tmp/opencode/T091/gate/ThsLanTwoPeerSimulationTests.log:13: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+/tmp/opencode/T091/gate/ThsLogicTests.log:41: ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+/tmp/opencode/T091/gate/ThsLogicTests.log:48: ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+/tmp/opencode/T091/gate/ThsLogicTests.log:66: ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+/tmp/opencode/T091/gate/ThsLogicTests.log:73: ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+/tmp/opencode/T091/gate/ThsLogicTests.log:79: WARNING: [ThsBoxResolver] Box ID 38 has 2 entries, but none matched discriminator rare_type 99
+/tmp/opencode/T091/gate/ThsLogicTests.log:86: WARNING: [ThsContentDatabase] Currency ID 22 has 2 entries, but none matched discriminator 'unknown'
+/tmp/opencode/T091/gate/ThsLogicTests.log:93: ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+/tmp/opencode/T091/gate/ThsLogicTests.log:101: WARNING: [ThsContentDatabase] Duplicate ID 0: T005 fixture
+/tmp/opencode/T091/gate/ThsLogicTests.log:107: ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+/tmp/opencode/T091/gate/ThsLogicTests.log:113: ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+/tmp/opencode/T091/gate/ThsLogicTests.log:119: ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+/tmp/opencode/T091/gate/ThsLogicTests.log:125: ERROR: [ThsContentDatabase] Ambiguous catalog ID 0 (2 records)
+/tmp/opencode/T091/gate/ThsLogicTests.log:132: ERROR: [ThsContentDatabase] Invalid parallel season rewards: 0
+/tmp/opencode/T091/gate/ThsLogicTests.log:139: ERROR: [ThsContentDatabase] Expected array: T005 invalid root
+/tmp/opencode/T091/gate/ThsLogicTests.log:148: WARNING: Player: HUD not found, adding inventory panel to self
+/tmp/opencode/T091/gate/ThsLogicTests.log:152: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:28: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:35: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:42: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:49: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:56: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:64: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:71: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:78: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+/tmp/opencode/T091/gate/ThsSaveCompatibilityTests.log:85: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup

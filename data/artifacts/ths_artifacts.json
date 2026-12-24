@@ -1,0 +1,5753 @@
+[
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 222,
+    "name": "Artifact_0",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 5.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 20.0,
+        "minValue": 20.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 5.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 200000.0,
+        "minValue": 200000.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      937
+    ],
+    "icon_url": "",
+    "id": 267,
+    "name": "Buff Damage",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      938
+    ],
+    "icon_url": "",
+    "id": 268,
+    "name": "Buff Damage AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      939
+    ],
+    "icon_url": "",
+    "id": 269,
+    "name": "Nerf Damage",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 270,
+    "name": "Attack AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      1101
+    ],
+    "icon_url": "",
+    "id": 271,
+    "name": "Heal AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      1100
+    ],
+    "icon_url": "",
+    "id": 272,
+    "name": "Heal",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      940
+    ],
+    "icon_url": "",
+    "id": 273,
+    "name": "Buff Speed",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      941
+    ],
+    "icon_url": "",
+    "id": 274,
+    "name": "Buff Critical",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      942
+    ],
+    "icon_url": "",
+    "id": 275,
+    "name": "Buff Critical Bonus",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      943
+    ],
+    "icon_url": "",
+    "id": 276,
+    "name": "Buff Accuracy",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      944
+    ],
+    "icon_url": "",
+    "id": 277,
+    "name": "Buff Counter Attack",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      945
+    ],
+    "icon_url": "",
+    "id": 278,
+    "name": "Buff Defense",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      946
+    ],
+    "icon_url": "",
+    "id": 279,
+    "name": "Buff Dodge",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      947
+    ],
+    "icon_url": "",
+    "id": 280,
+    "name": "Buff Lifesteal",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      948
+    ],
+    "icon_url": "",
+    "id": 281,
+    "name": "Buff Health",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      949
+    ],
+    "icon_url": "",
+    "id": 282,
+    "name": "Buff Speed AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      950
+    ],
+    "icon_url": "",
+    "id": 283,
+    "name": "Buff Critical AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      951
+    ],
+    "icon_url": "",
+    "id": 284,
+    "name": "Buff Critical Bonus AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      952
+    ],
+    "icon_url": "",
+    "id": 285,
+    "name": "Buff Accuracy AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      953
+    ],
+    "icon_url": "",
+    "id": 286,
+    "name": "Buff Counter Attack AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      954
+    ],
+    "icon_url": "",
+    "id": 287,
+    "name": "Buff Defense AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      955
+    ],
+    "icon_url": "",
+    "id": 288,
+    "name": "Buff Dodge AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      956
+    ],
+    "icon_url": "",
+    "id": 289,
+    "name": "Buff Lifesteal AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      957
+    ],
+    "icon_url": "",
+    "id": 290,
+    "name": "Buff Health AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      958
+    ],
+    "icon_url": "",
+    "id": 291,
+    "name": "Nerf Speed",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      959
+    ],
+    "icon_url": "",
+    "id": 292,
+    "name": "Nerf Critical",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      960
+    ],
+    "icon_url": "",
+    "id": 293,
+    "name": "Nerf Critical Bonus",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      961
+    ],
+    "icon_url": "",
+    "id": 294,
+    "name": "Nerf Accuracy",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      962
+    ],
+    "icon_url": "",
+    "id": 295,
+    "name": "Nerf Counter Attack",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      963
+    ],
+    "icon_url": "",
+    "id": 296,
+    "name": "Nerf Defense",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      964
+    ],
+    "icon_url": "",
+    "id": 297,
+    "name": "Nerf dodge",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      965
+    ],
+    "icon_url": "",
+    "id": 298,
+    "name": "Nerf LifeSteal",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 299,
+    "name": "Poison",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 11,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      966
+    ],
+    "icon_url": "",
+    "id": 928,
+    "name": "Buff Multitarget",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      967
+    ],
+    "icon_url": "",
+    "id": 929,
+    "name": "Buff Multitarget AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      968
+    ],
+    "icon_url": "",
+    "id": 930,
+    "name": "Nerf Multitarget",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      969
+    ],
+    "icon_url": "",
+    "id": 931,
+    "name": "Buff Poison",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      970
+    ],
+    "icon_url": "",
+    "id": 932,
+    "name": "Buff Poison AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      971
+    ],
+    "icon_url": "",
+    "id": 933,
+    "name": "Nerf Poison",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      972
+    ],
+    "icon_url": "",
+    "id": 934,
+    "name": "Buff Freeze",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      973
+    ],
+    "icon_url": "",
+    "id": 935,
+    "name": "Buff Freeze AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      974
+    ],
+    "icon_url": "",
+    "id": 936,
+    "name": "Nerf Freeze",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 937,
+    "name": "Buff Damage_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 938,
+    "name": "Buff Damage AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 939,
+    "name": "Nerf Damage_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 940,
+    "name": "Buff Speed_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 941,
+    "name": "Buff Critical_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 942,
+    "name": "Buff Critical Bonus_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 943,
+    "name": "Buff Accuracy_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 944,
+    "name": "Buff Counter Attack_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 945,
+    "name": "Buff Defense_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 946,
+    "name": "Buff Dodge_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 947,
+    "name": "Buff Lifesteal_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 948,
+    "name": "Buff Health_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 949,
+    "name": "Buff Speed AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 950,
+    "name": "Buff Critical AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 951,
+    "name": "Buff Critical Bonus AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 952,
+    "name": "Buff Accuracy AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 953,
+    "name": "Buff Counter Attack AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 954,
+    "name": "Buff Defense AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 955,
+    "name": "Buff Dodge AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 956,
+    "name": "Buff Lifesteal AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 957,
+    "name": "Buff Health AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 958,
+    "name": "Nerf Speed_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 959,
+    "name": "Nerf Critical_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 960,
+    "name": "Nerf Critical Bonus_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 961,
+    "name": "Nerf Accuracy_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 962,
+    "name": "Nerf Counter Attack_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 963,
+    "name": "Nerf Defense_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 964,
+    "name": "Nerf dodge_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 15,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 965,
+    "name": "Nerf LifeSteal_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 966,
+    "name": "Buff Multitarget_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 967,
+    "name": "Buff Multitarget AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 968,
+    "name": "Nerf Multitarget_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 969,
+    "name": "Buff Poison_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 970,
+    "name": "Buff Poison AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 971,
+    "name": "Nerf Poison_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 972,
+    "name": "Buff Freeze_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 973,
+    "name": "Buff Freeze AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 974,
+    "name": "Nerf Freeze_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      1008
+    ],
+    "icon_url": "",
+    "id": 1005,
+    "name": "Buff Fire",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      1009
+    ],
+    "icon_url": "",
+    "id": 1006,
+    "name": "Buff Fire AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      1010
+    ],
+    "icon_url": "",
+    "id": 1007,
+    "name": "Nerf Fire",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1008,
+    "name": "Buff Fire_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1009,
+    "name": "Buff Fire AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1010,
+    "name": "Nerf Fire_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [
+      1099
+    ],
+    "icon_url": "",
+    "id": 1096,
+    "name": "Nerf Heal",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1099,
+    "name": "Nerf Heal_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1100,
+    "name": "Heal_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1101,
+    "name": "Heal AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1858,
+    "name": "Buff Wind",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1859,
+    "name": "Buff Wind AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1860,
+    "name": "Nerf Wind",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1861,
+    "name": "Buff Wind_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1862,
+    "name": "Buff Wind AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 1863,
+    "name": "Nerf Wind_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 2106,
+    "name": "Buff Summon",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 2107,
+    "name": "Buff Summon AOE",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 2108,
+    "name": "Nerf Summon",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.0,
+        "minValue": 0.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 1,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 2109,
+    "name": "Buff Summon_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 2110,
+    "name": "Buff Summon AOE_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "category": "Personal",
+    "craft_outputs": [],
+    "icon_url": "",
+    "id": 2111,
+    "name": "Nerf Summon_1",
+    "rare_type": 0,
+    "rules": {
+      "craft_cost_shard": 1000,
+      "crafted_once": true,
+      "evolving_min_rarity": 4,
+      "usable_in_safe_area": false
+    },
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 60.0,
+        "statDataType": 0,
+        "statType": 13,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 600.0,
+        "minValue": 300.0,
+        "statDataType": 0,
+        "statType": 20,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": -3.0,
+        "minValue": -1.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 22,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 21,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "task_id": "T075",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm ThsAudioEventBridge thuần, ánh xạ 10 lệnh và receipt rương sang cue AudioService hợp lệ; dispatcher an toàn khi null/headless. Suite riêng: 117 checks, 0 failures; gate đầy đủ: 46 passed, 0 failed; không SCRIPT ERROR/Parse Error. Tick hoàn tất cần result.dig bổ sung vì reply runtime hiện không chứa trạng thái đào.",
+  "proposal_vi": "Coordinator xác nhận envelope trình bày result.dig lấy từ get_state_summary().dig; nếu chỉ cho phép reply gốc thì không thể phân biệt tick tiến độ và hoàn tất. Đăng ký suite sau T074. Khi nối UI, chọn duy nhất receipt hoặc GameEvent.chest_opened để tránh phát âm hai lần.",
+  "files_changed": [
+    "sense/systems/audio/ths_audio_event_bridge.gd",
+    "tests/ThsAudioEventBridgeTests.tscn",
+    "tests/ths_audio_event_bridge_tests.gd",
+    "docs/coordination/tasks/T075/report.md",
+    "docs/coordination/tasks/T075/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T075-target/target.log -> exit 0; 117 checks, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T075-tests -> exit 0; 46 passed, 0 failed",
+    "/tmp/opencode/T075-full-gate.log -> full gate summary",
+    "Targeted/full logs -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "ThsAudioEventBridge.resolve_cue_for_command(command: Dictionary, result: Dictionary) -> fresh {should_play: bool, cue_id: String, reason: String}; requires ok=true/reason=applied; unchanged/failure suppressed.",
+    "tick_dig completion requires optional local result.dig = controller.get_state_summary().dig; missing context returns completion_context_required without playback. No controller/save/wire contract changed.",
+    "ThsAudioEventBridge.resolve_cue_for_chest_receipt(receipt: Dictionary) -> fresh resolution; only receipt.applied currency/items considered.",
+    "ThsAudioEventBridge.dispatch_sfx(audio_service: Object, resolution: Dictionary) -> fresh {dispatched: bool, cue_id: String, reason: String}; calls public play_sound, logical dispatch even without streams.",
+    "ThsAudioEventBridge.dispatch_sfx_for_event(audio_service: Object, event_name: String) -> dispatch dictionary; supports AudioService.EVENT_SOUNDS aliases only.",
+    "Mapping: equipment/companions/appearance/guard=upgrade; dig start=attack; completion/arena=loot_pickup; interrupt/clan=button_click; applied chest=chest_open.",
+    "No new signals/autoload hooks. Coordinator must register tests/ThsAudioEventBridgeTests.tscn after T074. Avoid duplicate receipt and GameEvent chest dispatch."
+  ],
+  "risks": [
+    "Coordinator acknowledgment needed for optional detached result.dig context; raw runtime tick replies cannot distinguish progress/completion.",
+    "Logical cue fallback only; no licensed audible assets validated.",
+    "Existing full-suite negative-fixture, TypedArray rejection, missing-HUD and shutdown/leak diagnostics remain; details in report.md.",
+    "Stateless bridge does not deduplicate repeated applied receipts; caller owns exactly-once invocation."
+  ],
+  "next_step_vi": "Review envelope result.dig rồi đăng ký suite và nối UI trong scope tiếp theo."
+}

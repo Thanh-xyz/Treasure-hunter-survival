@@ -1,0 +1,16 @@
+{
+  "task_id": "T048",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "high",
+  "summary_vi": "Service countdown thuần đã commit 1031cb547; suite đích 34 kiểm tra và full gate 38/38 đạt, không có SCRIPT ERROR/Parse Error. Lịch thiếu ngữ cảnh giữ unpublished.",
+  "proposal_vi": "Tích hợp HUD theo hợp đồng trả về; bổ sung region/season epoch nếu cần countdown riêng cho máy chủ hoặc sự kiện theo mùa.",
+  "files_changed": ["sense/systems/world/ths_world_schedule_service.gd", "tests/ThsWorldScheduleTests.tscn", "tests/ths_world_schedule_tests.gd", "tools/run_all_tests.sh", "docs/coordination/tasks/T048/report.md", "docs/coordination/tasks/T048/result.json"],
+  "evidence": ["XDG_DATA_HOME=/tmp/opencode/T048-target/data XDG_CONFIG_HOME=/tmp/opencode/T048-target/cfg godot --headless --path . res://tests/ThsWorldScheduleTests.tscn -> exit 0; 34 checks, 0 failures", "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T048-tests -> exit 0; 38 passed, 0 failed", "No SCRIPT ERROR: or GDScript Parse Error: in retained logs; expected fixture warnings/errors exist", "git diff --check -> pass", "git commit 1031cb547 feat(world): add pure ThsWorldScheduleService for HUD countdowns (T048) -> 6 authorized files only"],
+  "handoff_contracts": ["ThsWorldScheduleService.format_hms(Variant) -> HH:MM:SS or --:--:--", "get_next_arena_countdown(unix_time_sec:int) -> event_name/remaining_sec/formatted/active_now/source_status", "get_next_world_event_countdown(unix_time_sec:int) -> explicitly unpublished absent cadence", "get_daily_reset_countdown(unix_time_sec:int) -> UTC daily boundary", "resolve_hud_event_timers(unix_time_sec:int, active_boss_remaining_sec:Variant=null) -> arena/boss/chest/daily_reset"],
+  "risks": ["Arena combines Asia and EU/US windows because API has no region argument", "Season-day events require season epoch; Final War calendar and chest recurrence remain unpublished", "Existing worktree has unrelated pre-existing changes"],
+  "next_step_vi": "Tích hợp HUD theo countdown contract; cân nhắc thêm region và season epoch nếu cần lịch riêng."
+}

@@ -1,0 +1,51 @@
+{
+  "task_id": "T095",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối T089/T092 vào Collections và Events: overview, lọc 6 section, phân trang collections/artifacts, 4 loại sự kiện, khung rarity và icon có provenance. Banner UTC cập nhật mỗi giây không dựng lại card hay mất scroll. Render 720×1600 kiểm tra 341 card, 0 lỗi; điều hướng đủ 15 view. Unified gate: 54 passed, 0 failed; không SCRIPT ERROR/Parse Error. ADB offline, dùng asset được cấp phép; đã tạo proof hai panel.",
+  "proposal_vi": "Coordinator review và tích hợp commit T095 trên worker/art/base. Giữ caveat reset là mốc UTC toán học, world event chỉ theo cadence công bố; semantic marker không phải artwork chính xác của item. Không cần đổi bridge, save hoặc LAN.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T095/RenderT095.tscn",
+    "docs/coordination/tasks/T095/render_t095.gd",
+    "docs/coordination/tasks/T095/render.log",
+    "docs/coordination/tasks/T095/gate.log",
+    "docs/coordination/tasks/T095/collections.png",
+    "docs/coordination/tasks/T095/artifacts.png",
+    "docs/coordination/tasks/T095/events.png",
+    "docs/coordination/tasks/T095/daily.png",
+    "docs/coordination/tasks/T095/game.png",
+    "docs/coordination/tasks/T095/season.png",
+    "docs/coordination/tasks/T095/vip.png",
+    "docs/coordination/tasks/T095/report.md",
+    "docs/coordination/tasks/T095/result.json",
+    "docs/reports/visual-diffs/T095_collections_events_ui.png"
+  ],
+  "evidence": [
+    "adb_state: offline; tools/adb_inspect.sh status -> ADB_STATUS=offline; fresh live capture not required",
+    "Xvfb Godot 4.6 RenderT095.tscn -> exit 0; 341 cards verified; 0 failures; 15 views navigated; 720x1600 screenshots",
+    "render harness -> All + sections 23/24/25/33/34/35, next/previous pages, all 103 artifacts, all daily/game/season/vip cards; >=480px, non-null verified commercial-use Texture2D, non-question icons, rarity border matches",
+    "live countdown -> HH:MM:SS, second tick observed after 1.2 seconds; card instance and scroll retained",
+    "tools/adb_inspect.sh compare -> docs/reports/visual-diffs/T095_collections_events_ui.png; 1456x1636 labeled two-panel proof",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T095/gate -> exit 0; 54 passed, 0 failed",
+    "All final render/gate logs -> 0 SCRIPT ERROR:; 0 Parse Error:",
+    "git diff --check -> exit 0; authorized paths only; requested scoped commit on worker/art/base"
+  ],
+  "handoff_contracts": [
+    "show_view(view) and view_changed(view) unchanged; 15 views and all legacy datasets retained; seven top-level legacy tabs untouched",
+    "CollectionsBridge.get_collection_cards_page receives one-based page and exact section key; UI page state remains zero-based",
+    "EventsLiveCountdown updates label text/overview metadata only; CollectionsOverview/EventsOverview and card bridge_card/icon_node/icon_path metadata available to scoped render tests"
+  ],
+  "risks": [
+    "ADB offline; no fresh reference-game visual parity claim",
+    "Missing artwork uses licensed semantic markers rather than asserted item/event likenesses",
+    "UTC reset is a mathematical boundary, not verified server reset; world timer retains published-cadence/region limitations",
+    "Known fixture/cleanup and Xvfb warnings listed in report.md; no GDScript diagnostics",
+    "Collections sampled across first two pages of each filter; all 2159 collection rows were not rendered"
+  ],
+  "next_step_vi": "Coordinator review commit T095 và tích hợp vào develop."
+}

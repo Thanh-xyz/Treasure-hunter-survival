@@ -1,0 +1,762 @@
+[
+  {
+    "arenaType": 1,
+    "itemPacks": [
+      {
+        "itemClass": 4,
+        "itemId": 5,
+        "number": 1,
+        "rareType": 0,
+        "level": 0
+      }
+    ],
+    "winScore": 1,
+    "earlyRegistrationTime": 300.0,
+    "preparationTime": 5.0,
+    "endMatchTime": 5.0,
+    "matchDuration": 120.0,
+    "centerX": 0.0,
+    "centerY": -40.0,
+    "prefabName": "Arena 1",
+    "npcPrefabName": "Spartax",
+    "revivePosX": -2.0,
+    "revivePosY": -34.0,
+    "startDay": 12,
+    "endDay": 18,
+    "gameEventTimes": [
+      {
+        "dayOfWeek": -1,
+        "timeStart": "08:30:00.000Z",
+        "timeEnd": "09:30:00.000Z",
+        "timeType": 0
+      },
+      {
+        "dayOfWeek": -1,
+        "timeStart": "13:30:00.000Z",
+        "timeEnd": "15:30:00.000Z",
+        "timeType": 0
+      }
+    ],
+    "id": 0,
+    "languageItem": [
+      {
+        "Name": "Arena_0",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "arenaType": 3,
+    "itemPacks": [
+      {
+        "itemClass": 4,
+        "itemId": 5,
+        "number": 1,
+        "rareType": 0,
+        "level": 0
+      }
+    ],
+    "winScore": 1,
+    "earlyRegistrationTime": 3.0,
+    "preparationTime": 10.0,
+    "endMatchTime": 5.0,
+    "matchDuration": 180.0,
+    "centerX": 0.0,
+    "centerY": -68.0,
+    "prefabName": "ClanArena",
+    "npcPrefabName": "Maximus",
+    "revivePosX": 0.0,
+    "revivePosY": -58.0,
+    "startDay": 16,
+    "endDay": 99,
+    "gameEventTimes": [
+      {
+        "dayOfWeek": -1,
+        "timeStart": "10:00:00.000Z",
+        "timeEnd": "11:00:00.000Z",
+        "timeType": 0
+      },
+      {
+        "dayOfWeek": -1,
+        "timeStart": "16:00:00.000Z",
+        "timeEnd": "17:00:00.000Z",
+        "timeType": 0
+      }
+    ],
+    "id": 1,
+    "languageItem": [
+      {
+        "Name": "Arena_1",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "arenaType": 1,
+    "itemPacks": [
+      {
+        "itemClass": 4,
+        "itemId": 5,
+        "number": 1,
+        "rareType": 0,
+        "level": 0
+      }
+    ],
+    "winScore": 1,
+    "earlyRegistrationTime": 300.0,
+    "preparationTime": 5.0,
+    "endMatchTime": 5.0,
+    "matchDuration": 120.0,
+    "centerX": 19.0,
+    "centerY": -40.0,
+    "prefabName": "Arena 2",
+    "npcPrefabName": "Spartax",
+    "revivePosX": 17.0,
+    "revivePosY": -34.0,
+    "startDay": 12,
+    "endDay": 18,
+    "gameEventTimes": [
+      {
+        "dayOfWeek": -1,
+        "timeStart": "08:30:00.000Z",
+        "timeEnd": "09:30:00.000Z",
+        "timeType": 0
+      },
+      {
+        "dayOfWeek": -1,
+        "timeStart": "13:30:00.000Z",
+        "timeEnd": "15:30:00.000Z",
+        "timeType": 0
+      }
+    ],
+    "id": 2,
+    "languageItem": [
+      {
+        "Name": "Arena_2",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "arenaType": 5,
+    "itemPacks": [
+      {
+        "itemClass": 4,
+        "itemId": 5,
+        "number": 1,
+        "rareType": 0,
+        "level": 0
+      }
+    ],
+    "winScore": 1,
+    "earlyRegistrationTime": 3.0,
+    "preparationTime": 60.0,
+    "endMatchTime": 2.0,
+    "matchDuration": 660.0,
+    "centerX": -700.0,
+    "centerY": 0.0,
+    "prefabName": "Arena TeamBattle",
+    "npcPrefabName": "Maximus",
+    "revivePosX": -700.0,
+    "revivePosY": 17.0,
+    "startDay": 30,
+    "endDay": 99,
+    "gameEventTimes": [
+      {
+        "dayOfWeek": -1,
+        "timeStart": "07:40:00.000Z",
+        "timeEnd": "08:15:00.000Z",
+        "timeType": 0
+      },
+      {
+        "dayOfWeek": -1,
+        "timeStart": "13:40:00.000Z",
+        "timeEnd": "14:15:00.000Z",
+        "timeType": 0
+      }
+    ],
+    "id": 3,
+    "languageItem": [
+      {
+        "Name": "Arena_3",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": false
+  }
+]

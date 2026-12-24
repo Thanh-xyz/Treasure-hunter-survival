@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "386304914239",
+    "project_id": "treasure-hunter---survival",
+    "storage_bucket": "treasure-hunter---survival.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386304914239:android:3867ed5d8730ffb085d98a",
+        "android_client_info": {
+          "package_name": "com.megacombat.treasurehunter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGC7X3w2mjLbQJPJ_95WCTa0BBGq9txwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      },
+      "admob_app_id": "ca-app-pub-6818802678275174~2934972255"
+    }
+  ],
+  "configuration_version": "1"
+}

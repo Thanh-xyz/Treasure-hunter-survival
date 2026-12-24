@@ -1,0 +1,40 @@
+{
+  "task_id": "T084",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm start_arena_match xác định, summary Arena tách rời và kiểm thử chuỗi thắng/thua/hòa, replay, client, JSON/LAN. Giữ nguyên 611 assertions cũ; suite runtime đạt 918 assertions, 0 lỗi. Bốn suite mục tiêu đều đạt; full gate 49 passed, 0 failed; không có SCRIPT ERROR hoặc Parse Error. Giữ đúng luật nguồn: Clan sàn 0, PvP sàn 1 và bị loại; không đổi save/protocol v8.",
+  "proposal_vi": "T080 gọi start_arena_match ở offline/host, đọc arena.actor_id/score/wins/losses/draws/match_active và match_id, rồi dùng record_arena_result với result Dictionary và coin_points_basis hiện có. Không đổi API settlement thành chuỗi. Đây là khởi tạo phiên tạm có đối thủ tổng hợp, không phải đăng ký sự kiện trả phí hoặc matchmaking thật. Coordinator review trước khi tích hợp.",
+  "files_changed": [
+    "sense/systems/runtime/ths_meta_runtime_controller.gd",
+    "tests/ths_meta_runtime_controller_tests.gd",
+    "docs/coordination/tasks/T084/report.md",
+    "docs/coordination/tasks/T084/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T084/targeted/ThsMetaRuntimeControllerTests.log -> exit 0; 918 assertions, 0 failures",
+    "/tmp/opencode/T084/targeted/ThsLanTwoPeerSimulationTests.log -> exit 0; 43 assertions, 0 failures",
+    "/tmp/opencode/T084/targeted/ThsGameStateMetaBridgeTests.log -> exit 0; 263 assertions, 0 failures",
+    "/tmp/opencode/T084/targeted/ThsSaveCompatibilityTests.log -> exit 0; 469979 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T084/gate -> exit 0; 49 passed, 0 failed",
+    "/tmp/opencode/T084/gate/validate_ths_data.log -> 0 Errors, 2 Warnings",
+    "Recursive targeted/gate log scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "dispatch_command({type:start_arena_match, actor_id?:String, mode?:String, division?:int}); defaults local_player/pvp/1; offline and host only",
+    "get_state_summary().arena preserves prior keys and adds detached actor_id, match_id, score, wins, losses, draws, match_active",
+    "Existing record_arena_result Dictionary payload, request receipts and explicit coin_points_basis policy remain unchanged",
+    "Additive transient authority.arena.runtime_session pointer round-trips through JSON and ThsLanSyncEnvelopeService; save/protocol remain v8"
+  ],
+  "risks": [
+    "Published PvP floor is 1 with elimination; only Clan floor is exactly 0. Both are tested and unchanged.",
+    "Trusted ephemeral setup uses synthetic fighters/tickets, not production registration, live wallet admission or matchmaking.",
+    "Unbounded session receipt history can eventually exceed the existing 64-KiB envelope limit; no replay history is discarded.",
+    "Existing fixture diagnostics and legacy resource/HUD warnings remain in retained logs; all strict gates pass."
+  ],
+  "next_step_vi": "Coordinator review commit T084 và tích hợp T080 qua API start/summary/settlement đã mô tả."
+}

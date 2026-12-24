@@ -1,0 +1,48 @@
+{
+  "task_id": "T064",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối Shield với Guard qua GameState, đếm ngược hàng stat thứ 9 và hiển thị active/cooldown/ready. Gear có Equip/Unequip, badge Equipped và Session Loadout cập nhật theo signal, không ghi save hoặc tự tạo rolled stats. Render Xvfb 720×1600: 428 assertions, 403 cards/15 views, 0 lỗi; gate 42 passed, 0 failed; không có SCRIPT ERROR hay Parse Error.",
+  "proposal_vi": "Coordinator cross-review và tích hợp commit T064. Giữ Guard là timer session do MobileHUD tick mỗi giây; nếu cần chạy khi HUD không tồn tại, tạo task hệ thống riêng. Không suy diễn stat roll từ catalog bounds: header hiện tổng rolled stats có sẵn, còn card preview mới chỉ đổi slot.",
+  "files_changed": [
+    "sense/ui/mobile/mobile_hud.gd",
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T064/RenderInteractive.tscn",
+    "docs/coordination/tasks/T064/render.gd",
+    "docs/coordination/tasks/T064/render.log",
+    "docs/coordination/tasks/T064/gate.log",
+    "docs/coordination/tasks/T064/diagnostics.log",
+    "docs/coordination/tasks/T064/hud_guard_active.png",
+    "docs/coordination/tasks/T064/gear_equipped.png",
+    "docs/coordination/tasks/T064/reference_20261223-200221.png",
+    "docs/coordination/tasks/T064/reference_hud_comparison.png",
+    "docs/coordination/tasks/T064/report.md",
+    "docs/coordination/tasks/T064/result.json",
+    "docs/reports/visual-diffs/T064_interactive_guard_gear.png"
+  ],
+  "evidence": [
+    "adb_state: online; tools/adb_inspect.sh status -> SM_A047F, 720x1600; read-only capture stored under T064",
+    "Xvfb RenderInteractive.tscn with isolated XDG storage -> exit 0; 428 assertions, 403 cards across 15 views/all datasets, 0 failures",
+    "Actual GUI clicks -> Shield 00:00:05, process tick 00:00:04, expiry/cooldown/ready; Gear equip/unequip revisions and reactive badges/header pass",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T064/gate -> exit 0; 42 passed, 0 failed",
+    "Scan of 43 render/suite logs -> 0 SCRIPT ERROR:, 0 Parse Error:; accepted fixture/runtime warnings listed in diagnostics.log",
+    "hud_guard_active.png and gear_equipped.png -> 720x1600 each; requested montage -> 1456x1636",
+    "git diff --check -> exit 0; authorized paths only, unrelated baseline untracked files excluded from commit"
+  ],
+  "handoff_contracts": [
+    "GameState.dispatch_meta_command(Dictionary), get_meta_runtime_summary(), meta_runtime_updated(summary) unchanged",
+    "Guard commands: activate_guard; tick_guard with integer delta_sec; one-second HUD-owned session ticks",
+    "Gear commands: equip_gear_card with card {id}; unequip_gear_slot with resolved lowercase slot; no invented rolls or save writes",
+    "UI nodes: ShieldButton, SessionLoadout, per-card GearEquipButton/GearSessionAction; 15 views and seven legacy tabs preserved"
+  ],
+  "risks": [
+    "Guard remains the existing transient timer policy, not new damage mitigation; timing requires the active MobileHUD",
+    "Session gear preview does not assert inventory ownership; cards without rolled_stats intentionally contribute no aggregate rolled stats",
+    "Accepted existing fixture warnings, ObjectDB/resource exit warnings and X11/V-Sync render warnings remain documented; coordinator cross-review pending"
+  ],
+  "next_step_vi": "Coordinator cross-review và tích hợp commit T064; không push/PR khi chưa được yêu cầu."
+}

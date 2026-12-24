@@ -1,0 +1,517 @@
+assembly,namespace,class,category,instance_count,example_game_objects,asset_files
+UnityEngine.UI,UnityEngine.UI,Image,ui,19099,-20_R_Arm;ActionDropDown;Body;Cloud (2);FAQCellView;Icon;IconChest;IconLockSlot;Image;ItemUI_CollectionView (3);ItemUI_CollectionView (7);Label;Lamp (1);Line;Popup;RewardCellView;RewardSlot_Random;Roof (5);Roof (7);Tree1 (4),level0;level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Text,ui,4199,AnswerText;ChatLink;ClanLevel;Description;Label;LabelEndIn;Level;Message;NumberBuildingText;QuestionText;Score;ScoreText;SeasonDay;Text;Text (Legacy);Text (TMP);Title;TrophyText;UsedTH Number;Username,level0;level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Outline,ui,3090,Background;ChatLink;ClanName;Description;EventName;Image;Level;Name;NumberBuildingText;Panel;Progress;Rank;RewardGold;ScoreText;Text;Text (Legacy);Text (TMP);Text (TMP) (1);TrophyText;Username,level1;sharedassets1.assets
+Assembly-CSharp,,SortingObject,misc,2955,Birthday_Baloon (2);Fan;Image;Lamp (28);LunarNewYear_Coin (2);LunarNewYear_Coin (7);LunarNewYear_FireworkBox (7);LunarNewYear_Pillard;Selection(3) (12);Selection(3) (25);Selection(3) (32);SparkSpread (1);Sprite;SpriteBottom;Tournament_Grass (12);Tournament_Rock (2);Tournament_Rock 1;Village_Gate (19);Village_Gate (34);Village_Gate (9),level1;sharedassets1.assets
+Assembly-CSharp,,TweenUI,ui,1922,BG;BoxUI;BoxUI_Stockable;Button Buy;Cancel;Chat;ClaimButton;CloudRight;Glow;GoButton;ItemInfo;ItemUI_CollectionView;ItemUI_CollectionView (1);ItemUI_NFT;NPCs;Pumpkin;QuestReward;Text;TitleInfo;Unlock Quest,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Button,ui,1711,Accept;BG;Button;Buy;ChatLink;ClaimButton;ClaimsButton;ClanFlag;ClanSearchCellView;Clock;FAQCellView;GoButton;Icon;LeaderboardButton;MemberChatCellView;RerollButton;Reward;RewardSlot_Random;RewardSlot_Specific;Unlock Quest,level1;sharedassets1.assets
+Assembly-CSharp,,ItemUI,inventory_items,1272,ItemUI_CollectionView;ItemUI_CollectionView (1);ItemUI_CollectionView (2);ItemUI_CollectionView (3);ItemUI_CollectionView (4);ItemUI_CollectionView (5);ItemUI_CollectionView (6);ItemUI_CollectionView (7);ItemUI_CraftMaterial (13);ItemUI_CraftMaterial (38);ItemUI_IngredientCraft (7);ItemUI_NFT;RewardSeasonUI_Currency;RewardSeasonUI_Random;RewardSeasonUI_Specific;RewardSlot_Currency;RewardSlot_Random;RewardSlot_Random (1);RewardSlot_Specific;RewardSlot_Specific (1),level1;sharedassets1.assets
+Assembly-CSharp,,MCPButton,ui,1115,ItemUI;ItemUI_CollectionView;ItemUI_CollectionView (1);ItemUI_CollectionView (2);ItemUI_CollectionView (3);ItemUI_CollectionView (4);ItemUI_CollectionView (5);ItemUI_CollectionView (6);ItemUI_CollectionView (7);ItemUI_CraftMaterial (11);ItemUI_CraftMaterial (12);ItemUI_CraftMaterial (17);ItemUI_CraftMaterial (2);ItemUI_CraftMaterial (4);ItemUI_CraftMaterial (5);ItemUI_CraftMaterial (7);ItemUI_Inventory (1);ItemUI_Inventory (2);ItemUI_Inventory (3);ItemUI_NFT,level1;sharedassets1.assets
+Assembly-CSharp,,TabButtonUI,ui,1005,Accept;Button Buy;ButtonQuit;Cancel;Chat;ClaimButton;EquipmentSet 3;HidenStat (5);HidenStat (9);Icon;IngredientTab;ItemUI_CollectionTitleView;Reject;RerollButton;Reward;SendGift;StatUI (5);StatUI (7);Unlock Quest;UnlockNextDay,level1;sharedassets1.assets
+Assembly-CSharp,,LanguageUI,ui,784,BanText;CraftTitle;Dependency;Dialog;GoButton;Label;LabelEndIn;LableStartIn;Name;Name (TMP);Name (TMP) (1);PlayerName (2);ProgressText;QuestDescription;Text;Text (Legacy);Text (Legacy) (1);Text (TMP);Tip;Title,level1;sharedassets1.assets
+Unity.TextMeshPro,TMPro,TextMeshPro,misc,632,ChatText;Clan1;Clan2;ClanName;ClanName (1);ClanName (2);ClanName (3);ClanNameIcon;ClaneName;CountDownTExt;HpPercent;PlayerName;PlayerName (1);PlayerName (2);Text (TMP);Text (TMP) (1);Text (TMP) (2);Time;Title;Value,level1;sharedassets1.assets
+Assembly-CSharp,MCP.Ability,HealthPercentCondition,combat,581,Health less than 10%;Health less than 15%;Health less than 2%;Health less than 20%;Health less than 25%;Health less than 30%;Health less than 38%;Health less than 40%;Health less than 43.4%;Health less than 45%;Health less than 5%;Health less than 50%;Health less than 60%;Health less than 63%;Health less than 7%;Health less than 75%;Health less than 77%;Health less than 80%;Health less than 90%;Health less than 93%,sharedassets1.assets
+Assembly-CSharp,,FAQDataSO,misc,542,Ingredient_Accuracy_Wiki;Ingredient_Counterattack_Wiki;Ingredient_CraftChance_Wiki;Ingredient_CriticalBonus_Wiki;Ingredient_Critical_Wiki;Ingredient_Damage_Wiki;Ingredient_Defense_Wiki;Ingredient_DiamondRate_Wiki;Ingredient_Dodge_Wiki;Ingredient_FireStat_Wiki;Ingredient_FreezeStat_Wiki;Ingredient_GoldRate_Wiki;Ingredient_HealLongTime_Wiki;Ingredient_Health_Wiki;Ingredient_IngredientRate_Wiki;Ingredient_IngredientSlot_Wiki;Ingredient_InventorySlot_Wiki;Ingredient_LifeSteal_Wiki;Ingredient_Luck_Wiki;Ingredient_Multitarget_Wiki,0a58dfcc77b3fd1428aa3d4f47f799f7;23ac54eb1cc440841864868ad70c20bd;2a29ac85608c4814490918f3dc2b5414;44015b8f6f7848c42aa1cf0872655220;4eb4e01277e9b554b9ae242a4afa579f;53137565cc5c963428a09272e55ea8b0;539ac4fb853edc44a9b8d34c5c9b2bc4;6d8c01b1a79d9eb4d96431a3ec3e8788;7469976dd68780b47b68d50419a0be19;792c4b6ddf14ed94e892c09ce0eec0ed;83e7fb96453264444b35f54e6eb31b71;8c9945047df6eff42aeb2c10fbb113e4;94bca290de91d93408b3fbe02e06633b;97be6a92910ee6a49824844ee7d069f0;a0adb7952a548304497c725bee048129;d4fa38f031b8ced4d88236bcb3bb6dc5;e75dda47bcbc5dd45b15616e46e98652;ef83c016106ffec46afae95952d4fd9f;f717ada3234e3934b9372c171f458d4a;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Shadow,ui,494,Button Buy;ButtonOpenHelpPanel;ButtonOpenHelpPanel (1);ButtonQuit;Buy;BuyButton;Cancel;ClaimButton;GoButton;Icon;Label;ProgressPanel;PushToCraft;Rarity;RerollButton;RerollButton (1);SellButton;Unlock Quest;UnlockNextDay;UpgradeButton,level1;sharedassets1.assets
+Assembly-CSharp,,StatUI,ui,468,HidenStat;HidenStat (11);HidenStat (14);HidenStat (2);HidenStat (6);Stat (1);Stat (11);Stat (14);Stat (3);Stat (4);Stat (7);StatUI (10);StatUI (11);StatUI (12);StatUI (13);StatUI (14);StatUI (2);StatUI (21);StatUI (6);StatUI (9),level1
+Assembly-CSharp,,CharacterCopySprite,character,460,Back;Front;FrontFootBottom;FrontFootTop,sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,LayoutElement,ui,447,BG;Boder;DescriptionUI;DescriptionUI (1);DescriptionUI (2);DescriptionUI (3);DescriptionUI (5);DescriptionUI (6);DescriptionUI (7);Detail;Glow;IconVIP;Image;Image (1);Lock;Popup;RewardUI;Score;SeasonUIDefault_Daily;VIPUI,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Mask,ui,435,BG;Background;Content;IconVIP;Image;Layer;Layer (1);Mask;Parent;PayLabel;ProtectedItemsContent;Quest;RectEffectStatusUI;Reward;Scroller;Sky;Snows;Text;Time;Viewport,level1;sharedassets1.assets
+Assembly-CSharp,MCP.Ability,ShockWaveAbility,combat,432,BigBomb_30%;BigBomb_90%;Blossom (1);Blossom (2);Bomb;Cake;IcePillar;IcePillar (1);IcePillarAt30%;IcePillarAt30% (1);IcePillarAt30% (2);IcePillarAt60%;IcePillarAt90% ;Nuke;ShockWave;ShockWave (3);ShockWave (4);ShockWave 30;SwingMace2;VFXHeal,sharedassets1.assets
+Assembly-CSharp,,FontSize,misc,401,ClanName;ClanName (1);ClanName (2);ClanName (3);ClanNameIcon;PlayerName;PlayerName (1);PlayerName (2);Title,level1;sharedassets1.assets
+Assembly-CSharp,,UIMonoBehavior,ui,385,ArenaShopView;ClanQuestUI (1);Ends;Free;Holder;ItemUI_CollectionTitleView;LoginGiftUI;MainQuestUI;MapIngredient;Pay;PlayerQuestsPanel;PoisonSlimeKing;PopupReward;RewardCellView;RewardUi;SeasonDayUI;SeasonUI;StartsIn;TimeLeft;VIPUI,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Toggle,ui,342,Item;StorageToggle;ToggleUI HudSetting;ToggleWatchAd;Toggle_Accuracy_Rare;Toggle_Common;Toggle_Counterattack_Epic;Toggle_CriticalBonus_Legendary;Toggle_Critical_Epic;Toggle_Damage_Common;Toggle_Defense_Rare;Toggle_Epic;Toggle_FreezeStat_Rare;Toggle_IngredientSlot_Epic;Toggle_InventorySlot_Rare;Toggle_Legendary;Toggle_PoisonStat_Legendary;Toggle_Rare;Toggle_Summon_Legendary;Toggle_Wind_Epic,level1;sharedassets1.assets
+Assembly-CSharp,,TooltipFAQ,misc,299,ArenaCoin;Boss;ButtonOpenHelpPanel;CanCraft;CanPutToMarket;CanPutToWallet;Chest;Craft;CurrencyUI_ArenaCoin;CurrencyUI_RexFang;Frame;Icon;IconLockSlot;PK (1);PrefabName(Clone);QuestScore;ResetOnEndSeason;Score;VIP;Warning,level1;sharedassets1.assets
+Assembly-CSharp,,BlockInteractable,misc,284,Button;Button Buy;ButtonCompleteStep;Buy;ChangeButton;ClaimButton;ClaimButton (1);Discard;GoButton;Leave;MoveButton;PushToCraft;Register;RerollButton;RerollButton (1);ReviveButtonFar;SellButton;TeleportButton;Unlock Quest;UnlockNextDay,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,ScrollRect,ui,273,--;BackGround;ChestGroup;CurrencyGroup;DescriptionScroll;EquipmentContent;EventGroup;OptionPanel;OurClanQuest;Panel;ProtectedItemsContent;RewardScroll;Scroll;Scroll View;Scroller;ShopUIPanel;StatGroup;Stats;Template;TextScroll,level1;sharedassets1.assets
+Assembly-CSharp,,OutlineAble,misc,268,Astromophy Body;Bat Junior Body;Diamond Miner Body;Dracula Body;Golden Steed Warden Body;Merchandise Building Body;Monoevil Body;Mosqui Body;Ogre Warrior Body;Orc Arena Body;Orc Body;Orc Warlord Body;Silver Steed Body;SnowBear Body;SnowBearRun Body;SnowCow Body;SnowMammoth Body;The Nameless Body;UnitNoel;WhiteWolf Body,sharedassets1.assets
+Unity.TextMeshPro,TMPro,TextMeshProUGUI,ui,263,CharacterTitle;ClanName;Close;CountdownArenaMatch;CountdownMatch;DiamondLocalText;Distance;GoldLocalText;Label;Level;MailTitle;Name (TMP);Name (TMP) (1);Number (TMP);Overlay;Text (TMP);Text (TMP) (1);Text (TMP) (2);Text (TMP) (3);VIP,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,HorizontalLayoutGroup,ui,248,Bot;Bot ItemUI;Bottom;Button Animation;ButtonPanel;CollectionRowCellView;CollectionRowCellView_EquipmentSet;Content;DateOfIssueHolder;ExchangeButton;Free;GameObject;Header;List;Pay;Reward;Statistics;Tab Buttons;Time;WalletCellView,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,ContentSizeFitter,ui,232,Container;Content;Description;Header;IAPShop;IngredientList;ItemInfoUI;ItemUis;List;ListBoxes;MapZone;PlayerName;Reward;StatPanel;TabsNew;Time;Title;VIPUI;placeholder;txtCondition,level1;sharedassets1.assets
+Assembly-CSharp,,SettingAutoSellToggle,misc,202,Toggle_Common;Toggle_Counterattack_Epic;Toggle_CriticalBonus_Common;Toggle_Defense_Legendary;Toggle_DiamondRate_Legendary;Toggle_Dodge_Common;Toggle_Dodge_Legendary;Toggle_Epic;Toggle_FreezeStat_Common;Toggle_FreezeStat_Rare;Toggle_IngredientSlot_Common;Toggle_IngredientSlot_Rare;Toggle_InventorySlot_Common;Toggle_Legendary;Toggle_Rare;Toggle_Speed_Legendary;Toggle_Speed_Rare;Toggle_Summon_Common;Toggle_Summon_Epic;Toggle_Wind_Common,level1
+UnityEngine.UI,UnityEngine.UI,VerticalLayoutGroup,ui,191,ActionPanel;Anchor;Automation;Button;Content;CurrencyGroup;Description;ItemInfoUI;Left;ListBoxes;ListSocial;MailHolder;Placeholder;Reward;Right;SettingUI;ThCoinShop;TopAndReward;VIPUI;placeholder,level1;sharedassets1.assets
+Mirror,Mirror,NetworkIdentity,networking,186,Birthday Warden;Blizzard Tiny;Blizzard Warrior;Cannon Tower;ChatNetworkBehavior;Cyclone Tower;Event EasterFestival;Frost Tower;GateNetworkObject;MapBehavior;Moonlit Shadow;New Year Warden;NewArenaProxy;Oculus;Sanguis Oculus;The Merciless;Tyrannosaurus;Venom Tower;Viking Leader Titan;Viking Warrior,sharedassets1.assets
+Assembly-CSharp,,CharacterMap,world_map,164,Bat;Buff Trophy Tower;Devouring Blossom;Donx;Highnoon Phantom;Justice Warden;Merchandise Building;Merchandise Noel;Nami;New Year Blossom;Ogre Warrior;Orc;Snake;SnowCow;Storage Building;Totem;Viking King;Viking Leader;WhiteVillage;Wooden Stick Orc,sharedassets1.assets
+Assembly-CSharp,,CharacterBody,character,158,Anbe Body;Balloon_0 Body;Balloon_1 Body;Boley Body;Boney Body;Chest Body;Diana Body;Event Birthday Body;Event EasterFestival Body;Event Halloween Body;Event Tournament Body;Genne Body;Hanna Body;Luthor Body;Malice Body;Maximus Body;Oliver Body;Poison Slime King Body;Spartax Body;Turtle Body,sharedassets1.assets
+Assembly-CSharp,,GetColorByClanId,clan_social,151,GetColor;GetColorGameObject;HealthBar;Totem Body,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,SpawnMobAbility,combat,151,AutoSummon;Spawn;Spawn (1);Spawn (2);Spawn Bat By HP (1);Spawn Bat By HP (3);Spawn Bat By HP (6);Spawn Birthday Tiny;Spawn Knight At 25;Spawn Knight At 60;Spawn Knight At 90;Spawn Priest At 60;Spawn Priest At 90;Spawn War At 60;Spawn War At 90;SpawnKingOnHP50%;SpawnSnake;SpawnSnake (2);SpawnSnake (3);SpawnWolf,sharedassets1.assets
+Assembly-CSharp,,GetColorByTeamId,misc,139,FactionWarHUDView;GetColor;HealthBar,level1;sharedassets1.assets
+Mirror.Components,Mirror,NetworkTransformUnreliable,networking,138,Axe Orc;FireCraft;Graveling;Grumbletroll;Guardian;Lexicon Wraith;Monoevil;NewArenaProxy;Ogre Shaman;Ogre Warrior;Orc;Orc Arena;Orc King;Orc Leader;Orc Warlord;Slither;Spectre;Spider Overlord;Swarm Lord;Wooden Stick Orc,sharedassets1.assets
+Assembly-CSharp,,CharacterBodyStatus,character,132,Horse_15;Horse_16;Horse_17;Horse_25;Horse_32;Horse_4;Horse_6;Horse_7;Horse_Birthday;Horse_Birthday_1;Horse_Birthday_2;Horse_Birthday_3;Horse_EasterFestival;Horse_EasterFestival_1;Horse_Halloween;Horse_Noel;Horse_Noel_1;Horse_Thanksgiving;Horse_Tournament_0;Horse_Tournament_1,sharedassets1.assets
+Assembly-CSharp,,CharacterHealth,combat,131,Archer Clan War_0;Bat Junior;Blizzard Warden;Blue Dragon;Chest;Green Dragon;Merchandise Noel;Mosqui;Red Dragon;Red TRex;Silver Steed;Snailu;SnowBear;SnowCow;SnowMammoth;Turtle;Undead TRex;Undead TRex Tournament;Werewolf;WhiteWolf,sharedassets1.assets
+Assembly-CSharp,,NetworkPools,networking,130,NetworkManagerMMO,level1
+Assembly-CSharp,,HealthBar,combat,129,HealthBar;HealthBar (2),sharedassets1.assets
+Assembly-CSharp,,PetBehavior,character,124,Birthday_Pet_1;EasterFestival_Pet_0;Event_Pet_2;Gift_Pet_7;Gift_Pet_8;Halloween_Pet_1;Halloween_Pet_4;LunarNewYear_Pet_0;Pet_22;Pet_48;Pet_49;Pet_55;Pet_61;Pet_7;Pet_72;Pet_Tournament_1;Thailand_Pet_1;Thanksgiving_Pet_1;Thanksgiving_Pet_3;Vip_Pet_0,sharedassets1.assets
+Unity.2D.Animation.Runtime,UnityEngine.U2D.Animation,SpriteLibrary,misc,121,Body;Effect,sharedassets1.assets
+Unity.2D.Animation.Runtime,UnityEngine.U2D.Animation,SpriteResolver,misc,121,Body;Effect,sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Selectable,ui,121,ItemUI_Inventory;ItemUI_Inventory (1);ItemUI_Inventory (2);ItemUI_Inventory (3);ItemUI_Inventory (4);ItemUI_Inventory (5);ItemUI_Inventory (6);ItemUI_Inventory (7);SkinToExchange;TweenItemUI_Inventory (0);TweenItemUI_Inventory (1);TweenItemUI_Inventory (2);TweenItemUI_Inventory (3);TweenItemUI_Inventory (4);TweenItemUI_Inventory (5);TweenItemUI_Inventory (6);TweenItemUI_Inventory (7),level1
+Assembly-CSharp,,CharacterBodySprites,character,116,BearCommon;CrocodileCommon;Horse_19;Horse_2;Horse_25;Horse_30;Horse_31;Horse_Birthday;Horse_Event_1;Horse_LunarNewYear_1;Horse_Tournament_1;Merchandise;SeaMonsterCommon;TriceratopsCommon;TyrannosaurusCommon;Unit;UnitBirthday;UnitLunarNewYear;UnitLunarNewYear 1;UnitNoel,sharedassets1.assets
+Unity.2D.Animation.Runtime,UnityEngine.U2D.Animation,SpriteLibraryAsset,misc,116,AxeOrc;BlueDragon;Cacodaemon;Eagle_Blue;Eagle_Brown;GreenDragon;GreenOgre;GreenOgreShaman;GreenOgreWarrior;Hawk_Blue;Hawk_Red;Oculus;Parrot_Green;Parrot_White;Phoenix_Blue;Phoenix_Red;PurpleOgre;RedDragon;RedOgre;Sanguis Oculus,sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,RectMask2D,ui,115,Background;BirthdayEventContext;ChestGroup;EventGroup;FinalWarEventContext;FullMoonEventContext;HalloweenEventContext;Layer;NewYearEventContext;NoelEventContext;QuestSelect;QuestSelect (2);QuestSelect (4);Scroll;SkillGroup;Text Area;TextMash;ThanksgivingEventContext;TournamentEventContext;Viewport,level1;sharedassets1.assets
+MCPMovement,,ParticleLifeTime,misc,108,Blast;CatapultBulletPrefab;CircleBlast;CircleDonut;Particle System;Pivot;Spiral;Spriral_Moon_Thin (2);Tia lửa;Trail;VFXAoeSummonExplose;VFX_Smoke_Circle;Viền đen;Vết ngụi;bg_Mul;bg_Mul_center;crack_mul;head_particle;head_particle_in;Đất cháy (2),sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,GridLayoutGroup,ui,106,Button;Conditions;Container;Content;EquipmentList;GeneralInfoDetail;Infos;IngredientCraft;IngredientCraftView;IngredientFeed;IngredientList;InputPanel;ItemUis;List;Main;Main (1);Placeholder;Right;StatPanel;placeholder,level1;sharedassets1.assets
+Assembly-CSharp,,MobBehavior,misc,99,Aquasaur;Axe Orc;Devouring Blossom;Graveling;Grumbletroll;Lexicon Wraith;Monoevil;Ogre Shaman;Ogre Warrior;Orc;Orc Arena;Orc King;Orc Leader;Orc Warlord;Slither;SnowCow;Spectre;Spider Overlord;Swarm Lord;Wooden Stick Orc,sharedassets1.assets
+Assembly-CSharp,,CharacterEffects,combat,85,Axe Orc;Bat;Birthday;Blizzard Mini;Chest;New Year Warden;Nightmare Warden;Ogre Shaman;Ogre Warrior;Orc Arena;Orc King;Player;Reven Red;Sanguis Oculus;Silver Steed;Slither;SnowBearRun;The Merciless;Tyrannosaurus;Wooden Stick Orc,sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Dropdown,ui,85,ActionDropDown;BanDurationDrop;Dropdown;DropdownUI;FpsDropDown;GenderDropdown;LevelIngredientDrop;LevelIngredientDrop_Common;LevelIngredientDrop_Rare,level1;sharedassets1.assets
+Assembly-CSharp,,CurrencyRewardUi,economy_shop,81,RewardSeasonUI;RewardSeasonUI (2);RewardSeasonUI (4);RewardSeasonUI (5);RewardSeasonUI (6);RewardSeasonUI (8);RewardSeasonUI (9);RewardSeasonUI_CraftPoint;RewardSeasonUI_Currency;RewardSeasonUI_Equipment;RewardSeasonUI_Horse;RewardSeasonUI_Random;RewardSeasonUI_SkipAds;RewardSeasonUI_Specific;RewardSlot;RewardSlot Diamond;RewardSlot Shard;RewardSlot_Currency;RewardSlot_Currrency;RewardSlot_Specific,level1;sharedassets1.assets
+Assembly-CSharp,,SettingAutoMergeDropdown,misc,78,LevelIngredientDrop;LevelIngredientDrop_Common;LevelIngredientDrop_Rare,level1
+Assembly-CSharp,MCP.Ability,BuffAbility,combat,78,Debuff Freeze Late;Debuff Slow Early;DebuffAOE;DebuffAOE (1);DebuffAOE (2);DebuffAOE (3);DebuffAOE (4);DebuffSlow;DebuffSlow_DamageAOE;Heal,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,RandomNumberCondition,combat,76,1% trigger Condition;10% trigger Condition;100% trigger Condition;25% trigger Condition;33% trigger Condition;40% trigger Condition;44% trigger Condition;50% trigger Condition;60% trigger Condition;66% trigger Condition;70% trigger Condition;75% trigger Condition,sharedassets1.assets
+Assembly-CSharp,,AutoDestroy,misc,70,PoisonEffect;VFX Buff AOE;VFX Buff Chest;VFX Buff Commond;VFX Buff Commond_1;VFX Buff Target;VFX Dam;VFX Dam AOE;VFX Debuff AOE;VFX Debuff AOE_1;VFX Debuff Target;VFXHealAOE;VFXIceRain;VFXMercilessAoe;VFXMultitarget;VFXNormalAttackAOE;VFXNuke;VFXSwingMace1;VFXSwingMace2;VFXSwingMace3,sharedassets1.assets
+Assembly-CSharp,,VisualRange,misc,70,Skill;VisualRange;VisualRange (1);VisualRange (2);VisualRange (3);VisualRange (4);VisualRange (5);VisualRange (6),sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Scrollbar,ui,61,Scrollbar;Scrollbar Horizontal;Scrollbar Vertical,level1
+UnityEngine.UI,UnityEngine.UI,InputField,ui,58,CurrentPIN;Day;Email;HomeAddress;IDNumber;InputEmail;InputField (Legacy);InputField (TMP);InputUsername;Month;NameImputField;NewPassword1;NewPin;NewPinRetype;Password;Password (1);PhoneNumber;PlaceOfIssue;PriceInputField;Year,level1
+Assembly-CSharp,,SettingAutoSellElement,misc,57,Row_Accuracy;Row_CraftChance;Row_Critical;Row_Damage;Row_DiamondRate;Row_Dodge;Row_FireStat;Row_FreezeStat;Row_GoldRate;Row_Health;Row_IngredientRate;Row_IngredientSlot;Row_InventorySlot;Row_Invincible;Row_LifeSteal;Row_Multitarget;Row_PoisonStat;SettingAutoSellElement_EventItem (1);SettingAutoSellElement_Horse;SettingAutoSellElement_Potion,level1
+Assembly-CSharp,MCP.Ability,ShotAoeAbility,combat,56,AoeNormalAttack;AutoShot;Blossom60%;DoNothing;DoNothing (3);DoNothing (4);DoNothing (6);DoNothing (7);Shot;ShotAOE;ShotAOE (1);ShotAOE (3);ShotAOE (4);ShotAOE (6);ShotAOE (7);ShotAOE (8);ShotAoE;SuperCakeAt20%;SuperCakeAt40%;SuperCakeAt80%,sharedassets1.assets
+Assembly-CSharp,,DistanceChecker,misc,55,Bottom-Left;Bottom-Right;BottomRight_element;Donx;Gate;HealingPool;HeallingPool;HoleMap_element;Iris-BottomRight;Iris-Center;Iris-TopRight;Jail-Left;Oliver;Road_TournamentCity (15);Store;Top-Left;Top-Right;TopRight_element;VillageShadow;WholeVillage,sharedassets1.assets
+Assembly-CSharp,,AvatarVisualHost,character,54,AvatarVisualHost,level1;sharedassets1.assets
+Assembly-CSharp,,TabsUI,ui,48,BagUI;BagView;CollectionEmote;CollectionPet;InventoryUI;MarketPlaceView;OptionTabs;Panel;QuestTab;Setting_ProfilePanel;StoreBagUI;Tab;TabEquipmentSet;TabUI;TabUICategory;Tabs;Tabs ;TabsNew;TabsUI;WalletView,level1
+Assembly-CSharp,,ZoneBehavior,misc,48,Arena 1;Arena Free for all;Arena TeamBattle;ClanArena;FireCraft;Jail;Jail_TeamBattle;OrcVillage;Register;Register (1);Register (2);Register (3);Register (4);Register (5);Register (6);Register (7);Safezone;Safezone (2);VillageZone;WhiteVillage,sharedassets1.assets
+Assembly-CSharp-firstpass,PathologicalGames,SpawnPool,misc,48,ArenaCoinEffect;BuildingPlacementGhost;Characters;EnermyCounterAttackEffect;EnermyCriticalEffect;EnermyDodgeEffect;EnermyFuryEffect;ItemUIDrop;PlayerBonusCriticalEffect;PlayerCounterAttackEffect;PlayerDodgeEffect;PlayerInvincibleEffect;PoisonEffect;Pool;RectBlessingEffectStatusUi;RectBuffUi;RectEffectStatusUi;TrapPlacementRangeVisual;Tutorial;UIEffect,level1
+Assembly-CSharp,,AvatarUI,character,47,AvatarUI;ClanLogo,level1;sharedassets1.assets
+Assembly-CSharp,,BoxUI,inventory_items,45,BoxUI;BoxUI (1);BoxUI (2);BoxUI_Artifact;BoxUI_Bundle;BoxUI_Bundle (1);BoxUI_IAP_THC;BoxUI_IAP_THC (1);BoxUI_IAP_THC (10);BoxUI_IAP_THC (11);BoxUI_IAP_THC (2);BoxUI_IAP_THC (4);BoxUI_IAP_THC (5);BoxUI_IAP_THC (6);BoxUI_IAP_THC (8);BoxUI_Payment 250;BoxUI_Payment 2500;BoxUI_Payment 500;BoxUI_Stockable;VipStatBoxUIDecorator,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,GraphicRaycaster,ui,45,AchievementPanelV2;AnnouncementView;BeginnerPackageView;BuildingView;CaptchaView;ChatView;DailyQuestsView;FAQView;FactionWarHUDView;HUDView;ItemView;ItemView EquipmentSet;LoadingCanvas - Overlay;MainCanvas - Camera;MyCharacterInfoView;PackageSuggestView;ShopIAPView;ShopView;ToastView;ToastViewLeft,level0;level1
+Assembly-CSharp,,CurrencyUI,economy_shop,44,Amount;ArenaCoin;CurrencyUI_ArenaCoin;CurrencyUI_BonusV3TransferTicket;CurrencyUI_ClanCoin;CurrencyUI_Diamond;CurrencyUI_Gold;CurrencyUI_NumberRollSkinCosmetic;CurrencyUI_PlayerArena;CurrencyUI_RexFang;CurrencyUI_Shard;CurrencyUI_SkinExchange;CurrencyUI_THCoin;ReviveClanVillage;Shard;SkipAd;TH;TH Token,level1
+EnhancedScroller_asmdef,EnhancedUI.EnhancedScroller,EnhancedScroller,ui,44,EquipmentContent;IngredientContent;IngredientContentOldVersion;ProtectedItemsContent;Scroll;Scroll View;Scroller,level1
+Assembly-CSharp,,RewardPopUpUI,economy_shop,43,AchievementUI;AchievementUI (1);ClanQuestUI;ClanQuestUI (1);ClanQuestUI (2);ClanQuestUI (3);ClanQuestUI (4);DetailMailPanel;Free;MailCellView;MailCellView (2);MailCellView (3);MailCellView (4);Pay;PopupReward;RandomPackPopupUI;RandomPackPopupUI_Top;Reward;RewardPopUp;RewardUi,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,Slider,ui,41,BG;DistanceSlider;PotionSlider;Slider;StepProgress;ZoomSlider,level1;sharedassets1.assets
+Assembly-CSharp,,IngredientUI,inventory_items,39,EquipmentCraft;EquipmentCraftView;EquipmentFeed;Equipments;EquippedScroll;Ingredient;IngredientCraft;IngredientCraftView;IngredientFeed;IngredientUI;IngredientView;Inventory;InventoryScroll;MergeIngredientUI;ProtectedItems,level1
+Assembly-CSharp,,LocalObjectMovement,character,36,Owl;Owl (1);Rabbit;Rabbit (1);Rabbit (2);Rabbit (3);Rabbit (4);SceneBat;SceneBat (1);SceneBat (3);SceneBat (4);SceneBat (5);SceneBird;SceneBird (1);SceneBird (2);SceneLarnter;SceneLarnter (1);SceneLarnter (2);SceneLarnter (3);SceneTurkey (1),sharedassets1.assets
+Assembly-CSharp,,MapObject,world_map,31,MapPrefab;MapPrefab(Clone) (1);MapPrefab(Clone) (10);MapPrefab(Clone) (11);MapPrefab(Clone) (12);MapPrefab(Clone) (13);MapPrefab(Clone) (14);MapPrefab(Clone) (18);MapPrefab(Clone) (19);MapPrefab(Clone) (20);MapPrefab(Clone) (21);MapPrefab(Clone) (22);MapPrefab(Clone) (24);MapPrefab(Clone) (25);MapPrefab(Clone) (28);MapPrefab(Clone) (29);MapPrefab(Clone) (3);MapPrefab(Clone) (4);MapPrefab(Clone) (6);MapPrefab(Clone) (8),level1;sharedassets1.assets
+Assembly-CSharp,,BuildingSprites,world_map,30,Archer Clan War_0 Body;Archer Tower Body;BuildingPlacementGhost;Cannon Tower Body;Cyclone Tower Body;Forge Body;Frost Tower Body;Gold Miner Body;Ingredient Miner Body;Storage Building Body;Totem Body;TrapPlacementGhost;Venom Tower Body;Viking Archer Tower Body;Viking Village Archer Body;Viking Village Main Body;Viking Village Storage Body;Viking Village Totem Body;War Archer Body;War Cannon Body,sharedassets1.assets
+Assembly-CSharp,,NpcBehavior,character,30,Anbe;Boney;Branwyn;Celeste;Diana;Donx;Event Halloween;Event NewYear;Event Thanksgiving;Guardian;Justice Warden;Kai;Malice;Maximus;Mira;Nami;Obnit;Oliver;Spartax;Varn,sharedassets1.assets
+Assembly-CSharp,,WalletRowCellView,economy_shop,30,WalletRowCellView;WalletRowCellView (1);WalletRowCellView (2);WalletRowCellView (3);WalletRowCellView (4);WalletRowCellView (5),level1;sharedassets1.assets
+Assembly-CSharp,,ItemInfoUI,inventory_items,27,BuildingItemInfoUI;BuildingItemInfoUI (1);BuildingItemInfoUI (2);InfoStat;ItemInfoUI;ItemInfoUi;ItemViewMyOrder;OrderItemInfoUI;Panel;SystemChatDetail;WalletItemView,level1
+Assembly-CSharp,,ScrollDragHandler,misc,27,EquipmentContent;IngredientContent;ProtectedItemsContent;Scroll,level1
+Assembly-CSharp,,DailyQuestUI,quests,26,AchievementUI;AchievementUI (1);ClanQuestUI;ClanQuestUI (1);ClanQuestUI (2);ClanQuestUI (3);ClanQuestUI (4);DailyQuestsUI;DailyQuestsUI (1);DailyQuestsUI (2);DailyQuestsUI (3);DailyQuestsUI (4);DailyQuestsUI (5);DailyQuestsUI (6);DailyQuestsUI (7),level1
+Assembly-CSharp,,MarketPlaceItemUi,inventory_items,24,MarketplaceItemUI;MarketplaceItemUI (1);MarketplaceItemUI (10);MarketplaceItemUI (11);MarketplaceItemUI (13);MarketplaceItemUI (14);MarketplaceItemUI (15);MarketplaceItemUI (16);MarketplaceItemUI (17);MarketplaceItemUI (18);MarketplaceItemUI (19);MarketplaceItemUI (20);MarketplaceItemUI (21);MarketplaceItemUI (22);MarketplaceItemUI (23);MarketplaceItemUI (4);MarketplaceItemUI (6);MarketplaceItemUI (7);MarketplaceItemUI (8);MarketplaceItemUI (9),level1
+Assembly-CSharp,,VillageHealAreaSkill,combat,24,BeginnerLandVillageTotem;Register;Register (1);Register (2);Register (3);VillageTotem,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,OnAttackAbility,combat,24,OnAtkAbilitys;OnAttack;OnAttackAbiility;OnAttackAbilitys,sharedassets1.assets
+Assembly-CSharp,,SettingHudElementSlot,misc,23,AnnouncementButton;AutoShortcutButtonMinimize;BagButton;CameraZoomNormalButton;ChatButton;ChestGroup;CurrencyGroup;Equipment;EquipmentSet1;EquipmentSet3;EventGroup;FunctionGroup;HiddenNameButton;HistoryReward;IconNotifyNewChat;Inventory;ProtectionTime;Skill;SkillGroup;StatGroup,level1
+UnityEngine.UI,UnityEngine.EventSystems,EventTrigger,live_events,23,InputField (Legacy);ItemUI;SlotBorder,level1;sharedassets1.assets
+Assembly-CSharp,MCP.Ability,TrueCondition,combat,21,True Condition;TrueCondition,sharedassets1.assets
+Assembly-CSharp,,ArenaRegisterZone,arena_pvp,19,Register;Register (1);Register (2);Register (3),sharedassets1.assets
+Assembly-CSharp,,BuildingPlacementGrid,world_map,19,PlacementGrid,sharedassets1.assets
+Assembly-CSharp,,ClanLeaderboardUI,clan_social,19,ArenaTeamDataUI;ArenaTeamDataUI (1);ArenaTeamDataUI (2);ClanLeaderboardUI;PlayerLeaderboardUI;PlayerRegisterUI,level1;sharedassets1.assets
+Assembly-CSharp,,EditIcon,misc,19,Content;Currency;HealthBarUI;Line;Line (1);StatUiHolder;Stats;TopRight,level1
+Assembly-CSharp,,HUDButtonElement,ui,19,AnnouncementButton;AutomationButton;BagButton;BuildButton;CameraZoomArenaButton;CameraZoomNormalButton;ChatButton;ClanButton;EndProtection;EquipmentSet1;EquipmentSet2;EquipmentSet3;HiddenNameButton;HidenBodyButton;HistoryReward;PotionShortcut;Quest;Skill;WatchButton,level1
+Assembly-CSharp,,ItemView,inventory_items,19,ItemView;ItemView EquipmentSet;ItemView Skin,level1
+Assembly-CSharp,Weather_VFX.WeatherParticle,WeatherEffectController,combat,19,Snow_Fall_Brust;Snow_Fall_Loop;Snow_Fall_VFX,sharedassets1.assets
+Assembly-CSharp,,CharacterEquipments,inventory_items,18,Archer Tower;Blessing Tower;Buff Trophy Tower;Cannon Tower;Cyclone Tower;Diamond Miner;Forge;Frost Tower;Gold Miner;Ingredient Miner;Main Building;Merchandise Building;Pet Stable;Player;Storage Building;Totem;Venom Tower;Watch Tower,sharedassets1.assets
+Assembly-CSharp,,CharacterIngredient,inventory_items,18,Archer Tower;Blessing Tower;Buff Trophy Tower;Cannon Tower;Cyclone Tower;Diamond Miner;Forge;Frost Tower;Gold Miner;Ingredient Miner;Main Building;Merchandise Building;Pet Stable;Player;Storage Building;Totem;Venom Tower;Watch Tower,sharedassets1.assets
+Assembly-CSharp,,CharacterInventory,inventory_items,18,Archer Tower;Blessing Tower;Buff Trophy Tower;Cannon Tower;Cyclone Tower;Diamond Miner;Forge;Frost Tower;Gold Miner;Ingredient Miner;Main Building;Merchandise Building;Pet Stable;Player;Storage Building;Totem;Venom Tower;Watch Tower,sharedassets1.assets
+Assembly-CSharp,,ItemInfoButtonUI,inventory_items,18,Button;InfoButton;Item Info Button;ItemButton;ItemView Skin,level1
+Assembly-CSharp,,PlayerBehavior,character,18,Archer Tower;Blessing Tower;Buff Trophy Tower;Cannon Tower;Cyclone Tower;Diamond Miner;Forge;Frost Tower;Gold Miner;Ingredient Miner;Main Building;Merchandise Building;Pet Stable;Player;Storage Building;Totem;Venom Tower;Watch Tower,sharedassets1.assets
+Assembly-CSharp,,BuildingPlacementGridOwner,world_map,17,Archer Tower Body;Blessing Tower Body;Buff Trophy Tower Body;Cannon Tower Body;Cyclone Tower Body;Diamond Miner Body;Forge Body;Frost Tower Body;Gold Miner Body;Ingredient Miner Body;Main Building Body;Merchandise Building Body;Pet Stable Body;Storage Building Body;Totem Body;Venom Tower Body;Watch Tower Body,sharedassets1.assets
+Assembly-CSharp,,BuildingUpdateHandler,world_map,17,Archer Tower;Blessing Tower;Buff Trophy Tower;Cannon Tower;Cyclone Tower;Diamond Miner;Forge;Frost Tower;Gold Miner;Ingredient Miner;Main Building;Merchandise Building;Pet Stable;Storage Building;Totem;Venom Tower;Watch Tower,sharedassets1.assets
+Assembly-CSharp,,BuildingSyncBehavior,world_map,16,Archer Tower;Blessing Tower;Buff Trophy Tower;Cannon Tower;Cyclone Tower;Diamond Miner;Forge;Frost Tower;Gold Miner;Ingredient Miner;Main Building;Pet Stable;Storage Building;Totem;Venom Tower;Watch Tower,sharedassets1.assets
+Assembly-CSharp,,CollectionTabContent,misc,16,AvatarFrame;Emote;HorseAttack;HorseIdle;HorseRun;IconClan;PetIdle;PetRun;SkinHorse,level1
+Assembly-CSharp,,LanguageUIDes,ui,16,NewContent;Text (Legacy) (1),level1
+MCPMovement,MCPMovement.Runtime.MCPMove.LogicDestruction,DestructionTJT,character,16,BalloonBulletPrefab;BulletPrefab;BulletWarCannonPrefab;CatapultBulletPrefab;CycloneBulletPrefab;FrostBulletPrefab;NewArrowPrefab;VFXBirthdaySpawn;VFXDraculaSpawn;VFXFaitlessSlash;VFXHighnoonPhantomSpawn;VFXNamelessShot;VFXVikingLeaderSpawn;VFXVikingMageShot;VFXWolfSpawn;VenomBulletPrefab,sharedassets1.assets
+MCPMovement,MCPMovement.Runtime.MCPMove.LogicElementTrigger,ElementTriggerTJT,character,16,BalloonBulletPrefab;BulletPrefab;BulletWarCannonPrefab;CatapultBulletPrefab;CycloneBulletPrefab;FrostBulletPrefab;NewArrowPrefab;VFXBirthdaySpawn;VFXDraculaSpawn;VFXFaitlessSlash;VFXHighnoonPhantomSpawn;VFXNamelessShot;VFXVikingLeaderSpawn;VFXVikingMageShot;VFXWolfSpawn;VenomBulletPrefab,sharedassets1.assets
+MCPMovement,MCPMovement.Runtime.MCPMove.LogicMove,MovementTJT,character,16,BalloonBulletPrefab;BulletPrefab;BulletWarCannonPrefab;CatapultBulletPrefab;CycloneBulletPrefab;FrostBulletPrefab;NewArrowPrefab;VFXBirthdaySpawn;VFXDraculaSpawn;VFXFaitlessSlash;VFXHighnoonPhantomSpawn;VFXNamelessShot;VFXVikingLeaderSpawn;VFXVikingMageShot;VFXWolfSpawn;VenomBulletPrefab,sharedassets1.assets
+Assembly-CSharp,,HoldButton,ui,15,Title;UpgradeButton,level1
+MCPMovement,MCPMovement.Runtime.MCPMove.LogicMove,NormalMove,character,15,BalloonBulletPrefab;BulletPrefab;BulletWarCannonPrefab;CatapultBulletPrefab;CycloneBulletPrefab;FrostBulletPrefab;VFXBirthdaySpawn;VFXDraculaSpawn;VFXFaitlessSlash;VFXHighnoonPhantomSpawn;VFXNamelessShot;VFXVikingLeaderSpawn;VFXVikingMageShot;VFXWolfSpawn;VenomBulletPrefab,sharedassets1.assets
+Unity.TextMeshPro,TMPro,TMP_FontAsset,misc,15,1FTV-Christmas-Dream SDF;LiberationSans SDF;LiberationSans SDF - Fallback;Minecraft;Minecraft2;Minecraft3;Minecraft4;MinecraftDaily;SVN-Determination Sans SDF;SVN-Determination Sans SDF ColorGradient;SVN-Determination Sans SDF DropShadow;SVN-Determination Sans SDF Icon;SVN-Determination Sans SDF Outline;SVN-Determination Sans SDF PlayerHitEffect;Zombie_Holocaust SDF,2e498d1c8094910479dc3e1b768306a4;8f586378b4e144a9851e7b34d9b748ee;sharedassets1.assets
+Assembly-CSharp,MCP.Ability,HaveTargetCondition,combat,14,Dont Have Target Condition;Have Any Target Condition,sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,ToggleGroup,ui,13,Buttons;Toggles,level1
+Assembly-CSharp,,CharacterView,character,12,CharacterView;Equipment;ItemSlot;Skin1;Skin2;SkinSlot,level1
+Assembly-CSharp,,ElementUiScaler,ui,12,ItemInfoUI;Panel;Wrapper,level1
+Assembly-CSharp,,PropertiesHolder,ui,12,PropertiesHolder,level1
+Assembly-CSharp,,BagUI,ui,11,BagUI;BagView;InventoryUI;StoreBagUI,level1
+Assembly-CSharp,,ObjectSelection,misc,11,ClanWar;Free for all;PVP;PrefabAreaClash;PrefabEventItem;PrefabFirecraft;PrefabIngredient;PrefabOrcVillage;PrefabVillage;PrefabWhiteVillage,level1
+Assembly-CSharp,,HUDGroupElement,misc,10,BG;ChestGroup;CurrencyGroup;EventGroup;FunctionGroup;InventorySlotUI Slot1;ProtectionGroup;SkillGroup;StatUiHolder,level1
+Assembly-CSharp,,MoonchaseFestival,live_events,10,ApricotBlossom;ApricotBlossom (1);ApricotBlossom_1;FinalWarEventContext;FullMoonEventContext;HalloweenEventContext;Layer,sharedassets1.assets
+Assembly-CSharp,,ShotSkill,combat,10,ShotSkill;Skill,sharedassets1.assets
+Assembly-CSharp,,TrapBehavior,misc,10,Damage_Trap_0;Damage_Trap_1;Fire_Trap_0;Fire_Trap_1;Freeze_Trap_0;Freeze_Trap_1;Poison_Trap_0;Poison_Trap_1;Wind_Trap_0;Wind_Trap_1,sharedassets1.assets
+Assembly-CSharp,,ChangeCellGridLayout,misc,9,Main;Tween,level1
+UnityEngine.UI,UnityEngine.UI,CanvasScaler,ui,9,Canvas;HelpCanvas - Overlay;IntroCanvas;LoadingCanvas - Overlay;LoginCanvas - Overlay;MainCanvas - Camera;ToastCanvas - Overlay;VFXCanvasGateIcon;VfxCanvas - Camera,level0;level1;sharedassets1.assets
+Assembly-CSharp,,AddArenaScoreOnDeath,arena_pvp,8,Archer Clan War_0;Player;Reven Blue;Totem Clan War_0;Viking Village Totem;War Archer;War Cannon;War Totem,sharedassets1.assets
+Assembly-CSharp,,LoopColor,misc,8,AttackSelected;IdleSelected;RunSelected,level1
+Assembly-CSharp,,SafeArea,misc,8,HUDPanel;Panel;Panel (1);Scroll;UI,level1
+Assembly-CSharp,,HUDPanel,ui,7,BG;ChatButton;FunctionGroup;InventorySlotUI Slot1;SkillGroup;TopLeft;TopRight,level1
+Assembly-CSharp,,HelpLauncherComponent,misc,7,ButtonOpenHelpClan;ButtonOpenHelpPanel (1);ButtonOpenHelpPlayer;CharacterInfoView;Trophy,level1
+Assembly-CSharp,,SeasonEventHolderSO,live_events,7,Birthday Wiki Data Holder;Fullmoon Wiki Data Holder;Halloween Wiki Data Holder;NewYear Wiki Data Holder;Noel Wiki Data Holder;Thanksgiving Wiki Data Holder;Tournament Wiki Data Holder,sharedassets1.assets
+Assembly-CSharp,,SettingHudPanelSlot,ui,7,ChatButton;Equipment;FunctionGroup;Inventory;SkillGroup;TopLeft;TopRight,level1
+Assembly-CSharp,,StatRangeSyncBehavior,misc,7,SyncRange,sharedassets1.assets
+Assembly-CSharp,,ClanSearchCellView,clan_social,6,ClanSearchCellView;ClanSearchCellView (1);ClanSearchCellView (2);ClanSearchCellView (3);ClanSearchCellView (4),level1;sharedassets1.assets
+Assembly-CSharp,,MemberChatController,clan_social,6,ChatPanel;ClanView;GlobalChat;Member;System,level1
+Assembly-CSharp,,RegisterPanel,ui,6,RegisterPanel,level1
+Assembly-CSharp,MCP.Ability,CharacterStateCondition,combat,6,Attack state condition;Dead state condition;Idle state condition;TrueCondition,sharedassets1.assets
+Assembly-CSharp,,AnimatedAvatarVisual,character,5,Frame_Legendary_14;Frame_Legendary_15;Frame_Legendary_16;Frame_Legendary_17;Frame_Legendary_18,sharedassets1.assets
+Assembly-CSharp,,InventorySlotUI,inventory_items,5,InventorySlotUI Slot1;InventorySlotUISlot2;InventorySlotUISlot3;InventorySlotUISlot4,level1
+Assembly-CSharp,,MailCellView,clan_social,5,MailCellView;MailCellView (1);MailCellView (2);MailCellView (3);MailCellView (4),level1
+Assembly-CSharp,,PreviewCharacterUi,character,5,CollectionView;HatchPetView;MyCharacterInfoView;Preview;TabEquipmentSet,level1
+Assembly-CSharp,,ResponsivePanelSize,ui,5,InventorySlotUI Slot1;InventorySlotUISlot2;InventorySlotUISlot3;InventorySlotUISlot4,level1
+Assembly-CSharp,,RuntimeAreaCreator,misc,5,IgnoreAutoArea;IgnoreAutoFarm;RuntimeAreaCreator,sharedassets1.assets
+Assembly-CSharp,,SeasonUI,live_events,5,DescriptionGuide;SeasonDayUI;SeasonUI;SeasonUIDefault_Daily;SeasonUIDefault_Season,level1;sharedassets1.assets
+Assembly-CSharp,,ShopUI,economy_shop,5,ShopUIPanel;ShopView;TabBuyAutoPanel;TabSkin,level1
+Assembly-CSharp,,SkinMapEvent,live_events,5,SkinMapData_Birthday;SkinMapData_Default;SkinMapData_FinalWar;SkinMapData_NewYear;SkinMapData_Tournament,sharedassets1.assets
+Assembly-CSharp,,StatHitSpeedSyncBehavior,misc,5,SyncHitSpeed,sharedassets1.assets
+Assembly-CSharp,,StatUiHolder,ui,5,Content;HealthBarUI;StatUiHolder,level1
+Assembly-CSharp,,WalletCellView,economy_shop,5,WalletCellView,level1;sharedassets1.assets
+UnityEngine.UI,UnityEngine.UI,RawImage,ui,5,RawImage,level1
+Assembly-CSharp,,ArenaUI,arena_pvp,4,ArenaUI,level1
+Assembly-CSharp,,ChatPanel,clan_social,4,ChatPanel;ChatUI,level1
+Assembly-CSharp,,CurrencyObject,economy_shop,4,ArenaCoinLoot;DiamondLoot;GoldLoot;ShardLoot,sharedassets1.assets
+Assembly-CSharp,,DailyQuestPanel,quests,4,DailyQuestPanelV2;DailyQuestPanelV2_MyClanQuestCellView_New;DailyQuestPanelV2_OtherClanQuestCellView_New,level1
+Assembly-CSharp,,HealAreaSkill,combat,4,HealArea,sharedassets1.assets
+Assembly-CSharp,,NotificationView,ui,4,AutoCloseNoticeView;LinkNoticeView;NoticeView;TopNoticeView,level1
+Assembly-CSharp,,ShotSkillAoE,combat,4,Skill,sharedassets1.assets
+Assembly-CSharp,,SiegeUnitBehavior,misc,4,Balloon_0;Balloon_1;Catapult_0;Catapult_1,sharedassets1.assets
+Assembly-CSharp,,StatRadiusSyncBehavior,misc,4,SyncRadius,sharedassets1.assets
+Assembly-CSharp,,SwitchToggle,misc,4,SwitchToggle,level1
+Assembly-CSharp,,TeamInfoUI,ui,4,TeamInfoUI_Blue;TeamInfoUI_Red,level1
+Assembly-CSharp,,TimeCountDown,misc,4,CareProgress;Panel;Time,level1
+Unity.TextMeshPro,TMPro,TMP_ColorGradient,misc,4,CountdownGradient;Green2 TMP Color Gradient;Purple2 TMP Color Gradient;Red2 TMP Color Gradient,424b8f93e4431ba4db19365cdb6bad79;sharedassets1.assets
+Assembly-CSharp,,Achievement,misc,3,AchievementPanel;AchievementPanelV2,level1
+Assembly-CSharp,,ArenaStateSync,arena_pvp,3,Arena 1;Arena 2;ClanArena,sharedassets1.assets
+Assembly-CSharp,,AutoFillBackgroundColor,misc,3,Content;SettingUI;placeholder,level1
+Assembly-CSharp,,AutomationActionButtons,ui,3,TabEquipment;TabIngredient;TabMergeIngredientAutoPanel,level1
+Assembly-CSharp,,BannerUI,ui,3,Banner,level0;level1
+Assembly-CSharp,,ChangePassView,ui,3,ChangePassView,level1
+Assembly-CSharp,,ChatLink,clan_social,3,ChatLink;MemberChatCellView;MyChatCellView,sharedassets1.assets
+Assembly-CSharp,,ClanRecruitElementUI,clan_social,3,ClanRecruitElement,level1
+Assembly-CSharp,,ClanRecruitSettingPanel,clan_social,3,CloseFilterlPanel;Setting;TabCreateClan,level1
+Assembly-CSharp,,DragDrop,misc,3,AutoShortcutButton;Drag;Map,level1
+Assembly-CSharp,,EffectStatusUI,combat,3,BlessingEffectStatusUI;EffectStatusUI;EffectStatusUI_Mob,sharedassets1.assets
+Assembly-CSharp,,LinkEmailUI,clan_social,3,LinkEmailUI,level1
+Assembly-CSharp,,MapIngredientPanel,inventory_items,3,MapEventItem;MapIngredient,level1
+Assembly-CSharp,,MobProtectionSync,misc,3,The Faithless;The Merciless;The Nameless,sharedassets1.assets
+Assembly-CSharp,,OnClickEquipmentCharacter,inventory_items,3,CharacterView;Equipment,level1
+Assembly-CSharp,,OnClickEquipmentInventory,inventory_items,3,BagUI;InventoryUI;InventoryView,level1
+Assembly-CSharp,,RectEffectStatusUi,combat,3,RectBlessingEffectStatusUI;RectBuffUI;RectEffectStatusUI,sharedassets1.assets
+Assembly-CSharp,,RewardProgressUI,economy_shop,3,ContinuousLoginProgressUI;PointRewardUI;ProgressUI,level1
+Assembly-CSharp,,ShopView,economy_shop,3,ArenaShopView;ShopIAPView;ShopView,level1
+Unity.TextMeshPro,TMPro,TMP_SpriteAsset,misc,3,EmojiOne;IconText;Stat,26101c532321472428de51d7aa8fe44a;a911b85268bca2e49bee4dbc0d89b25b;c41005c129ba4d66911b75229fd70b45
+Assembly-CSharp,,ArenaBehavior,arena_pvp,2,Arena 1;Arena 2,sharedassets1.assets
+Assembly-CSharp,,AutoPackageScrollController,misc,2,TabBuyAutoPanel;TabSkin,level1
+Assembly-CSharp,,BuyAutoPanel,ui,2,TabBuyAutoPanel;TabSkin,level1
+Assembly-CSharp,,ChangeNameView,ui,2,ChangeNameView;ForceChangeNameView,level1
+Assembly-CSharp,,CharacterCamera,character,2,Main Camera;Main Camera (1),level0;level1
+Assembly-CSharp,,ChestBehavior,inventory_items,2,Diamond Chest;Undead Chest,sharedassets1.assets
+Assembly-CSharp,,CollectionRowCellView,ui,2,CollectionRowCellView;CollectionRowCellView_EquipmentSet,sharedassets1.assets
+Assembly-CSharp,,ColosseumView,ui,2,ClanWarView;ColosseumView,level1
+MCPMovement,,ConfigLifeTime,data_models,2,Visual,sharedassets1.assets
+Assembly-CSharp,,FAQCellView,ui,2,FAQCellView,level1;sharedassets1.assets
+Assembly-CSharp,,FixedJoystick,misc,2,Fixed Joystick,level1
+Assembly-CSharp,,FriendTabRequest,quests,2,MyRequest;Request,level1
+Assembly-CSharp,,ItemCraftOutputUI,inventory_items,2,ItemCraftOutput,level1
+Assembly-CSharp,,ItemUIDrop,inventory_items,2,AdButton;ItemUIDrop,sharedassets1.assets
+Assembly-CSharp,,KeyBehavior,misc,2,Diamond Key;Undead Key,sharedassets1.assets
+Assembly-CSharp,,LandImformationPanel,world_map,2,LandImformation;Main,level1
+Assembly-CSharp,,LeaderBoardController,live_events,2,LeaderboardV2View,level1
+Assembly-CSharp,,LeaderboardTab,live_events,2,LeaderboardName;Tab Button (1),level1
+Assembly-CSharp,,LinkAccountView,ui,2,LinkAccountView,level1
+Assembly-CSharp,,MainQuestUI,quests,2,MainQuestUI,level1;sharedassets1.assets
+Assembly-CSharp,,MyPosition,misc,2,MyPos,level1
+Assembly-CSharp,,NavigationPanel,ui,2,AutoNavigationPanel ;NavigationPanel,level1
+Assembly-CSharp,,OTPView,ui,2,InputOTPUI;OTPView,level1
+Assembly-CSharp,,ProtectionTimeUI,ui,2,ProtectionTime,level1
+Assembly-CSharp,,RewardCellView,economy_shop,2,RewardCellView,level1;sharedassets1.assets
+Assembly-CSharp,,SeasonCountDownUI,live_events,2,SeasonCountDownUI,level1
+Assembly-CSharp,,SeasonEventCountdown,live_events,2,Progress;TabTimeLabel,level1;sharedassets1.assets
+Assembly-CSharp,,ServerUI,networking,2,ServerUI,level1
+Assembly-CSharp,,SetLastTimeClick,misc,2,Background,level1
+Assembly-CSharp,,ShopV2View,economy_shop,2,HealerShopView;ShopView,level1
+Assembly-CSharp,,SurvivalBattleUI,ui,2,SurvivalBattleUI,level1
+Assembly-CSharp,,TMPLinkClickHandler,misc,2,Text (TMP);Text (TMP) (1),level1
+Assembly-CSharp,,TabSeasonEvent,live_events,2,TabDaily;TabSeason,level1
+Assembly-CSharp,,TeamBattleUI,ui,2,TeamBattleUI,level1
+Assembly-CSharp,,TeleportBackToCenterLandView,world_map,2,TeleportBackToCenterLandView;TeleportBattleModeView,level1
+Assembly-CSharp,,ToastUI,ui,2,ToastUI;ToastUILeft,sharedassets1.assets
+Assembly-CSharp,,ToastView,ui,2,ToastView;ToastViewLeft,level1
+EnhancedScroller_asmdef,EnhancedUI.EnhancedScroller,Tween,ui,2,FAQCellView,level1;sharedassets1.assets
+Assembly-CSharp,MCP.Ability,GuardianMovementAbility,combat,2,Guard;Movement,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,StaticPosAbility,combat,2,Movement,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,SummonShotAoeAbility,combat,2,AoeNormalAttack;ShotAoE,sharedassets1.assets
+Assembly-CSharp,Mirror,NetworkTransformStripped,networking,2,MazeObstacle;Player,sharedassets1.assets
+UnityEngine,UnityEngine.UIElements,VectorImage,ui,2,GooglePlayWordmark;GooglePlayWordmarkWhite,9e228e36ed08a43759028773fa8219ca;c9578b58808464df9b11892b7417a585
+Assembly-CSharp,,AccountIdentityView,ui,1,AccountIdentityView,level1
+Assembly-CSharp,,AdManager,misc,1,AdManager,level0
+Assembly-CSharp,,AnnouncementUI,ui,1,AnnouncementUI,level1
+Assembly-CSharp,,AnnouncementView,ui,1,AnnouncementView,level1
+AppsFlyer,,AppsFlyerObjectScript,misc,1,AppsFlyerObject,level1
+Assembly-CSharp,,AreaClashManager,misc,1,AreaClashManager,level1
+Assembly-CSharp,,ArtifactView,ui,1,ArtifactView,level1
+Assembly-CSharp,,AssasinView,ui,1,AssasinView,level1
+Assembly-CSharp,,AssetManager,misc,1,AssetManager,level1
+Assembly-CSharp,,AuctionManager,misc,1,Auction,level1
+Assembly-CSharp,,AuctionManagerClient,networking,1,AuctionManager,level1
+Assembly-CSharp,,AuthorativePlayerMovement,networking,1,Player,sharedassets1.assets
+Assembly-CSharp,,AutoClose,misc,1,AutoCloseNoticeView,level1
+Assembly-CSharp,,AutomationShortcutView,ui,1,AutomationShortcutView,level1
+Assembly-CSharp,,AutomationV2View,ui,1,AutomationV2View,level1
+Assembly-CSharp,,BattleManager,misc,1,BattleManager,level1
+Assembly-CSharp,,BeginnerQuestView,quests,1,BeginnerQuestView,level1
+Assembly-CSharp,,BotDetectManager,misc,1,BattleManager,level1
+Assembly-CSharp,,BoxUIStockable,inventory_items,1,BoxUI_Stockable,sharedassets1.assets
+Assembly-CSharp,,BuffTrophySkill,combat,1,Skill,sharedassets1.assets
+Assembly-CSharp,,BuildingBaseBehavior,world_map,1,BuildingBasePrefab,sharedassets1.assets
+Assembly-CSharp,,BuildingForgeTabUI,world_map,1,Tab Forge,level1
+Assembly-CSharp,,BuildingGeneralTabUI,world_map,1,Tab General,level1
+Assembly-CSharp,,BuildingInfoUI,world_map,1,BuildingInfoUI,level1
+Assembly-CSharp,,BuildingListView,world_map,1,BuildingListView,level1
+Assembly-CSharp,,BuildingPetStableTabUI,world_map,1,Tab Pet,level1
+Assembly-CSharp,,BuildingPlacementController,world_map,1,UIManager,level1
+Assembly-CSharp,,BuildingPlacementGhost,world_map,1,BuildingPlacementGhost,sharedassets1.assets
+Assembly-CSharp,,BuildingStorageTabUI,world_map,1,Tab Storage,level1
+Assembly-CSharp,,BuildingSyncRoyalty,world_map,1,Main Building,sharedassets1.assets
+Assembly-CSharp,,BuildingUI,world_map,1,BuildingUI,level1
+Assembly-CSharp,,BuildingView,world_map,1,BuildingView,level1
+Assembly-CSharp,,Bullet,misc,1,ArrowPrefab,sharedassets1.assets
+Assembly-CSharp,,CaptchaView,ui,1,CaptchaView,level1
+Assembly-CSharp,,CharacterBuffs,combat,1,Player,sharedassets1.assets
+Assembly-CSharp,,CharacterCollection,character,1,Player,sharedassets1.assets
+Assembly-CSharp,,CharacterInfoView,character,1,CharacterInfoView,level1
+Assembly-CSharp,,CharacterTitleEquipment,inventory_items,1,Player,sharedassets1.assets
+Assembly-CSharp,,CharacterVisual,character,1,Player,sharedassets1.assets
+Assembly-CSharp,,CharacterWallet,economy_shop,1,Player,sharedassets1.assets
+Assembly-CSharp,,ChatNetworkBehavior,networking,1,ChatNetworkBehavior,sharedassets1.assets
+Assembly-CSharp,,ChatUI,clan_social,1,ChatUI,sharedassets1.assets
+Assembly-CSharp,,ChatView,clan_social,1,ChatView,level1
+Assembly-CSharp,,ChestKeyManager,inventory_items,1,BattleManager,level1
+Assembly-CSharp,,ClanManagerView,clan_social,1,ClanManagerView,level1
+Assembly-CSharp,,ClanMemberPanel,clan_social,1,Member,level1
+Assembly-CSharp,,ClanQuestPanel,quests,1,Quest,level1
+Assembly-CSharp,,ClanRecruitRequestPanel,quests,1,Request,level1
+Assembly-CSharp,,ClanRecruitmentPanel,clan_social,1,Recruitment,level1
+Assembly-CSharp,,ClanRequestApplyPanel,quests,1,TabRequestApply,level1
+Assembly-CSharp,,ClanSearchPanel,clan_social,1,TabSearchClan,level1
+Assembly-CSharp,,ClanView,clan_social,1,ClanView,level1
+Assembly-CSharp,,ClanWarArenaBehavior,clan_social,1,ClanArena,sharedassets1.assets
+Assembly-CSharp,,ClientClanManager,networking,1,ClanManager,level1
+Assembly-CSharp,,ClientFriendManager,networking,1,ClientFriendManager,level1
+Assembly-CSharp,,ClientLeaderboardManager,networking,1,Leaderboard,level1
+Assembly-CSharp,,ClientMailManager,networking,1,ClientMailManager,level1
+Assembly-CSharp,,ClientManager,networking,1,ClientManager,level1
+Assembly-CSharp,,ClientQuestManager,networking,1,QuestManager,level1
+Assembly-CSharp,,CollectionTitle_ItemUI,inventory_items,1,ItemUI_CollectionTitleView,sharedassets1.assets
+Assembly-CSharp,,CollectionView,ui,1,CollectionView,level1
+Assembly-CSharp,,CosmeticShopView,economy_shop,1,CosmeticShopView,level1
+Assembly-CSharp,,CounterUI,ui,1,CountDownUI,sharedassets1.assets
+Assembly-CSharp,,CraftView,inventory_items,1,CraftView,level1
+Assembly-CSharp,,DailyQuestsView,quests,1,DailyQuestsView,level1
+Assembly-CSharp,,DiamondMinerSkill,combat,1,Skill,sharedassets1.assets
+Assembly-CSharp,,DropUI,ui,1,SellItemDropZone,level1
+Assembly-CSharp,,DynamicJoystick,misc,1,Dynamic Joystick,level1
+Assembly-CSharp-firstpass,,ES3Defaults,misc,1,ES3Defaults,66b32fc6bcf1443a3a15c21a47edc35c
+Assembly-CSharp,,EmoteUI,ui,1,EmoteUI,level1
+Assembly-CSharp,,EndSeasonView,live_events,1,EndSeasonView,level1
+Assembly-CSharp,,EquipmentSetUI,inventory_items,1,TabEquipmentSet,level1
+Assembly-CSharp,,ErrorCodeToDialogMapper,world_map,1,ErrorCodeToDialogMapper,sharedassets1.assets
+Assembly-CSharp,,EventManager,live_events,1,BattleManager,level1
+Assembly-CSharp,,EventView,live_events,1,SeasonEventView,level1
+Assembly-CSharp,,FAQDataHolder,ui,1,FAQDatas,sharedassets1.assets
+Assembly-CSharp,,FAQView,ui,1,FAQView,level1
+Assembly-CSharp,,FactionWarHUDView,arena_pvp,1,FactionWarHUDView,level1
+Assembly-CSharp,,FactionWarUnregisterView,arena_pvp,1,FactionWarUnregisterView,level1
+Assembly-CSharp,,FactionWarView,arena_pvp,1,FactionWarView,level1
+Assembly-CSharp,,FloatingJoystick,misc,1,Floating Joystick,level1
+Assembly-CSharp,,FriendCellView,clan_social,1,FriendCellView,sharedassets1.assets
+Assembly-CSharp,,FriendChatPanel,clan_social,1,ChatPanel,level1
+Assembly-CSharp,,FriendTabAllFriend,clan_social,1,Friend,level1
+Assembly-CSharp,,FriendView,clan_social,1,FriendView,level1
+Assembly-CSharp,,GameLogicBehavior,misc,1,GameLogicBehavior,sharedassets1.assets
+Assembly-CSharp,,GameSynDataBehavior,misc,1,GameSyncDataBehavior,sharedassets1.assets
+Assembly-CSharp,,GiftcodeView,ui,1,GiftcodeView,level1
+Assembly-CSharp,,GoldMinerSkill,combat,1,Gold Miner Skill,sharedassets1.assets
+Assembly-CSharp,,HUDCurrencyElement,economy_shop,1,DiamondNew,level1
+Assembly-CSharp,,HUDElementAdapter,misc,1,AvatarUI,level1
+Assembly-CSharp,,HUDElementRegistry,misc,1,UIManager,level1
+Assembly-CSharp,,HUDMenu,misc,1,HudMenuCanvas,level1
+Assembly-CSharp,,HUDSystem,misc,1,UIManager,level1
+Assembly-CSharp,,HUDView,ui,1,HUDView,level1
+Assembly-CSharp,,HatchPetView,character,1,HatchPetView,level1
+Assembly-CSharp,,HelpManager,misc,1,BattleManager,level1
+Assembly-CSharp,,HelpView,ui,1,HelpView,level1
+Assembly-CSharp,,HelpViewPopup,ui,1,HelpViewPopup,level1
+Assembly-CSharp,,HelperFAQ,misc,1,LockCondition,level1
+Assembly-CSharp,,HistoryRewardView,economy_shop,1,HistoryRewardView,level1
+Assembly-CSharp,,HommingMove,misc,1,NewArrowPrefab,sharedassets1.assets
+Assembly-CSharp,,IngameNotifyManager,misc,1,InGameNotifyManager,level1
+Assembly-CSharp,,IngredientMinerSkill,combat,1,Ingredient Miner Skill,sharedassets1.assets
+Assembly-CSharp,,IngredientView,inventory_items,1,IngredientView,level1
+Assembly-CSharp,,IntroView,ui,1,IntroView,level0
+Assembly-CSharp,,InventoryView,inventory_items,1,InventoryView,level1
+Assembly-CSharp,,LampAnimation,misc,1,ScreenLatern,sharedassets1.assets
+Assembly-CSharp,,LeaderboardRewardService,economy_shop,1,Leaderboard,level1
+Assembly-CSharp,,LeaderboardV2View,live_events,1,LeaderboardV2View,level1
+Assembly-CSharp,,LoadingTournamentView,arena_pvp,1,LoadingTournamentView,level1
+Assembly-CSharp,,LoadingView,ui,1,LoadingCanvas - Overlay,level1
+Assembly-CSharp,,LocalNotificationManager,misc,1,LocalNotificationManager,level1
+Assembly-CSharp,,LoginGiftPanel,ui,1,LoginGiftPanelV2,level1
+Assembly-CSharp,,LoginGiftUI,ui,1,LoginGiftUI,sharedassets1.assets
+Assembly-CSharp,,LoginView,ui,1,LoginView,level1
+Assembly-CSharp,,MMOSpatialInterestManagement,misc,1,NetworkManagerMMO,level1
+Assembly-CSharp,,MailBoxView,inventory_items,1,MailBoxView,level1
+Assembly-CSharp,,MainBuildingSkill,combat,1,Skill,sharedassets1.assets
+Assembly-CSharp,,MainQuestPanel,quests,1,MainQuestPanel,level1
+Assembly-CSharp,,MapBehavior,world_map,1,MapBehavior,sharedassets1.assets
+Assembly-CSharp,,MapManager,world_map,1,MapManager,level1
+Assembly-CSharp,,MapVillagePanel,world_map,1,MapVillage,level1
+Assembly-CSharp,,MarketPlaceView,ui,1,MarketPlaceView,level1
+Assembly-CSharp,,MazeObstacle,misc,1,MazeObstacle,sharedassets1.assets
+Assembly-CSharp,,MemberUI,ui,1,ClanMember,sharedassets1.assets
+Assembly-CSharp,,MerchandiseSkill,combat,1,Skill,sharedassets1.assets
+Assembly-CSharp,,MergeGachaEventUIHandle,live_events,1,SeasonEventView,level1
+Assembly-CSharp,,MergeIngredientAutoPanel,inventory_items,1,TabMergeIngredientAutoPanel,level1
+Assembly-CSharp,,MergeIngredientView,inventory_items,1,MergeIngredientView,level1
+Assembly-CSharp,,MmoApiConfig,data_models,1,DefaultMmoApiConfig,5f8cd02511a6e084fbf6c52e75a4eb35
+Assembly-CSharp,,MmoApiManagerMono,misc,1,MmoApi,level0
+Assembly-CSharp,,MobBossGuideUI,ui,1,MobBossGuideUI,level1
+Assembly-CSharp,,MyCharacterInfoView,character,1,MyCharacterInfoView,level1
+Assembly-CSharp,,NavigationManager,misc,1,NavigationManager,level1
+Assembly-CSharp,,NetworkAuthenticatorMMO,networking,1,NetworkAuthenticatorMMO,level1
+Assembly-CSharp,,NetworkManagerMMO,networking,1,NetworkManagerMMO,level1
+Assembly-CSharp,,NetworkTracker,networking,1,BattleManager,level1
+Assembly-CSharp,,NewArena,arena_pvp,1,NewArena,sharedassets1.assets
+Assembly-CSharp,,NewArenaProxy,arena_pvp,1,NewArenaProxy,sharedassets1.assets
+Assembly-CSharp,,NoClanView,clan_social,1,NoClanView,level1
+Assembly-CSharp,,NotifyMiddle,misc,1,NotifyMiddle,level1
+Assembly-CSharp,,NpcClanView,clan_social,1,NpcClanView,level1
+Assembly-CSharp,,OdinAssetManager,misc,1,OdinUIResourceDatabase,c7aaf79fa38871c4dbbe0ae80737a513
+Assembly-CSharp,,OnClickEquipmentArtifact,inventory_items,1,ArtifactView,level1
+Assembly-CSharp,,OnClickEquipmentMainQuest,inventory_items,1,QuestView,level1
+Assembly-CSharp,,OtherClanQuestCellView,quests,1,MemberClanQuestsCellview,sharedassets1.assets
+Assembly-CSharp,,PackagePurchaseView,economy_shop,1,BeginnerPackageView,level1
+Assembly-CSharp,,PackageSuggestView,ui,1,PackageSuggestView,level1
+Assembly-CSharp,,PaymentView,ui,1,PaymentView,level1
+Assembly-CSharp,,PetStableUIHolder,character,1,PetStableUIHolder,level1
+Assembly-CSharp,,PinUi,ui,1,PinUI,level1
+Assembly-CSharp,,PinView,ui,1,PinView,level1
+Assembly-CSharp,,PlayerAuto,character,1,Player,sharedassets1.assets
+Assembly-CSharp,,PlayerBody,character,1,Player Body,sharedassets1.assets
+Assembly-CSharp,,PlayerMap,world_map,1,Player,sharedassets1.assets
+Assembly-CSharp,,PlayerQuestPanel,quests,1,PlayerQuestsPanel,level1
+Assembly-CSharp,,PlayerUpdateHandler,character,1,Player,sharedassets1.assets
+Assembly-CSharp,,PoisonAreaSkill,combat,1,PoisonSkill,sharedassets1.assets
+Assembly-CSharp,,PowerAnimationUI,ui,1,PowerStat,level1
+Assembly-CSharp,,PowerUI,ui,1,Power,level1
+Assembly-CSharp,,ProgressUI,ui,1,ProgressUI,level1
+Assembly-CSharp,,PushNotificationManager,misc,1,PushNotificationManager,level0
+Assembly-CSharp,,QuestManager,quests,1,BattleManager,level1
+Assembly-CSharp,,QuestView,quests,1,QuestView,level1
+Assembly-CSharp,,RainFallController,misc,1,VFXRainFall,sharedassets1.assets
+Assembly-CSharp,,RateUsView,ui,1,RateUsView,level1
+Assembly-CSharp,,RequestJoinClanCellView,quests,1,RequestJoinClanCellView,sharedassets1.assets
+Assembly-CSharp,,RewardView,economy_shop,1,RewardView,level1
+Assembly-CSharp,,RouteElementUI,ui,1,CraftView,level1
+Assembly-CSharp,,RoyalForceView,ui,1,RoyalForceView,level1
+Assembly-CSharp,,SeasonInfoView,live_events,1,SeasonInfoView,level1
+Assembly-CSharp,,SeasonProgressView,live_events,1,SeasonProgressView,level1
+Assembly-CSharp,,ServerLeaderBoardManager,networking,1,Leaderboard,level1
+Assembly-CSharp,,ServerMailManager,networking,1,MailBox,level1
+Assembly-CSharp,,SettingAutoPanel,ui,1,TabSettingAutoPanel,level1
+Assembly-CSharp,,SettingAutoSellEquipmentPanel,inventory_items,1,TabEquipment,level1
+Assembly-CSharp,,SettingAutoSellIngredientPanel,inventory_items,1,TabIngredient,level1
+Assembly-CSharp,,SettingHudLayoutPanel,ui,1,TabSettingHudLayout,level1
+Assembly-CSharp,,SettingView,ui,1,SettingView,level1
+Assembly-CSharp,,Setting_GamePlayPanel,ui,1,Setting_GamePlayPanel,level1
+Assembly-CSharp,,Setting_HudLayoutPanel,ui,1,TabSettingHudLayout,level1
+Assembly-CSharp,,Setting_ProfilePanel,ui,1,Setting_ProfilePanel,level1
+Assembly-CSharp,,ShipLandView,world_map,1,ShipLandView,level1
+Assembly-CSharp,,ShopManager,economy_shop,1,ShopManager,level1
+Assembly-CSharp,,SiegeUnitUI,ui,1,SiegeUnitUI,level1
+Assembly-CSharp,,SkinMapDataHolder,world_map,1,SkinMapDataHolder,sharedassets1.assets
+Assembly-CSharp,,SkinRollResultUI,ui,1,SkinRollResultUI,level1
+Assembly-CSharp,,SkinSetUI,ui,1,Skin,level1
+Assembly-CSharp,,SocialView,clan_social,1,SocialView,level1
+Assembly-CSharp,,SoundManager,misc,1,SoundManager,level1
+Assembly-CSharp,,StatHealSyncBehavior,misc,1,SyncHeal,sharedassets1.assets
+Assembly-CSharp,,SuggestionQuestPanel,quests,1,SuggestionQuestPanel,level1
+Assembly-CSharp,,SurvivalBattleHUDView,ui,1,SurvivalBattleHUDView,level1
+Assembly-CSharp,,SurvivalBattleView,ui,1,SurvivalBattleView,level1
+Assembly-CSharp,,TeleportUI,ui,1,TeleportUI,level1
+Assembly-CSharp,,TeleportUndeadView,ui,1,TeleportUndeadView,level1
+Assembly-CSharp,,TeleportView,ui,1,TeleportView,level1
+Assembly-CSharp,,TextMeshLink,misc,1,Label,level1
+Assembly-CSharp,,TitleTabContent,misc,1,Title,level1
+Assembly-CSharp,,TooltipView,ui,1,TooltipView,level1
+Assembly-CSharp,,TrapPlacementGhost,misc,1,TrapPlacementGhost,sharedassets1.assets
+Assembly-CSharp,,TrapPlacementRangeVisual,misc,1,TrapPlacementRangeVisual,sharedassets1.assets
+Assembly-CSharp,,TutorialView,ui,1,TutorialView,level1
+Assembly-CSharp,,UIManager,ui,1,UIManager,level1
+Assembly-CSharp,,UIResourceDatabase,ui,1,UIResourceDatabase,cd289646c1c9a3d4291e318751c3955d
+Assembly-CSharp,,UnlockJailView,ui,1,UnlockJailView,level1
+Assembly-CSharp,,UnlockManager,misc,1,UnlockManager,level1
+Assembly-CSharp,,UnlockableItem,inventory_items,1,Help,level1
+Assembly-CSharp,,VfxManager,misc,1,VfxManager,level1
+Assembly-CSharp,,VfxUI,ui,1,Puff,sharedassets1.assets
+Assembly-CSharp,,VikingRushManager,misc,1,VikingRushManager,level1
+Assembly-CSharp,,VikingVillageBehavior,misc,1,VikingVillageBehavior,sharedassets1.assets
+Assembly-CSharp,,VikingVillageManager,misc,1,BattleManager,level1
+Assembly-CSharp,,VipBonusToDialogMapper,world_map,1,VipBonusToDialogMapper,sharedassets1.assets
+Assembly-CSharp,,VipInfo,misc,1,VIPInfor,level1
+Assembly-CSharp,,VipStatBoxUIDecorator,inventory_items,1,VipStatBoxUIDecorator,sharedassets1.assets
+Assembly-CSharp,,VipUI,ui,1,VIPUI,sharedassets1.assets
+Assembly-CSharp,,WalletView,economy_shop,1,WalletView,level1
+Assembly-CSharp,,WarningUI,arena_pvp,1,WarningUI,level1
+Assembly-CSharp,,WatchTowerSkill,combat,1,WatchTowerSkill,sharedassets1.assets
+Assembly-CSharp,,WikipediaView,ui,1,WikiPediaView,level1
+Assembly-CSharp,,WorldManager,world_map,1,BattleManager,level1
+Assembly-CSharp,,WorldMapView,world_map,1,WorldMapView 1,level1
+ACTk.Runtime,CodeStage.AntiCheat.Detectors,InjectionDetector,anti_cheat,1,InjectionDetector,level1
+ACTk.Runtime,CodeStage.AntiCheat.Detectors,ObscuredCheatingDetector,anti_cheat,1,ObscuredCheatingDetector,level1
+ACTk.Runtime,CodeStage.AntiCheat.Detectors,SpeedHackDetector,anti_cheat,1,SpeedHackDetector,level1
+ACTk.Runtime,CodeStage.AntiCheat.Detectors,TimeCheatingDetector,anti_cheat,1,TimeCheatingDetector,level1
+ACTk.Runtime,CodeStage.AntiCheat.Detectors,WallHackDetector,anti_cheat,1,WallHackDetector,level1
+DOTween.dll,DG.Tweening.Core,DOTweenSettings,misc,1,DOTweenSettings,53f1885d2fed3ea43b2989edd263ea48
+Facebook.Unity.Settings.dll,Facebook.Unity.Settings,FacebookSettings,misc,1,FacebookSettings,67bc37c76ac5e48df87be14d2b96381e
+GameAnalyticsSDK,GameAnalyticsSDK.Events,GA_SpecialEvents,live_events,1,AdManager,level0
+GameAnalyticsSDK,GameAnalyticsSDK.Setup,Settings,misc,1,Settings,d968875305bf1478a9c33b809c0d434c
+Assembly-CSharp,Gley.Notifications.Internal,NotificationsData,misc,1,NotificationsDataRuntime,b4feaac22c64f4a85a8bb7493527d4a9
+GoogleMobileAds.Editor,GoogleMobileAds.Editor,GoogleMobileAdsSettings,economy_shop,1,GoogleMobileAdsSettings,473f891ccad624ecbb4730f8e13fe309
+Assembly-CSharp,MCP.Ability,BuffTargetAbility,combat,1,BuffHP,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,ChaseAbility,combat,1,Chase,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,ColliderCondition,combat,1,ColliderCondition,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,GiveBuffOnDeathAbility,combat,1,GiveBuffOnDeath,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,GiveBuffOnDeathSyncBehavior,combat,1,Chest,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,PatrolAbility,combat,1,Patrol,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,QuickEscapeAbility,combat,1,Escape,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,StatChangeAbility,combat,1,CounterAttackAt50%,sharedassets1.assets
+Assembly-CSharp,MCP.Ability,StopMovementAbility,combat,1,Stop Movement,sharedassets1.assets
+Assembly-CSharp,MCP.Log,FileLogger,misc,1,FileLogger,level1
+Assembly-CSharp,MCP.Log,HolderLogger,ui,1,Log Container,level1
+Assembly-CSharp,MCP.Log,UnityLogger,misc,1,UnityConsole,level1
+Assembly-CSharp,MCP.Manager,AnalyticsManager,misc,1,AdManager,level0
+Assembly-CSharp,MCP.Manager.Client,ClientCurrencyManager,networking,1,Currency,level1
+Assembly-CSharp,MCP.Manager.Client,NotifyDotManager,networking,1,NotifyDot,level1
+Assembly-CSharp,MCP.Unity,SoundPool,misc,1,SoundPool,sharedassets1.assets
+MCPMovement,MCPMovement.Runtime.MCPMove.LogicElement,ElementTJT,character,1,VFXVikingLeaderSpawn,sharedassets1.assets
+MCPMovement,MCPMovement.Runtime.MCPMove.MoveData,MoveData,character,1,MoveData,b56012597a1476d4c8038e8747e0df13
+Assembly-CSharp,Mirror,NetworkPoolManager,networking,1,NetworkManagerMMO,level1
+Mirror,Mirror,NetworkStartPosition,networking,1,StartPosition,level1
+Mirror.Components,Mirror,NetworkTransformReliable,networking,1,NewArena,sharedassets1.assets
+Unity.TextMeshPro,TMPro,TMP_Settings,misc,1,TMP Settings,3f5b5dff67a942289a9defa416b206f3
+Unity.TextMeshPro,TMPro,TMP_StyleSheet,misc,1,Default Style Sheet,f952c082cb03451daed3ee968ac6c63e
+UnityEngine,UnityEngine,GUISkin,ui,1,GameSkin,unity default resources
+UnityEngine.UI,UnityEngine.EventSystems,EventSystem,live_events,1,EventSystem,level1
+UnityEngine.UI,UnityEngine.EventSystems,StandaloneInputModule,live_events,1,EventSystem,level1
+Unity.RenderPipelines.Core.Runtime,UnityEngine.Rendering,ProbeVolumesOptions,misc,1,ProbeVolumesOptions,globalgamemanagers.assets
+Unity.RenderPipelines.Core.Runtime,UnityEngine.Rendering,VolumeProfile,misc,1,DefaultVolumeProfile,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,Bloom,misc,1,Bloom,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ChannelMixer,misc,1,ChannelMixer,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ChromaticAberration,misc,1,ChromaticAberration,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ColorAdjustments,misc,1,ColorAdjustments,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ColorCurves,misc,1,ColorCurves,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ColorLookup,misc,1,ColorLookup,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,DepthOfField,misc,1,DepthOfField,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,FilmGrain,misc,1,FilmGrain,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,LensDistortion,misc,1,LensDistortion,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,LiftGammaGain,misc,1,LiftGammaGain,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,MotionBlur,misc,1,MotionBlur,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,PaniniProjection,misc,1,PaniniProjection,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,PostProcessData,misc,1,PostProcessData,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ScreenSpaceLensFlare,ui,1,ScreenSpaceLensFlare,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,ShadowsMidtonesHighlights,data_models,1,ShadowsMidtonesHighlights,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,SplitToning,misc,1,SplitToning,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,Tonemapping,world_map,1,Tonemapping,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,UniversalAdditionalCameraData,misc,1,Camera,level1
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,UniversalRenderPipelineAsset,misc,1,New Universal Render Pipeline Asset,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,UniversalRenderPipelineGlobalSettings,misc,1,UniversalRenderPipelineGlobalSettings,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,UniversalRendererData,misc,1,New Universal Render Pipeline Asset_Renderer,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,Vignette,misc,1,Vignette,globalgamemanagers.assets
+Unity.RenderPipelines.Universal.Runtime,UnityEngine.Rendering.Universal,WhiteBalance,misc,1,WhiteBalance,globalgamemanagers.assets
+UnityEngine,UnityEngine.UIElements,StyleSheet,ui,1,PaymentOptionProviderModal,d3418bad410f4cfb878232446963c6dd
+Mirror.Transports,kcp2k,KcpTransport,networking,1,NetworkManagerMMO,level1

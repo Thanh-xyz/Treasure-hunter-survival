@@ -1,0 +1,6 @@
+version: 3.0.3
+apkFileName: config.arm64_v8a.apk
+sdkInfo:
+  minSdkVersion: 32
+versionInfo:
+  versionCode: 1387

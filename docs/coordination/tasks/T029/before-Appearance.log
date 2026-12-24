@@ -1,0 +1,47 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Identifier "ThsMetaPanel" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:10)
+SCRIPT ERROR: Parse Error: Assigned value for constant "META_ROUTES" isn't a constant expression.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:10)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "META_ROUTES" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:10)
+SCRIPT ERROR: Parse Error: Identifier "ThsMetaPanel" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:351)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "meta" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:351)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_panel.gd:0)
+ERROR: Failed to load script "res://sense/ui/inventory/inventory_panel.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+[ItemDatabase] Icon atlas initialized: 16x28 icons (32x32 each)
+[ItemDatabase] Sprite sheet: 512x867 pixels
+WARNING: Player: HUD not found, adding inventory panel to self
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _add_inventory_to_hud (res://sense/entities/player/player.gd:1134)
+SCRIPT ERROR: Invalid call. Nonexistent function 'hero_portrait' in base 'GDScript'.
+          at: InventoryPanel._setup_character_preview (res://sense/ui/inventory/inventory_panel.gd:107)
+          GDScript backtrace (most recent call first):
+              [0] _setup_character_preview (res://sense/ui/inventory/inventory_panel.gd:107)
+              [1] _ready (res://sense/ui/inventory/inventory_panel.gd:76)
+              [2] _add_inventory_to_hud (res://sense/entities/player/player.gd:1135)
+SCRIPT ERROR: Invalid call. Nonexistent function 'hero_portrait' in base 'GDScript'.
+          at: _test_player_changes_look (res://tests/appearance_tests.gd:62)
+          GDScript backtrace (most recent call first):
+              [0] _test_player_changes_look (res://tests/appearance_tests.gd:62)
+WARNING: Player: HUD not found, adding inventory panel to self
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _add_inventory_to_hud (res://sense/entities/player/player.gd:1134)
+SCRIPT ERROR: Invalid call. Nonexistent function 'hero_portrait' in base 'GDScript'.
+          at: InventoryPanel._setup_character_preview (res://sense/ui/inventory/inventory_panel.gd:107)
+          GDScript backtrace (most recent call first):
+              [0] _setup_character_preview (res://sense/ui/inventory/inventory_panel.gd:107)
+              [1] _ready (res://sense/ui/inventory/inventory_panel.gd:76)
+              [2] _add_inventory_to_hud (res://sense/entities/player/player.gd:1135)
+[APPEARANCE TEST] ALL PASSED
+WARNING: 2 RIDs of type "CanvasItem" were leaked.
+     at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2692)
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2641)

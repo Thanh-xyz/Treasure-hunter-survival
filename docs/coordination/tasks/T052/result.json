@@ -1,0 +1,42 @@
+{
+  "task_id": "T052",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã làm sạch văn bản card, nạp icon thật/catalog fallback và chuyển cảnh báo thế giới vào ticker tối trên giữa màn hình, tối đa hai dòng. Harness kiểm tra 513 card thuộc 15 view/toàn dataset: rộng >=480px, không res:// trong label, ticker hợp lệ; render 720×1600 và gate 37/37.",
+  "proposal_vi": "Review ảnh tổng hợp T052 và commit trên worker/art/base; nếu cần, kiểm tra thêm bản dịch dài qua tooltip ticker.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "sense/ui/mobile/mobile_hud.gd",
+    "docs/coordination/tasks/T052/RenderPolish.tscn",
+    "docs/coordination/tasks/T052/render.gd",
+    "docs/coordination/tasks/T052/render.log",
+    "docs/coordination/tasks/T052/gate.log",
+    "docs/coordination/tasks/T052/crafting.png",
+    "docs/coordination/tasks/T052/companions.png",
+    "docs/coordination/tasks/T052/hud.png",
+    "docs/coordination/tasks/T052/live_reference_20261223-192325.png",
+    "docs/coordination/tasks/T052/report.md",
+    "docs/coordination/tasks/T052/result.json",
+    "docs/reports/visual-diffs/T052_ui_polish.png"
+  ],
+  "evidence": [
+    "tools/adb_inspect.sh status -> ADB_STATUS=online, SCREEN_SIZE=720x1600",
+    "xvfb-run -a godot --path . res://docs/coordination/tasks/T052/RenderPolish.tscn -> 15 views/all datasets; 513 cards checked; 0 failures; zero SCRIPT ERROR/Parse Error",
+    "T052 crafting.png, companions.png, hud.png -> each 720x1600; T052_ui_polish.png -> 720x4890",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T052/gate-final2 -> exit 0; 37 passed, 0 failed",
+    "git diff --check -> pass"
+  ],
+  "handoff_contracts": [
+    "Preserved MobileHud/ThsMetaPanel public APIs and existing 15 view IDs / 7 legacy tabs.",
+    "ThsMetaPanel uses existing ThsSpriteCatalogService.resolve_icon_path(category, identifier) for fallback icons."
+  ],
+  "risks": [
+    "Compact ticker truncates longer visible messages; original text remains in tooltip.",
+    "Godot/Xvfb emits benign XIC/VSync warnings and isolated Main render logs a pre-existing non-fatal Player HUD warning."
+  ],
+  "next_step_vi": "Review T052 visual proof và tích hợp thay đổi sau khi xác nhận commit."
+}

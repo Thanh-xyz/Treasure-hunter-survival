@@ -1,0 +1,74 @@
+{
+  "files": [
+    {
+      "fileName": "Arena.txt",
+      "version": 26,
+      "hash": "1efe2a94bb15d49ef67754e8003a7e9d1cfcc6e5b177cb8ad9948d41a07b4d61"
+    },
+    {
+      "fileName": "Box.txt",
+      "version": 574,
+      "hash": "86deba6d58161f7350e33a512668d8fb0e0248ae7d67bf5bb66b0db5a61d420a"
+    },
+    {
+      "fileName": "Bundle.txt",
+      "version": 56,
+      "hash": "e8bcf7e40623fd66d8bc02c352ae1130144de21aebbc4390665043495b3982c5"
+    },
+    {
+      "fileName": "Card.txt",
+      "version": 504,
+      "hash": "87e4e9ec202435a6ed290dcf1ce3957e7ebd410fc81c237d91323ca464447bb9"
+    },
+    {
+      "fileName": "CharacterTitle.txt",
+      "version": 21,
+      "hash": "acf6e6a43447b594ce735404f04ca7806c7796823c6cb84efc7d58d2e3c18dbb"
+    },
+    {
+      "fileName": "Currency.txt",
+      "version": 36,
+      "hash": "479e9708a4ddfc6aea7ad607d85efaab3a994273853d504e90c8ad02653c6eb8"
+    },
+    {
+      "fileName": "Dialog.txt",
+      "version": 461,
+      "hash": "02104e4f7fed0789e26aae069055089f84cb145005b0f933259845d1f6ef1a05"
+    },
+    {
+      "fileName": "GameEvent.txt",
+      "version": 376,
+      "hash": "13bc273bfd775ce30e3c1f1f7094bf015e7183683831059f7bc95ebda01b2a83"
+    },
+    {
+      "fileName": "Item.txt",
+      "version": 112,
+      "hash": "4b2431aecce8e40daf32fd4ae3b98aba0034653baac046db918fc0fe89addcff"
+    },
+    {
+      "fileName": "LeaderboardConfig.txt",
+      "version": 205,
+      "hash": "39fad7b0647873984c85b0ceb42d9beb7f5993c263cc900d79f98aa6f5b48dc9"
+    },
+    {
+      "fileName": "NewArenaConfig.txt",
+      "version": 22,
+      "hash": "15d375290b7ea7858b6f11170bc0b4ab6329c935e820f452f7d6e98c2dc1bd55"
+    },
+    {
+      "fileName": "Quest.txt",
+      "version": 63,
+      "hash": "f2f4c6d1bd682040f370513e12d5d0e69d010bad04db9d2ea5470477c36d399d"
+    },
+    {
+      "fileName": "SeasonEventReward.txt",
+      "version": 6,
+      "hash": "fe8767b68f92d5264663b18e51ab147ab05c3b02c69c3f308c1a24ba66a16027"
+    },
+    {
+      "fileName": "ServerInfo.txt",
+      "version": 132,
+      "hash": "671a79a02d111ebaeacf8453a0976c05f9e154aeeb5c11dd2a8ffb8003ed8714"
+    }
+  ]
+}

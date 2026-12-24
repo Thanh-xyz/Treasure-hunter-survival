@@ -1,0 +1,53 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 14 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  PHDR           0x0000000000000040 0x0000000000000040 0x0000000000000040
+                 0x0000000000000310 0x0000000000000310  R      0x8
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000001ef3c34 0x0000000001ef3c34  R      0x4000
+  LOAD           0x0000000001ef3c40 0x0000000001ef7c40 0x0000000001ef7c40
+                 0x0000000003385af0 0x0000000003385af0  R E    0x4000
+  LOAD           0x0000000005279730 0x0000000005281730 0x0000000005281730
+                 0x00000000003821a8 0x00000000003828d0  RW     0x4000
+  LOAD           0x00000000055fb8d8 0x00000000056078d8 0x00000000056078d8
+                 0x0000000000326270 0x00000000005557a8  RW     0x4000
+  LOAD           0x0000000005b54000 0x0000000005b64000 0x0000000005b64000
+                 0x0000000000000010 0x0000000000000010  RW     0x4000
+  LOAD           0x0000000005b58000 0x0000000005b6c000 0x0000000005b6c000
+                 0x0000000000001000 0x0000000000001000  R E    0x4000
+  LOAD           0x0000000005b5c000 0x0000000005b74000 0x0000000005b74000
+                 0x000000000000ffb0 0x000000000000ffb0  R      0x4000
+  LOAD           0x0000000005b6c000 0x0000000005b88000 0x0000000005b88000
+                 0x00000000000001e0 0x00000000000001e0  RW     0x4000
+  DYNAMIC        0x0000000005b6c000 0x0000000005b88000 0x0000000005b88000
+                 0x00000000000001e0 0x00000000000001e0  RW     0x8
+  GNU_RELRO      0x0000000005279730 0x0000000005281730 0x0000000005281730
+                 0x00000000003821a8 0x00000000003828d0  R      0x1
+  GNU_EH_FRAME   0x000000000111c94c 0x000000000111c94c 0x000000000111c94c
+                 0x00000000002860bc 0x00000000002860bc  R      0x4
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x0
+  NOTE           0x0000000005b5c000 0x0000000005b74000 0x0000000005b74000
+                 0x00000000000000bc 0x00000000000000bc  R      0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .gnu.hash .dynstr .rela.dyn .rela.plt .gcc_except_table .rodata .eh_frame_hdr .eh_frame 
+   02     .text il2cpp .plt 
+   03     .data.rel.ro .fini_array .init_array .got .got.plt .relro_padding 
+   04     .data .bss 
+   05     
+   06     
+   07     .note.android.ident .note.gnu.build-id .dynsym .gnu.version .gnu.version_r 
+   08     .dynamic 
+   09     .dynamic 
+   10     .data.rel.ro .fini_array .init_array .got .got.plt .relro_padding 
+   11     .eh_frame_hdr 
+   12     
+   13     .note.android.ident .note.gnu.build-id 

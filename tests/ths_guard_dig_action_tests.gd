@@ -1,0 +1,83 @@
+extends Node
+const Actions = preload("res://sense/systems/combat/ths_guard_dig_action_service.gd")
+const World = preload("res://sense/systems/world/ths_world_progression_service.gd")
+var checks := 0
+var failures := 0
+
+func _check(ok: bool, label: String) -> void:
+	checks += 1
+	if not ok:
+		failures += 1
+		push_error("FAIL: " + label)
+
+func _ready() -> void:
+	var idle := Actions.create_guard_state()
+	_check(not idle.active and idle.remaining_sec == 0.0 and idle.cooldown_sec == 0.0 and idle.formatted_timer == "00:00:00", "guard initial")
+	var guard := Actions.activate_guard(idle)
+	_check(guard.ok and guard.active and guard.remaining_sec == 5.0 and guard.cooldown_sec == 12.0 and guard.policy_source == "local_provisional_default", "local guard defaults")
+	_check(not idle.active, "activation pure")
+	_check(Actions.activate_guard(guard).error == "already_active", "active rejection")
+	guard = Actions.tick_guard(guard, 0.1)
+	_check(guard.formatted_timer == "00:00:05", "ceil seconds")
+	guard = Actions.tick_guard(guard, 4.9)
+	_check(not guard.active and guard.remaining_sec == 0.0 and guard.cooldown_sec == 7.0 and guard.formatted_timer == "00:00:00", "concurrent cooldown boundary")
+	_check(Actions.activate_guard(guard).error == "on_cooldown", "cooldown rejection")
+	guard = Actions.tick_guard(guard, 1000.0)
+	_check(guard.cooldown_sec == 0.0 and Actions.activate_guard(guard).ok, "clamp and reactivate")
+	_check(Actions.activate_guard(idle, 3661.0, 0.0).formatted_timer == "01:01:01", "HMS and zero cooldown")
+	_check(Actions.tick_guard(Actions.activate_guard(idle, 2.0, 0.0), 1.0).active, "active despite zero cooldown")
+	for value: float in [-1.0, INF, NAN]:
+		_check(not Actions.activate_guard(idle, value).ok, "invalid guard duration")
+		_check(not Actions.activate_guard(idle, 5.0, value).ok, "invalid cooldown")
+		_check(not Actions.tick_guard(guard, value).ok, "invalid guard delta")
+		_check(not Actions.start_dig(Actions.create_dig_state(), "meadow", value).ok, "invalid dig duration")
+		_check(not Actions.tick_dig(Actions.create_dig_state(), value).ok, "invalid dig delta")
+	_check(not Actions.activate_guard(idle, 0.0).ok and not Actions.activate_guard(idle, 1e30).ok, "zero and unformattable guard duration")
+	_check(not Actions.start_dig(Actions.create_dig_state(), "meadow", 0.0).ok, "zero dig duration")
+	_check(not Actions.tick_guard({}, 1.0).ok and not Actions.tick_dig({}, 1.0).ok, "malformed states")
+	var initial := Actions.create_dig_state()
+	_check(not initial.channeling and not initial.completed and initial.zone_id == "" and initial.elapsed_sec == 0.0 and initial.duration_sec == 0.0, "dig initial")
+	_check(not Actions.start_dig(initial, "missing").ok and not Actions.start_dig(initial, "").ok, "unknown zone")
+	for pair: Array in [["town", "village"], ["greenwood", "meadow"], ["cinderwaste", "ash"], ["frostvale", "snow"]]:
+		var started := Actions.start_dig(initial, pair[0])
+		_check(started.ok and started.channeling and started.zone_id == pair[1] and started.duration_sec == 2.5 and started.policy_source == "local_provisional_default", "alias and local dig defaults")
+		_check(not Actions.start_dig(started, "snow").ok, "no restart during channel")
+		var partial := Actions.tick_dig(started, 1.0)
+		_check(partial.channeling and partial.elapsed_sec == 1.0 and not partial.completed and not partial.has("dig_metadata"), "partial progress")
+		var done := Actions.tick_dig(partial, 1.5, 77)
+		_check(done.completed and not done.channeling and done.elapsed_sec == 2.5 and done.dig_metadata.source_status == "provisional_overworld", "exact completion")
+		_check(JSON.stringify(done) == JSON.stringify(Actions.tick_dig(started, 100.0, 77)), "split tick and deterministic replay")
+		_check(Actions.tick_dig(done, 50.0, 99).dig_metadata.rng_seed == 77, "completion idempotent no reroll")
+		_check(done.dig_metadata.grants.is_empty(), "metadata not rewards")
+		var expected: Array = World.get_dig_tiles().get("regions", {}).get(pair[1], {}).get("tiles", [])
+		_check(done.dig_metadata.tile_candidates.size() == expected.size(), "source candidate count including village")
+		for candidate: Dictionary in done.dig_metadata.tile_candidates:
+			_check(candidate.definition == World.get_dig_tile(candidate.tile_id) and candidate.loot_table == World.get_loot_table(candidate.definition.loot), "source definitions exact")
+		var canceled := Actions.interrupt_dig(partial)
+		_check(not canceled.channeling and not canceled.completed and canceled.interrupt_reason == "damaged" and canceled.elapsed_sec == 1.0, "interrupt preserves elapsed")
+		_check(not Actions.tick_dig(canceled, 99.0).completed, "interrupted cannot finish")
+		_check(Actions.interrupt_dig(done).completed, "interrupt completed is no-op")
+		var restarted := Actions.start_dig(done, "snow", 1.0)
+		_check(restarted.channeling and not restarted.completed and not restarted.has("dig_metadata"), "restart clears outcome")
+		_check(started.elapsed_sec == 0.0 and partial.channeling and not initial.channeling, "dig input unchanged")
+	var nested := Actions.start_dig(initial, "meadow")
+	nested.extra = {"list": [1]}
+	var rejected := Actions.start_dig(nested, "snow")
+	rejected.extra.list.append(2)
+	_check(nested.extra.list == [1], "error deep copy")
+	var completed := Actions.tick_dig(nested, 3.0)
+	var copy := Actions.tick_dig(completed, 0.0)
+	copy.dig_metadata.tile_candidates[0].definition.clear()
+	_check(not completed.dig_metadata.tile_candidates[0].definition.is_empty(), "success nested deep copy")
+	var guard_nested := idle.duplicate(true)
+	guard_nested.extra = {"list": [1]}
+	var guard_copy := Actions.tick_guard(guard_nested, 0.0)
+	guard_copy.extra.list.clear()
+	_check(guard_nested.extra.list == [1], "guard nested deep copy")
+	seed(991)
+	var expected_rng := randi()
+	seed(991)
+	Actions.tick_dig(nested, 3.0, 42)
+	_check(randi() == expected_rng, "global RNG unchanged")
+	print("ThsGuardDigActionTests: %d checks, %d failures" % [checks, failures])
+	get_tree().quit(0 if failures == 0 else 1)

@@ -1,0 +1,6676 @@
+[
+  {
+    "Code": "RM",
+    "id": 0,
+    "languageItem": [
+      {
+        "Name": "Real Money",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "GD",
+    "id": 1,
+    "languageItem": [
+      {
+        "Name": "Gold",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "DM",
+    "id": 2,
+    "languageItem": [
+      {
+        "Name": "Diamond",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "SD",
+    "id": 3,
+    "languageItem": [
+      {
+        "Name": "Shard",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "TH",
+    "id": 4,
+    "languageItem": [
+      {
+        "Name": "THCoin",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "AR",
+    "id": 5,
+    "languageItem": [
+      {
+        "Name": "Arena",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "AQP",
+    "id": 6,
+    "languageItem": [
+      {
+        "Name": "Achievement Quest Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "DQP",
+    "id": 7,
+    "languageItem": [
+      {
+        "Name": "Daily Quest Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 8,
+    "languageItem": [
+      {
+        "Name": "Clan Trophy",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 9,
+    "languageItem": [
+      {
+        "Name": "Player Trophy",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 10,
+    "languageItem": [
+      {
+        "Name": "Clan Score",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 11,
+    "languageItem": [
+      {
+        "Name": "Player Clan Score",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 12,
+    "languageItem": [
+      {
+        "Name": "Vip Score",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 13,
+    "languageItem": [
+      {
+        "Name": "Quest Score",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 14,
+    "languageItem": [
+      {
+        "Name": "Craft Score",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "CDM",
+    "id": 15,
+    "languageItem": [
+      {
+        "Name": "Clan Diamond",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 16,
+    "languageItem": [
+      {
+        "Name": "Skip Ad",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 17,
+    "languageItem": [
+      {
+        "Name": "Login Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 18,
+    "languageItem": [
+      {
+        "Name": "Iap Value",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 19,
+    "languageItem": [
+      {
+        "Name": "Revive",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 20,
+    "languageItem": [
+      {
+        "Name": "TeamBattle Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 22,
+    "languageItem": [
+      {
+        "Name": "TeamBattle Kill Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 22,
+    "languageItem": [
+      {
+        "Name": "Announcement",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 23,
+    "languageItem": [
+      {
+        "Name": "Cyclic Quest Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 24,
+    "languageItem": [
+      {
+        "Name": "Progress",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 25,
+    "languageItem": [
+      {
+        "Name": "Quest Number",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 26,
+    "languageItem": [
+      {
+        "Name": "Mob Firecraft Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "",
+    "id": 27,
+    "languageItem": [
+      {
+        "Name": "Clan Coin",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 28,
+    "languageItem": [
+      {
+        "Name": "Automation Tile",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "",
+    "id": 29,
+    "languageItem": [
+      {
+        "Name": "Clan Daily Quest Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "FER",
+    "id": 30,
+    "languageItem": [
+      {
+        "Name": "Free Event Roll",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "",
+    "id": 31,
+    "languageItem": [
+      {
+        "Name": "Center Land Chest Open",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "",
+    "id": 32,
+    "languageItem": [
+      {
+        "Name": "Undead Chest Open",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 33,
+    "languageItem": [
+      {
+        "Name": "TeamBattleScore",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 34,
+    "languageItem": [
+      {
+        "Name": "RexFang",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 35,
+    "languageItem": [
+      {
+        "Name": "Skin Exchange",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 36,
+    "languageItem": [
+      {
+        "Name": "Legend Fang",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 37,
+    "languageItem": [
+      {
+        "Name": "Mythic Fang",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": "V3 Transfer Ticket",
+    "id": 38,
+    "languageItem": [
+      {
+        "Name": "BonusV3TransferTicket",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 39,
+    "languageItem": [
+      {
+        "Name": "TransferTicket",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 40,
+    "languageItem": [
+      {
+        "Name": "NumberRollSkinCosmeticToday",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 41,
+    "languageItem": [
+      {
+        "Name": "TrexPoint",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 42,
+    "languageItem": [
+      {
+        "Name": "Merchandise Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 43,
+    "languageItem": [
+      {
+        "Name": "Clan Trex Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 44,
+    "languageItem": [
+      {
+        "Name": "Undead Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 45,
+    "languageItem": [
+      {
+        "Name": "Bear Hunt Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 46,
+    "languageItem": [
+      {
+        "Name": "Orc Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 47,
+    "languageItem": [
+      {
+        "Name": "Boss Event Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 48,
+    "languageItem": [
+      {
+        "Name": "Survival Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 49,
+    "languageItem": [
+      {
+        "Name": "Pvp Clan Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 50,
+    "languageItem": [
+      {
+        "Name": "Pvp Player Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 51,
+    "languageItem": [
+      {
+        "Name": "Viking Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 52,
+    "languageItem": [
+      {
+        "Name": "Ingredient Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 53,
+    "languageItem": [
+      {
+        "Name": "Werewolf Point",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 54,
+    "languageItem": [
+      {
+        "Name": "Player Arena",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 55,
+    "languageItem": [
+      {
+        "Name": "Clan Arena",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "Code": null,
+    "id": 56,
+    "languageItem": [
+      {
+        "Name": "Clan Raid Point",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": true,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  }
+]

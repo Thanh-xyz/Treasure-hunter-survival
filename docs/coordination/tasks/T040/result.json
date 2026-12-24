@@ -1,0 +1,41 @@
+{
+  "task_id": "T040",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm service static thuần cho 44 leaderboard, 149 danh hiệu và 567 nhiệm vụ; sao chép sâu, xếp hạng ổn định, đánh giá ngưỡng nhiệm vụ không bịa công thức. Suite mới đạt 5924 kiểm tra, 0 lỗi; toàn bộ gate đạt 35/35, không SCRIPT ERROR/Parse Error. Giữ save/protocol v8.",
+  "proposal_vi": "Coordinator cross-review và tích hợp sáu file được phép. UI/host phải truyền bộ đếm mục tiêu đã xác minh; giữ null cho yêu cầu thiếu hoặc nhiệm vụ stat chưa có roll được công bố. Không suy diễn thưởng từ thứ hạng cục bộ.",
+  "files_changed": [
+    "sense/systems/progression/ths_leaderboards_progression_service.gd",
+    "tests/ThsLeaderboardsProgressionTests.tscn",
+    "tests/ths_leaderboards_progression_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T040/report.md",
+    "docs/coordination/tasks/T040/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T040-targeted/targeted.log -> 5924 checks, 0 failures; exit 0; no script/parse errors",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T040-tests -> 35 passed, 0 failed; exit 0; 0 SCRIPT ERROR and 0 Parse Error across logs",
+    "git diff --check -> passed",
+    "sense/globals/save_service.gd and sense/network/lan_session.gd -> versions remain 8; unchanged"
+  ],
+  "handoff_contracts": [
+    "ThsLeaderboardsProgressionService: pure static RefCounted facade at sense/systems/progression/ths_leaderboards_progression_service.gd; no signals, persistence or reward grants; all Array/Dictionary results deeply detached.",
+    "get_leaderboard_items()->Array; get_leaderboard_item(item_id:Variant)->Dictionary; get_available_leaderboard_items()->Array: exact source records/order, numeric nonnegative integer IDs only, unknown/invalid lookup returns {}.",
+    "resolve_localized_name(entry:Dictionary,lang_index:int=0)->String: requested languageItem Name, English index 0, source name, empty fallback.",
+    "rank_entries(entries:Array,score_key:String=score,id_key:String=id)->Array: finite numeric scores descending; numeric IDs ascending before lexical string IDs before missing/unsupported IDs; stable original-order fallback; ordinal rank 1,2,3 even on ties; invalid rows/scores omitted; not a THS reward policy.",
+    "get_all_titles()->Array; get_title(title_id:Variant)->Dictionary; get_titles_by_category(category:Variant)->Array: category maps explicitly to source rare_type, not an invented field.",
+    "get_all_quests()->Array; get_quest(quest_id:Variant)->Dictionary: includes placeholders and all levels; exact source fields and order.",
+    "evaluate_quest_progress(quest_id:Variant,current_progress:Dictionary)->Dictionary: host-verified count>=0; zero-based level_index required for multiple levels; target_count required for min_num!=max_num and bounded by source; stat objectives unresolved. Returns quest_id, ready/complete (same bool or null), reason, requirement, target_count, count, reward_box_id, metadata. No event matching, rolls, claims or grants.",
+    "get_progression_summary()->Dictionary: leaderboard_items=44,titles=149,quests=567,available_leaderboard_items from source; sources maps leaderboards/titles/quests to res:// JSON paths; metadata exposes rare_type grouping, local_ordinal ranking and null reward_formula/rank_cutoffs."
+  ],
+  "risks": [
+    "Stat objective completion and missing assigned targets deliberately remain null; caller must verify objective applicability and supply selected level/target/counter.",
+    "Existing fixture diagnostics, missing HUD warnings and exit resource leaks remain in other passing suites; details in report.md.",
+    "Pre-existing unrelated dirty worktree entries excluded from task commit; no claim of independently audited repository-wide 26-dataset coverage."
+  ],
+  "next_step_vi": "Coordinator cross-review commit T040 rồi tích hợp theo quy trình."
+}

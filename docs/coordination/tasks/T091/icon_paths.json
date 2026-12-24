@@ -1,0 +1,13 @@
+[
+  "res://assets/treasure_hunter/bosses/icons/boss_icon.png",
+  "res://assets/treasure_hunter/ui/icons/icon_crown.png",
+  "res://assets/treasure_hunter/items/materials/icon_clan_diamond.png",
+  "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_weapon.png",
+  "res://assets/treasure_hunter/ui/icons/icon_trophy.png",
+  "res://assets/treasure_hunter/ui/icons/icon_clan_trophy.png",
+  "res://assets/treasure_hunter/ui/icons/viking_leader_icon.png",
+  "res://assets/treasure_hunter/ui/icons/viking_king_icon.png",
+  "res://assets/treasure_hunter/ui/icons/viking_king_fury_icon.png",
+  "res://assets/treasure_hunter/ui/icons/viking_leader_fury_icon.png",
+  "res://assets/treasure_hunter/animations/general/main_village.png"
+]

@@ -1,0 +1,3127 @@
+[
+  {
+    "arenaId": 0,
+    "landName": null,
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "entryCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 0,
+    "teamConfig": {
+      "teamType": 0,
+      "minMembers": 0,
+      "maxMembers": 0,
+      "teamName": null,
+      "minTeams": 0,
+      "maxTeams": 0
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": false,
+    "allowUnregisterDuringBattle": false,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": false,
+    "isArenaLoop": false,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": false,
+    "registerLockSecondsBeforeEnd": 0.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": null,
+      "kickWhenConditionFails": false,
+      "isActive": false
+    },
+    "registerDuration": 0.0,
+    "matchmakingDuration": 0.0,
+    "battleDuration": 0.0,
+    "endDuration": 0.0,
+    "scorePerKillPlayer_Team": 0,
+    "scorePerKillPlayer_Member": 0,
+    "winScore": 0,
+    "winRewardGroups": [],
+    "loseRewardGroups": [],
+    "reviveAmount": 0,
+    "noReviveKickMode": 0,
+    "spawnConfigs": [],
+    "customProxyPositions": [],
+    "registerTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "battleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "deadTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "reviveTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "endBattleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "randomRange": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": null,
+      "areaName": null
+    },
+    "id": 0,
+    "languageItem": [
+      {
+        "Name": "NewArenaConfig 0",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": false
+  },
+  {
+    "arenaId": 1,
+    "landName": null,
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "entryCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 0,
+    "teamConfig": {
+      "teamType": 0,
+      "minMembers": 0,
+      "maxMembers": 0,
+      "teamName": null,
+      "minTeams": 0,
+      "maxTeams": 0
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": false,
+    "allowUnregisterDuringBattle": false,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": false,
+    "isArenaLoop": false,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": false,
+    "registerLockSecondsBeforeEnd": 0.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": null,
+      "kickWhenConditionFails": false,
+      "isActive": false
+    },
+    "registerDuration": 0.0,
+    "matchmakingDuration": 0.0,
+    "battleDuration": 0.0,
+    "endDuration": 0.0,
+    "scorePerKillPlayer_Team": 0,
+    "scorePerKillPlayer_Member": 0,
+    "winScore": 0,
+    "winRewardGroups": null,
+    "loseRewardGroups": null,
+    "reviveAmount": 0,
+    "noReviveKickMode": 0,
+    "spawnConfigs": [],
+    "customProxyPositions": null,
+    "registerTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "battleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "deadTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "reviveTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "endBattleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "randomRange": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": null,
+      "areaName": null
+    },
+    "id": 1,
+    "languageItem": [
+      {
+        "Name": "NewArenaConfig 1",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": false
+  },
+  {
+    "arenaId": 2,
+    "landName": null,
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "entryCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 0,
+    "teamConfig": {
+      "teamType": 0,
+      "minMembers": 0,
+      "maxMembers": 0,
+      "teamName": null,
+      "minTeams": 0,
+      "maxTeams": 0
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": false,
+    "allowUnregisterDuringBattle": false,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": false,
+    "isArenaLoop": false,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": false,
+    "registerLockSecondsBeforeEnd": 0.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": null,
+      "kickWhenConditionFails": false,
+      "isActive": false
+    },
+    "registerDuration": 0.0,
+    "matchmakingDuration": 0.0,
+    "battleDuration": 0.0,
+    "endDuration": 0.0,
+    "scorePerKillPlayer_Team": 0,
+    "scorePerKillPlayer_Member": 0,
+    "winScore": 0,
+    "winRewardGroups": null,
+    "loseRewardGroups": null,
+    "reviveAmount": 0,
+    "noReviveKickMode": 0,
+    "spawnConfigs": [],
+    "customProxyPositions": null,
+    "registerTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "battleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "deadTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "reviveTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "endBattleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "randomRange": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": null,
+      "areaName": null
+    },
+    "id": 2,
+    "languageItem": [
+      {
+        "Name": "NewArenaConfig 2",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": false
+  },
+  {
+    "arenaId": 3,
+    "landName": null,
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "entryCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 0,
+    "teamConfig": {
+      "teamType": 0,
+      "minMembers": 0,
+      "maxMembers": 0,
+      "teamName": null,
+      "minTeams": 0,
+      "maxTeams": 0
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": false,
+    "allowUnregisterDuringBattle": false,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": false,
+    "isArenaLoop": false,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": false,
+    "registerLockSecondsBeforeEnd": 0.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": null,
+      "kickWhenConditionFails": false,
+      "isActive": false
+    },
+    "registerDuration": 0.0,
+    "matchmakingDuration": 0.0,
+    "battleDuration": 0.0,
+    "endDuration": 0.0,
+    "scorePerKillPlayer_Team": 0,
+    "scorePerKillPlayer_Member": 0,
+    "winScore": 0,
+    "winRewardGroups": null,
+    "loseRewardGroups": null,
+    "reviveAmount": 0,
+    "noReviveKickMode": 0,
+    "spawnConfigs": [],
+    "customProxyPositions": null,
+    "registerTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "battleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "deadTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "reviveTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "endBattleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "randomRange": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": null,
+      "areaName": null
+    },
+    "id": 3,
+    "languageItem": [
+      {
+        "Name": "NewArenaConfig 3",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": false
+  },
+  {
+    "arenaId": 4,
+    "landName": null,
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "entryCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 0,
+    "teamConfig": {
+      "teamType": 0,
+      "minMembers": 0,
+      "maxMembers": 0,
+      "teamName": null,
+      "minTeams": 0,
+      "maxTeams": 0
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": false,
+    "allowUnregisterDuringBattle": false,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": false,
+    "isArenaLoop": false,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": false,
+    "registerLockSecondsBeforeEnd": 0.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": null,
+      "kickWhenConditionFails": false,
+      "isActive": false
+    },
+    "registerDuration": 0.0,
+    "matchmakingDuration": 0.0,
+    "battleDuration": 0.0,
+    "endDuration": 0.0,
+    "scorePerKillPlayer_Team": 0,
+    "scorePerKillPlayer_Member": 0,
+    "winScore": 0,
+    "winRewardGroups": null,
+    "loseRewardGroups": null,
+    "reviveAmount": 0,
+    "noReviveKickMode": 0,
+    "spawnConfigs": [],
+    "customProxyPositions": null,
+    "registerTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "battleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "deadTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "reviveTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "endBattleTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "randomRange": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": null,
+      "areaName": null
+    },
+    "id": 4,
+    "languageItem": [
+      {
+        "Name": "NewArenaConfig 4",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": false
+  },
+  {
+    "arenaId": 5,
+    "landName": "WarLand",
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 55.0,
+      "y": 25.0
+    },
+    "entryCost": {
+      "isActive": true,
+      "cost": [
+        {
+          "value": 2,
+          "currencyId": 2
+        }
+      ],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 1,
+    "teamConfig": {
+      "teamType": 2,
+      "minMembers": 0,
+      "maxMembers": 100,
+      "teamName": [
+        "Red",
+        "Blue"
+      ],
+      "minTeams": 0,
+      "maxTeams": 0
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": true,
+    "allowUnregisterDuringBattle": true,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": false,
+    "isArenaLoop": true,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": false,
+    "registerLockSecondsBeforeEnd": 300.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [
+      {
+        "conditionType": 7,
+        "intValue": 0,
+        "stringValue": "WarLand",
+        "boolValue": false,
+        "areatypeValue": 0,
+        "isActive": true
+      },
+      {
+        "conditionType": 5,
+        "intValue": 0,
+        "stringValue": "",
+        "boolValue": false,
+        "areatypeValue": 7,
+        "isActive": true
+      },
+      {
+        "conditionType": 2,
+        "intValue": 1,
+        "stringValue": "",
+        "boolValue": false,
+        "areatypeValue": 0,
+        "isActive": true
+      }
+    ],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": [
+        {
+          "conditionType": 7,
+          "intValue": 0,
+          "stringValue": "WarLand",
+          "boolValue": false,
+          "areatypeValue": 0,
+          "isActive": true
+        },
+        {
+          "conditionType": 2,
+          "intValue": 1,
+          "stringValue": "WarLand",
+          "boolValue": false,
+          "areatypeValue": 0,
+          "isActive": true
+        }
+      ],
+      "kickWhenConditionFails": true,
+      "isActive": true
+    },
+    "registerDuration": 180.0,
+    "matchmakingDuration": 15.0,
+    "battleDuration": 300.0,
+    "endDuration": 5.0,
+    "scorePerKillPlayer_Team": 0,
+    "scorePerKillPlayer_Member": 1,
+    "winScore": 10,
+    "winRewardGroups": [
+      {
+        "rewards": [
+          {
+            "rewardBox": {
+              "boxType": 31,
+              "randomType": 1,
+              "isSeason": false,
+              "isEventType": false,
+              "randomPacks": [
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 6,
+                  "rareType": 0,
+                  "itemId": 580,
+                  "minNumber": 1,
+                  "maxNumber": 1
+                },
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 4,
+                  "rareType": 0,
+                  "itemId": 20,
+                  "minNumber": 1,
+                  "maxNumber": 1
+                },
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 6,
+                  "rareType": 0,
+                  "itemId": 278,
+                  "minNumber": 5,
+                  "maxNumber": 5
+                }
+              ],
+              "itemClass": 6,
+              "isStackable": false,
+              "isTradable": false,
+              "isLimited": false,
+              "cost": [],
+              "id": 586,
+              "languageItem": [
+                {
+                  "Name": "Box 586",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                }
+              ],
+              "isTranslateName": false,
+              "isTranslateDescription": false,
+              "iconUrl": "",
+              "isAvailable": true
+            },
+            "conditions": [
+              {
+                "conditionType": 0,
+                "intValue": 3,
+                "isActive": true
+              }
+            ],
+            "isSatisfyAllCondition": false,
+            "isActive": true
+          }
+        ],
+        "allowMultipleRewards": true,
+        "isActive": true
+      }
+    ],
+    "loseRewardGroups": [
+      {
+        "rewards": [
+          {
+            "rewardBox": {
+              "boxType": 31,
+              "randomType": 1,
+              "isSeason": false,
+              "isEventType": false,
+              "randomPacks": [
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 6,
+                  "rareType": 0,
+                  "itemId": 436,
+                  "minNumber": 1,
+                  "maxNumber": 1
+                },
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 4,
+                  "rareType": 0,
+                  "itemId": 20,
+                  "minNumber": 1,
+                  "maxNumber": 1
+                },
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 6,
+                  "rareType": 0,
+                  "itemId": 277,
+                  "minNumber": 5,
+                  "maxNumber": 5
+                }
+              ],
+              "itemClass": 6,
+              "isStackable": false,
+              "isTradable": false,
+              "isLimited": false,
+              "cost": [],
+              "id": 586,
+              "languageItem": [
+                {
+                  "Name": "Box 586",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                },
+                {
+                  "Name": "",
+                  "Description": ""
+                }
+              ],
+              "isTranslateName": false,
+              "isTranslateDescription": false,
+              "iconUrl": "",
+              "isAvailable": true
+            },
+            "conditions": [
+              {
+                "conditionType": 0,
+                "intValue": 3,
+                "isActive": true
+              }
+            ],
+            "isSatisfyAllCondition": false,
+            "isActive": true
+          }
+        ],
+        "allowMultipleRewards": true,
+        "isActive": true
+      }
+    ],
+    "reviveAmount": 999,
+    "noReviveKickMode": 0,
+    "spawnConfigs": [
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -713.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -713.0,
+          "y": 8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -713.0,
+          "y": -8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1297,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -719.0,
+          "y": 5.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1297,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -719.0,
+          "y": -5.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -725.0,
+          "y": -8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -725.0,
+          "y": 8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1301,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -719.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1298,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -719.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 0,
+        "killTeamScore": 10,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -687.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -687.0,
+          "y": 8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -687.0,
+          "y": -8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1297,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -681.0,
+          "y": 5.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1297,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -681.0,
+          "y": -5.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -675.0,
+          "y": -8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1300,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -675.0,
+          "y": 8.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1301,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -681.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 1,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1298,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -681.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": 1,
+        "killTeamScore": 10,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": []
+      },
+      {
+        "cardId": 1191,
+        "level": 0,
+        "landName": "WarLand",
+        "areaName": "Battlefield",
+        "pos": {
+          "x": -700.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "useWorldCoords": true,
+        "teamIndex": -1,
+        "killTeamScore": 2,
+        "killMemberScore": 5,
+        "count": 1,
+        "countForTieBreak": false,
+        "spawnConditions": [
+          {
+            "conditionType": 0,
+            "conditionValue": 120
+          }
+        ]
+      }
+    ],
+    "customProxyPositions": [],
+    "registerTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 2.0,
+            "y": 2.0
+          },
+          "heatup": 0.0,
+          "cooldown": 2.0,
+          "landName": "WarLand",
+          "areaName": "Waiting_Red"
+        },
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 2.0,
+            "y": 2.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Waiting_Blue"
+        }
+      ]
+    },
+    "battleTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": -19.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 0.5,
+            "y": 3.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Battlefield"
+        },
+        {
+          "pos": {
+            "x": 19.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 0.5,
+            "y": 3.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Battlefield"
+        }
+      ]
+    },
+    "deadTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 3.0,
+            "y": 5.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Waiting_Red"
+        },
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 3.0,
+            "y": 5.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Waiting_Blue"
+        }
+      ]
+    },
+    "reviveTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": -28.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 0.5,
+            "y": 3.0
+          },
+          "heatup": 10.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Battlefield"
+        },
+        {
+          "pos": {
+            "x": 28.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 0.5,
+            "y": 3.0
+          },
+          "heatup": 10.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Battlefield"
+        }
+      ]
+    },
+    "endBattleTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 3.0,
+            "y": 5.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Waiting_Red"
+        },
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 3.0,
+            "y": 5.0
+          },
+          "heatup": 0.0,
+          "cooldown": 0.0,
+          "landName": "WarLand",
+          "areaName": "Waiting_Blue"
+        }
+      ]
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": -22.0
+      },
+      "randomRange": {
+        "x": 5.0,
+        "y": 5.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": "WarLand",
+      "areaName": ""
+    },
+    "id": 5,
+    "languageItem": [
+      {
+        "Name": "FactionWar",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  },
+  {
+    "arenaId": 6,
+    "landName": "SurvivalLand",
+    "arenaPosition": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "arenaRadius": {
+      "x": 40.0,
+      "y": 40.0
+    },
+    "entryCost": {
+      "isActive": true,
+      "cost": [
+        {
+          "value": 2,
+          "currencyId": 2
+        }
+      ],
+      "isCostAll": false
+    },
+    "reEnterCost": {
+      "isActive": false,
+      "cost": [],
+      "isCostAll": false
+    },
+    "arenaType": 0,
+    "teamConfig": {
+      "teamType": 1,
+      "minMembers": 1,
+      "maxMembers": 1,
+      "teamName": [],
+      "minTeams": 3,
+      "maxTeams": 50
+    },
+    "usingStamina": false,
+    "allowRegisterDuringBattle": true,
+    "allowUnregisterDuringBattle": false,
+    "unregisterDuringBattleCooldownSeconds": 0.0,
+    "endBattleIfAllOffline": true,
+    "isArenaLoop": true,
+    "autoRequeueAfterBattle": false,
+    "tieBreakIncludePlayers": true,
+    "registerLockSecondsBeforeEnd": 300.0,
+    "registerLockSecondsDuringBattle": 0.0,
+    "enableMatchHistory": false,
+    "registerConditions": [
+      {
+        "conditionType": 2,
+        "intValue": 1,
+        "stringValue": "",
+        "boolValue": false,
+        "areatypeValue": 0,
+        "isActive": true
+      },
+      {
+        "conditionType": 7,
+        "intValue": 0,
+        "stringValue": "SurvivalLand",
+        "boolValue": false,
+        "areatypeValue": 0,
+        "isActive": true
+      },
+      {
+        "conditionType": 6,
+        "intValue": 0,
+        "stringValue": "Waiting",
+        "boolValue": false,
+        "areatypeValue": 0,
+        "isActive": true
+      }
+    ],
+    "requeueConditions": [],
+    "pickToBattleCondition": {
+      "conditions": [
+        {
+          "conditionType": 8,
+          "intValue": 0,
+          "stringValue": "Waiting",
+          "boolValue": false,
+          "areatypeValue": 0,
+          "isActive": true
+        },
+        {
+          "conditionType": 2,
+          "intValue": 1,
+          "stringValue": "",
+          "boolValue": false,
+          "areatypeValue": 0,
+          "isActive": true
+        },
+        {
+          "conditionType": 7,
+          "intValue": 0,
+          "stringValue": "SurvivalLand",
+          "boolValue": false,
+          "areatypeValue": 0,
+          "isActive": true
+        },
+        {
+          "conditionType": 6,
+          "intValue": 0,
+          "stringValue": "Waiting",
+          "boolValue": false,
+          "areatypeValue": 0,
+          "isActive": true
+        }
+      ],
+      "kickWhenConditionFails": false,
+      "isActive": true
+    },
+    "registerDuration": 60.0,
+    "matchmakingDuration": 10.0,
+    "battleDuration": 300.0,
+    "endDuration": 5.0,
+    "scorePerKillPlayer_Team": 1,
+    "scorePerKillPlayer_Member": 1,
+    "winScore": 30,
+    "winRewardGroups": [
+      {
+        "rewards": [
+          {
+            "rewardBox": {
+              "boxType": 31,
+              "randomType": 0,
+              "isSeason": false,
+              "isEventType": false,
+              "randomPacks": [
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 6,
+                  "rareType": 0,
+                  "itemId": 40,
+                  "minNumber": 2,
+                  "maxNumber": 2
+                }
+              ],
+              "itemClass": -1,
+              "isStackable": false,
+              "isTradable": false,
+              "isLimited": false,
+              "cost": [],
+              "id": 0,
+              "languageItem": [],
+              "isTranslateName": false,
+              "isTranslateDescription": false,
+              "iconUrl": "",
+              "isAvailable": false
+            },
+            "conditions": [
+              {
+                "conditionType": 0,
+                "intValue": 5,
+                "isActive": true
+              }
+            ],
+            "isSatisfyAllCondition": false,
+            "isActive": true
+          },
+          {
+            "rewardBox": {
+              "boxType": 31,
+              "randomType": 0,
+              "isSeason": false,
+              "isEventType": false,
+              "randomPacks": [
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 4,
+                  "rareType": 0,
+                  "itemId": 1,
+                  "minNumber": 10000,
+                  "maxNumber": 10000
+                }
+              ],
+              "itemClass": -1,
+              "isStackable": false,
+              "isTradable": false,
+              "isLimited": false,
+              "cost": [],
+              "id": 0,
+              "languageItem": [],
+              "isTranslateName": false,
+              "isTranslateDescription": false,
+              "iconUrl": "",
+              "isAvailable": false
+            },
+            "conditions": [
+              {
+                "conditionType": 0,
+                "intValue": 2,
+                "isActive": true
+              }
+            ],
+            "isSatisfyAllCondition": false,
+            "isActive": true
+          }
+        ],
+        "allowMultipleRewards": false,
+        "isActive": true
+      }
+    ],
+    "loseRewardGroups": [
+      {
+        "rewards": [
+          {
+            "rewardBox": {
+              "boxType": 31,
+              "randomType": 0,
+              "isSeason": false,
+              "isEventType": false,
+              "randomPacks": [
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 6,
+                  "rareType": 0,
+                  "itemId": 436,
+                  "minNumber": 1,
+                  "maxNumber": 1
+                }
+              ],
+              "itemClass": 0,
+              "isStackable": false,
+              "isTradable": false,
+              "isLimited": false,
+              "cost": [],
+              "id": 0,
+              "languageItem": [],
+              "isTranslateName": false,
+              "isTranslateDescription": false,
+              "iconUrl": "",
+              "isAvailable": false
+            },
+            "conditions": [
+              {
+                "conditionType": 0,
+                "intValue": 5,
+                "isActive": true
+              }
+            ],
+            "isSatisfyAllCondition": false,
+            "isActive": true
+          },
+          {
+            "rewardBox": {
+              "boxType": 31,
+              "randomType": 0,
+              "isSeason": false,
+              "isEventType": false,
+              "randomPacks": [
+                {
+                  "seasonIDs": [],
+                  "seasonEventTypes": [],
+                  "chance": 100.0,
+                  "itemClass": 4,
+                  "rareType": 0,
+                  "itemId": 1,
+                  "minNumber": 5000,
+                  "maxNumber": 5000
+                }
+              ],
+              "itemClass": 0,
+              "isStackable": false,
+              "isTradable": false,
+              "isLimited": false,
+              "cost": [],
+              "id": 0,
+              "languageItem": [],
+              "isTranslateName": false,
+              "isTranslateDescription": false,
+              "iconUrl": "",
+              "isAvailable": false
+            },
+            "conditions": [
+              {
+                "conditionType": 0,
+                "intValue": 2,
+                "isActive": true
+              }
+            ],
+            "isSatisfyAllCondition": false,
+            "isActive": true
+          }
+        ],
+        "allowMultipleRewards": false,
+        "isActive": true
+      }
+    ],
+    "reviveAmount": 0,
+    "noReviveKickMode": 2,
+    "spawnConfigs": [
+      {
+        "cardId": 1882,
+        "level": 0,
+        "landName": "SurvivalLand",
+        "areaName": "",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 30.0,
+          "y": 30.0
+        },
+        "useWorldCoords": false,
+        "teamIndex": -1,
+        "killTeamScore": 0,
+        "killMemberScore": 0,
+        "count": 3,
+        "countForTieBreak": false,
+        "spawnConditions": [
+          {
+            "conditionType": 0,
+            "conditionValue": 60
+          }
+        ]
+      },
+      {
+        "cardId": 1882,
+        "level": 0,
+        "landName": "SurvivalLand",
+        "areaName": "",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 30.0,
+          "y": 30.0
+        },
+        "useWorldCoords": false,
+        "teamIndex": -1,
+        "killTeamScore": 0,
+        "killMemberScore": 0,
+        "count": 3,
+        "countForTieBreak": false,
+        "spawnConditions": [
+          {
+            "conditionType": 0,
+            "conditionValue": 120
+          }
+        ]
+      },
+      {
+        "cardId": 1882,
+        "level": 0,
+        "landName": "SurvivalLand",
+        "areaName": "",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 30.0,
+          "y": 30.0
+        },
+        "useWorldCoords": false,
+        "teamIndex": -1,
+        "killTeamScore": 0,
+        "killMemberScore": 0,
+        "count": 3,
+        "countForTieBreak": false,
+        "spawnConditions": [
+          {
+            "conditionType": 0,
+            "conditionValue": 180
+          }
+        ]
+      },
+      {
+        "cardId": 1882,
+        "level": 0,
+        "landName": "SurvivalLand",
+        "areaName": "",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "randomRange": {
+          "x": 30.0,
+          "y": 30.0
+        },
+        "useWorldCoords": false,
+        "teamIndex": -1,
+        "killTeamScore": 0,
+        "killMemberScore": 0,
+        "count": 3,
+        "countForTieBreak": false,
+        "spawnConditions": [
+          {
+            "conditionType": 0,
+            "conditionValue": 240
+          }
+        ]
+      }
+    ],
+    "customProxyPositions": [],
+    "registerTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "battleTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 39.0,
+            "y": 39.0
+          },
+          "heatup": 0.0,
+          "cooldown": 3.0,
+          "landName": "SurvivalLand",
+          "areaName": ""
+        }
+      ]
+    },
+    "deadTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "reviveTelePoints": {
+      "isActive": false,
+      "points": []
+    },
+    "endBattleTelePoints": {
+      "isActive": true,
+      "points": [
+        {
+          "pos": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "randomRange": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "heatup": 0.0,
+          "cooldown": 5.0,
+          "landName": "SurvivalLand",
+          "areaName": "Reward"
+        }
+      ]
+    },
+    "quitBattleTelePoint": {
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "randomRange": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "heatup": 0.0,
+      "cooldown": 0.0,
+      "landName": "SurvivalLand",
+      "areaName": "Waiting"
+    },
+    "id": 6,
+    "languageItem": [
+      {
+        "Name": "Survival",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      },
+      {
+        "Name": "",
+        "Description": ""
+      }
+    ],
+    "isTranslateName": false,
+    "isTranslateDescription": false,
+    "iconUrl": "",
+    "isAvailable": true
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "task_id": "T063",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm 3 lệnh Dig qua T059 và 2 truy vấn encounter/death chỉ đọc qua T055. Snapshot/summary thêm dig, nhập snapshot cũ an toàn; giữ authority, atomic rollback và revision. Runtime đạt 611 assertions, bridge 87, LAN 43, đều 0 failures. Full gate đạt 42 passed, 0 failed; không SCRIPT ERROR/Parse Error. Giữ SAVE_VERSION/PROTOCOL_VERSION 8.",
+  "proposal_vi": "Coordinator review và tích hợp T063; UI dùng dig từ summary, gửi lệnh qua host và đọc envelope encounter {context, drops}. Metadata/candidates chỉ để xem trước, không tự cấp vật phẩm hoặc trừ vàng; không đổi save/wire schema.",
+  "files_changed": [
+    "sense/systems/runtime/ths_meta_runtime_controller.gd",
+    "tests/ths_meta_runtime_controller_tests.gd",
+    "docs/coordination/tasks/T063/report.md",
+    "docs/coordination/tasks/T063/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T063-targeted/ThsMetaRuntimeControllerTests.log -> exit 0; 611 assertions, 0 failures",
+    "/tmp/opencode/T063-targeted/ThsGameStateMetaBridgeTests.log -> exit 0; 87 assertions, 0 failures",
+    "/tmp/opencode/T063-targeted/ThsLanTwoPeerSimulationTests.log -> exit 0; 43 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T063-tests -> exit 0; 42 passed, 0 failed",
+    "Targeted/full log scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "dispatch_command start_dig(zone_id: String, duration_sec?: float), tick_dig(delta_sec: float, rng_seed?: int), interrupt_dig(reason?: String): offline/host only; standard {ok, reason, revision}; failures atomic; noops preserve revision. Defaults delegate to T059 (seed 1, interrupt reason damaged).",
+    "create_default_state/export_snapshot/get_state_summary add detached dig {channeling, elapsed_sec, duration_sec, zone_id, completed}, with service policy_source and optional interrupt_reason/dig_metadata after transitions; no stored ok/error. Completion metadata is provisional and grants nothing.",
+    "import_snapshot accepts absent dig with idle default and validates canonical service-derived facts/metadata atomically; existing fields and pre-T061 defaults preserved.",
+    "evaluate_encounter(zone_id: String, entity_id: Variant, hp_ratio: float = 1.0, rng_seed: int = 1) -> Dictionary returns {context: T055.resolve_encounter_context(...), drops: T055.resolve_encounter_drops(...)}; detached read-only evaluation for every role, no revision/global RNG mutation.",
+    "evaluate_death_penalty(zone_id: String, current_gold: int) -> Dictionary returns T055.resolve_player_death_outcome(zone_id, current_gold, gear_loadout.size()) unchanged; read-only for every role, preserves source errors/unpublished rounding and eligibility. No signals or save/protocol changes."
+  ],
+  "risks": [
+    "Dig timing/region metadata remain local/provisional; encounter/death evaluations are not grants or settlement.",
+    "Passing harness emits existing negative-fixture diagnostics and ObjectDB/resource exit warnings; recorded in report and retained logs.",
+    "Pre-existing unrelated deleted import sidecars/untracked files remain untouched and excluded from the scoped commit."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T063."
+}

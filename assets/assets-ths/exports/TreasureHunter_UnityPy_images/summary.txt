@@ -1,0 +1,4 @@
+unity_data: exported_png=16216, manifest_rows=16216, invalid_png=0
+addressables: exported_png=7289, manifest_rows=7289, invalid_png=0
+total_exported_png=23505
+not_exported=9 zero-size Font Texture placeholders (0x0 pixels, no image data)

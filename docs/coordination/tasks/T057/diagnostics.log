@@ -1,0 +1,51 @@
+Checked 40 logs: 0 SCRIPT ERROR:, 0 Parse Error:
+
+Warnings (including expected negative-fixture warnings):
+docs/coordination/tasks/T057/render.log:
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+WARNING: Player: HUD not found, adding inventory panel to self
+WARNING: XCreateIC couldn't create wd.xic.
+
+/tmp/opencode/T057/gate/CombatTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+
+/tmp/opencode/T057/gate/ThsLogicTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+WARNING: Player: HUD not found, adding inventory panel to self
+WARNING: [ThsBoxResolver] Box ID 38 has 2 entries, but none matched discriminator rare_type 99
+WARNING: [ThsContentDatabase] Currency ID 22 has 2 entries, but none matched discriminator 'unknown'
+WARNING: [ThsContentDatabase] Duplicate ID 0: T005 fixture
+
+/tmp/opencode/T057/gate/ThsSaveCompatibilityTests.log:
+WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+
+/tmp/opencode/T057/gate/SurvivalTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+WARNING: Player: HUD not found, adding inventory panel to self
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+WARNING: [SaveService] Refusing to write an invalid snapshot
+
+/tmp/opencode/T057/gate/OverworldTests.log:
+WARNING: Player: HUD not found, adding inventory panel to self
+
+/tmp/opencode/T057/gate/BossTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+
+/tmp/opencode/T057/gate/AppearanceTests.log:
+WARNING: Player: HUD not found, adding inventory panel to self
+
+/tmp/opencode/T057/gate/SaveFixtureTests.log:
+WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+
+/tmp/opencode/T057/gate/LegacySystemTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+WARNING: Player: HUD not found, adding inventory panel to self
+WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+WARNING: [SaveService] Refusing to write an invalid snapshot
+
+/tmp/opencode/T057/gate/InventoryTransactionTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+WARNING: [SaveService] Refusing to write an invalid snapshot
+
+/tmp/opencode/T057/gate/AudioServiceTests.log:
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).

@@ -25,7 +25,7 @@ signal died
 @export var base_max_health: int = 100
 var max_health: int:
 	get:
-		return base_max_health + equipment_health_bonus + buff_health_bonus
+		return base_max_health + equipment_health_bonus + buff_health_bonus + title_health_bonus
 
 # === HEALTH ===
 var current_health: int:
@@ -65,22 +65,31 @@ var buff_defense_bonus: int = 0
 var buff_health_bonus: int = 0
 var buff_speed_bonus: float = 0.0
 
+# === TITLE BONUSES (from Character Title) ===
+var title_attack_bonus: int = 0
+var title_defense_bonus: int = 0
+var title_health_bonus: int = 0
+var title_speed_bonus: float = 0.0
+var title_crit_bonus: float = 0.0
+
 # === RUNTIME MULTIPLIERS (mount speed, War Cry, ...) ===
 var speed_multiplier: float = 1.0
+## Slow / freeze from StatusEffects (1.0 = none).
+var status_speed_multiplier: float = 1.0
 var attack_multiplier: float = 1.0
 
 # === COMPUTED STATS (with equipment) ===
 var attack_damage: int:
 	get:
-		return int(round((base_attack_damage + equipment_attack_bonus + buff_attack_bonus) * attack_multiplier))
+		return int(round((base_attack_damage + equipment_attack_bonus + buff_attack_bonus + title_attack_bonus) * attack_multiplier))
 
 var defense: int:
 	get:
-		return base_defense + equipment_defense_bonus + buff_defense_bonus
+		return base_defense + equipment_defense_bonus + buff_defense_bonus + title_defense_bonus
 
 var move_speed: float:
 	get:
-		return (base_move_speed + equipment_speed_bonus + buff_speed_bonus) * speed_multiplier
+		return (base_move_speed + equipment_speed_bonus + buff_speed_bonus + title_speed_bonus) * speed_multiplier * status_speed_multiplier
 
 
 func _init() -> void:
@@ -98,8 +107,8 @@ func apply_equipment_bonuses(inventory: InventoryData) -> void:
 	equipment_health_bonus = inventory.get_total_health_bonus()
 	equipment_speed_bonus = inventory.get_total_speed_bonus()
 	
-	# Reconcile before observers see a lower health cap.
-	_refresh_health_after_bonus_change()
+	# Re-emit health change in case max_health changed
+	health_changed.emit(current_health, max_health)
 
 
 ## Clear all equipment bonuses
@@ -108,11 +117,40 @@ func clear_equipment_bonuses() -> void:
 	equipment_defense_bonus = 0
 	equipment_health_bonus = 0
 	equipment_speed_bonus = 0
-	_refresh_health_after_bonus_change()
+	health_changed.emit(current_health, max_health)
+
+
+func apply_title_bonuses(title_data: Dictionary) -> void:
+	title_attack_bonus = 0
+	title_defense_bonus = 0
+	title_health_bonus = 0
+	title_speed_bonus = 0.0
+	title_crit_bonus = 0.0
+
+	if title_data.is_empty():
+		health_changed.emit(current_health, max_health)
+		return
+
+	var rolled_stats: Dictionary = title_data.get("stats", {})
+	for stype in rolled_stats:
+		var val: float = float(rolled_stats[stype])
+		match int(stype):
+			ThsEnums.StatType.HEALTH:
+				title_health_bonus += int(round(val))
+			ThsEnums.StatType.DAMAGE:
+				title_attack_bonus += int(round(val))
+			ThsEnums.StatType.DEFENSE:
+				title_defense_bonus += int(round(val))
+			ThsEnums.StatType.MOVE_SPEED:
+				title_speed_bonus += val
+			ThsEnums.StatType.CRITICAL:
+				title_crit_bonus += val
+
+	health_changed.emit(current_health, max_health)
 
 
 func take_damage(amount: int) -> void:
-	var actual_damage := maxi(amount - defense, 1)
+	var actual_damage := GemCatalog.mitigate(amount, defense)
 	current_health -= actual_damage
 
 
@@ -151,7 +189,7 @@ func apply_buff_bonuses(buff_component: BuffComponent) -> void:
 	buff_defense_bonus = buff_component.get_total_buff_defense()
 	buff_health_bonus = buff_component.get_total_buff_health()
 	buff_speed_bonus = buff_component.get_total_buff_speed()
-	_refresh_health_after_bonus_change()
+	health_changed.emit(current_health, max_health)
 
 
 ## Clear all buff bonuses (e.g. on death)
@@ -160,15 +198,7 @@ func clear_buff_bonuses() -> void:
 	buff_defense_bonus = 0
 	buff_health_bonus = 0
 	buff_speed_bonus = 0
-	_refresh_health_after_bonus_change()
-
-
-## Keep absolute HP within a changed cap without healing or replaying death signals.
-func _refresh_health_after_bonus_change() -> void:
-	if current_health > max_health:
-		current_health = max_health
-	else:
-		health_changed.emit(current_health, max_health)
+	health_changed.emit(current_health, max_health)
 
 
 func reset() -> void:

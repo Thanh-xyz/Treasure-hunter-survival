@@ -1,0 +1,38 @@
+{
+  "task_id": "T077",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã nối ThsAudioEventBridge vào GameState cho lệnh thành công tăng revision, bổ sung context đào tách biệt và xử lý an toàn khi thiếu audio autoload. Giữ nguyên 87 assertions cũ; suite mở rộng 263 assertions, 0 failures. Gate đầy đủ 46 passed, 0 failed; 47 logs không SCRIPT ERROR/Parse Error. to_dict/from_dict giữ nguyên từng byte; save/protocol vẫn v8.",
+  "proposal_vi": "Coordinator review và tích hợp commit T077. UI gọi dispatch_meta_command không cần phát thêm cue cho cùng thao tác; giữ receipt rương ngoài scope này. Các cảnh báo fixture/leak hiện hữu được ghi trong report, không bị che giấu.",
+  "files_changed": [
+    "sense/globals/game_state.gd",
+    "tests/ths_game_state_meta_bridge_tests.gd",
+    "docs/coordination/tasks/T077/report.md",
+    "docs/coordination/tasks/T077/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T077-target/target.log -> exit 0; 263 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T077-tests -> exit 0; 46 passed, 0 failed",
+    "/tmp/opencode/T077-full-gate.log -> strict gate summary",
+    "47 target/full-suite logs -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "Compared HEAD serialization sections -> to_dict/from_dict byte-for-byte unchanged",
+    "Original test script comparison -> all 87 assertions retained",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "GameState.dispatch_meta_command(command: Dictionary) -> Dictionary unchanged API/reply; successful revision growth now dispatches mapped SFX through optional /root/ThsAudioService before meta_runtime_updated.",
+    "tick_dig uses detached local audio_ctx.dig from post-command summary; no dig field added to returned result, save or LAN payload.",
+    "Cue mapping: equipment/companions/appearance/guard=upgrade; start_dig=attack; completed tick/arena=loot_pickup; interrupt/clan=button_click. Failed, unchanged, client-rejected and partial tick commands produce no cue.",
+    "No new public signals or methods. UI should not duplicate GameState-command cues. SAVE_VERSION and PROTOCOL_VERSION remain 8."
+  ],
+  "risks": [
+    "Logical dispatch tested without audible asset playback; licensed stream validation outside scope.",
+    "Existing full-suite fixture/HUD/TypedArray/shutdown warnings remain; report lists categories and affected leak suites.",
+    "Pre-existing unrelated deleted import sidecars and untracked files excluded from task commit."
+  ],
+  "next_step_vi": "Coordinator review commit T077 rồi tích hợp vào develop."
+}

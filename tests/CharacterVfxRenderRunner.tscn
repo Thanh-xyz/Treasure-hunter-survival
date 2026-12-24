@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c9d0rendercharvfxtest"]
+
+[ext_resource type="Script" path="res://tests/character_vfx_render_runner.gd" id="1_charvfx"]
+
+[node name="CharacterVfxRenderRunner" type="Node"]
+script = ExtResource("1_charvfx")

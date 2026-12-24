@@ -1,0 +1,1 @@
+/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libil2cpp.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=5f9e2f5d90cd3e828e28652afb78107256d89f69, stripped

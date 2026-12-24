@@ -6,6 +6,10 @@ func _enter_tree() -> void:
 	call_deferred("_emit_zone")
 
 
+func _ready() -> void:
+	StartingVillageProps.setup_village(self)
+
+
 func _emit_zone() -> void:
 	GameEvent.zone_entered.emit("town")
 

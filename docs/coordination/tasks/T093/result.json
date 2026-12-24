@@ -1,0 +1,40 @@
+{
+  "task_id": "T093",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm dispatch_host_meta_command trên LanSession, kiểm thử hội tụ hai node và signal; bổ sung sweep CollectionsBridge 4/4 API với JSON root-only, O(N), giữ save/protocol v8 và 23 RPC. Ba suite đích đạt 0 failures; unified gate đạt 53 passed, 0 failed, không SCRIPT ERROR, Parse Error hay TypedArray.",
+  "proposal_vi": "Coordinator review và tích hợp commit T093; giữ nguyên trách nhiệm xác thực/phân quyền và chuyển broadcast ở caller. Không thay đổi runner T092 hoặc dữ liệu T089.",
+  "files_changed": [
+    "sense/network/lan_session.gd",
+    "tests/ths_lan_session_bridge_tests.gd",
+    "tests/ths_save_compatibility_tests.gd",
+    "tests/ths_meta_integration_tests.gd",
+    "docs/coordination/tasks/T093/report.md",
+    "docs/coordination/tasks/T093/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T093/targeted/ThsLanSessionBridgeTests.log -> exit 0; 49 assertions, 0 failures",
+    "/tmp/opencode/T093/targeted/ThsSaveCompatibilityTests.log -> exit 0; 309 public APIs, 729 round-trips, 470280 assertions, 0 failures",
+    "/tmp/opencode/T093/targeted/ThsMetaIntegrationTests.log -> exit 0; 26 groups, 550 mutation cases, 18678 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T093/gate -> exit 0; 53 passed, 0 failed",
+    "Targeted and unified logs -> 0 SCRIPT ERROR:, 0 Parse Error:, 0 TypedArray",
+    "HEAD comparison -> all 23 RPC signatures and 92 existing method signatures unchanged; PROTOCOL_VERSION == 8",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "LanSession.dispatch_host_meta_command(command: Dictionary) -> Dictionary delegates to dispatch_host_command; caller delivers returned broadcast.wire_json",
+    "meta_snapshot_synced(get_meta_bridge_summary()) emits once only when host-local result.ok and revision increases; no-op/rejection/packing failure silent",
+    "Disabled facade returns meta_bridge_not_initialized; client role returns host_required; packing failure may retain committed revision",
+    "CollectionsBridge sweeps cover get_collections_overview, get_collection_cards_page, get_artifact_cards, verify_collection_icons with root-only O(N) payload checks"
+  ],
+  "risks": [
+    "In-process facade replication tested; no live ENet socket test added.",
+    "Existing fixture/HUD/ObjectDB/resource diagnostics remain in unified logs; details listed in report.md. Zero GDScript errors.",
+    "Host-local packing failure retains commit without success signal per requested contract; caller must inspect reply and retry broadcast."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T093 trên worker/meta/base."
+}

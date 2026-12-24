@@ -1,0 +1,99 @@
+Scanned 43 logs
+SCRIPT ERROR: 0
+Parse Error: 0
+
+Accepted harness/runtime diagnostics (not hidden):
+render.log: WARNING: XCreateIC couldn't create wd.xic.
+render.log: WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+render.log: WARNING: Player: HUD not found, adding inventory panel to self
+CombatTests.log: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+ThsLogicTests.log: ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+ThsLogicTests.log: ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+ThsLogicTests.log: WARNING: [ThsBoxResolver] Box ID 38 has 2 entries, but none matched discriminator rare_type 99
+ThsLogicTests.log: WARNING: [ThsContentDatabase] Currency ID 22 has 2 entries, but none matched discriminator 'unknown'
+ThsLogicTests.log: ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+ThsLogicTests.log: WARNING: [ThsContentDatabase] Duplicate ID 0: T005 fixture
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Ambiguous catalog ID 0 (2 records)
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Invalid parallel season rewards: 0
+ThsLogicTests.log: ERROR: [ThsContentDatabase] Expected array: T005 invalid root
+ThsLogicTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+ThsLogicTests.log: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+ThsSaveCompatibilityTests.log: ERROR: Attempted to push_back a variable of type 'Dictionary' into a TypedArray of type 'String'.
+ThsSaveCompatibilityTests.log: ERROR: Condition "!_p->typed.validate(value, "push_back")" is true.
+ThsSaveCompatibilityTests.log: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+ThsSaveCompatibilityTests.log: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+ThsSaveCompatibilityTests.log: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+ThsSaveCompatibilityTests.log: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+ThsSaveCompatibilityTests.log: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+ThsSaveCompatibilityTests.log: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+ThsSaveCompatibilityTests.log: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+ThsSaveCompatibilityTests.log: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+ThsSaveCompatibilityTests.log: WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+SurvivalTests.log: ERROR: Parse JSON failed. Error at line 0: Expected key
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: [SaveService] Refusing to write an invalid snapshot
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: ERROR: Parse JSON failed. Error at line 0: Expected key
+SurvivalTests.log: ERROR: Parse JSON failed. Error at line 0: Expected key
+SurvivalTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+SurvivalTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+SurvivalTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+SurvivalTests.log: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+OverworldTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+BossTests.log: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+AppearanceTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+AppearanceTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+SaveFixtureTests.log: ERROR: Parse JSON failed. Error at line 136: Unterminated string
+SaveFixtureTests.log: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+SaveFixtureTests.log: ERROR: Parse JSON failed. Error at line 136: Unterminated string
+SaveFixtureTests.log: ERROR: Parse JSON failed. Error at line 136: Unterminated string
+SaveFixtureTests.log: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+SaveFixtureTests.log: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+SaveFixtureTests.log: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+SaveFixtureTests.log: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+SaveFixtureTests.log: WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+ThsLanTwoPeerSimulationTests.log: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+ThsLanTwoPeerSimulationTests.log: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+ThsLanTwoPeerSimulationTests.log: ERROR: Parse JSON failed. Error at line 0: Expected '}'
+LegacySystemTests.log: ERROR: Parse JSON failed. Error at line 0: Expected key
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: [SaveService] Refusing to write an invalid snapshot
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: ERROR: Parse JSON failed. Error at line 0: Expected key
+LegacySystemTests.log: ERROR: Parse JSON failed. Error at line 0: Expected key
+LegacySystemTests.log: WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+LegacySystemTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+LegacySystemTests.log: WARNING: Player: HUD not found, adding inventory panel to self
+LegacySystemTests.log: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+InventoryTransactionTests.log: ERROR: ShopComponent: Item 'missing_item' not found in ItemDatabase!
+InventoryTransactionTests.log: WARNING: [SaveService] Refusing to write an invalid snapshot
+InventoryTransactionTests.log: WARNING: [SaveService] Refusing to write an invalid snapshot
+InventoryTransactionTests.log: WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+InventoryTransactionTests.log: ERROR: 4 resources still in use at exit (run with --verbose for details).

@@ -1,0 +1,63 @@
+{
+  "entry_requirements": {
+    "npc": "Obnit",
+    "server_switch_warning": "Switching servers will make you lose the Fang ticket",
+    "ticket_item": "Rex Fang"
+  },
+  "fortress_capture_and_brawl": {
+    "brawl_mode": "All remaining factions can fight each other (PvP); last hit on Main Building becomes next Defender.",
+    "capture_hp_recovery_pct": 100,
+    "rebuild_protection_seconds": 60
+  },
+  "mechanics": {
+    "defender_clan_diamond_budget": 200000,
+    "defender_starting_village_main_level": 15,
+    "equipment_handling": "Equipment can still be dismantled as usual; not moved to Cross-Server Storage",
+    "max_buildings_allowed": 20
+  },
+  "phases": [
+    {
+      "description": "factions prepare before the siege. PvE combat and material farming are available. The Defender should build, upgrade and reinforce defenses; Attackers should prepare items, equipment and tactics.",
+      "phase": "Preparation",
+      "time_window_utc": "17:00 – 19:00"
+    },
+    {
+      "description": "one Defender faction against all Attacker factions. Attackers focus on destroying the Defender's Main Building. Defensive buildings destroyed during this phase cannot be rebuilt. If the Main Building is destroyed, the Defender is eliminated immediately. If the Defender protects the Main Building until the end, the Defender wins.",
+      "phase": "Siege",
+      "time_window_utc": "19:00 – 21:59"
+    },
+    {
+      "description": "reward distribution time; players can return to their home server.",
+      "phase": "Rewards",
+      "time_window_utc": "22:00 – 23:59"
+    }
+  ],
+  "provenance": {
+    "confidence": "exact",
+    "source": "docs/wiki_cache/final-war.md"
+  },
+  "rewards": {
+    "top_1": [
+      "LB2_Tournament_Scroll_3_Legendary",
+      "LB2_Pet_Tournament_0_Legendary",
+      "LB2_Box_Skin_Tournament_Legendary",
+      "LB2_Box_Emote_Common",
+      "LB2_Frame_Tournament_0_Legendary",
+      "LB2_Stone_24_Legendary_x4",
+      "LB2_Diamond_Rare_x10000"
+    ],
+    "top_2_12": [
+      "LB2_Tournament_Scroll_2_Epic",
+      "LB2_Pet_Tournament_0_Epic",
+      "LB2_Box_Skin_Tournament_Legendary",
+      "LB2_Frame_Tournament_2_Rare",
+      "LB2_Stone_24_Legendary_x2",
+      "LB2_Diamond_Rare_x5000"
+    ]
+  },
+  "victory_conditions": {
+    "champion_rule": "Faction that owns the Main Building at the end becomes Season Champion and next season Defender.",
+    "champion_season_example": 34,
+    "runner_up": "2nd place"
+  }
+}

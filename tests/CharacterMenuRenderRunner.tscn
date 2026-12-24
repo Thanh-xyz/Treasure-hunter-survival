@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8d9rendercharmenutest"]
+
+[ext_resource type="Script" path="res://tests/character_menu_render_runner.gd" id="1_charmenu"]
+
+[node name="CharacterMenuRenderRunner" type="Node"]
+script = ExtResource("1_charmenu")
+

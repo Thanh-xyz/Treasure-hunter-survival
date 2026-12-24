@@ -1,0 +1,36 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+[ItemDatabase] Icon atlas initialized: 16x28 icons (32x32 each)
+[ItemDatabase] Sprite sheet: 512x867 pixels
+✓ Purchased Ashwood Blade for 60 gold! Remaining: 140 gold
+Inventory full! Cannot add item.
+Not enough gold! Need 60, have 49
+ERROR: ShopComponent: Item 'missing_item' not found in ItemDatabase!
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] process_purchase (res://sense/components/shop_component.gd:30)
+       [1] _test_shop_purchase_transaction (res://tests/inventory_transaction_tests.gd:404)
+       [2] _ready (res://tests/inventory_transaction_tests.gd:24)
+WARNING: [SaveService] Refusing to write an invalid snapshot
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _write_live_snapshot (res://sense/globals/save_service.gd:126)
+         [1] prepare_pending_claim (res://sense/globals/save_service.gd:198)
+         [2] _prepare_quest_claim (res://sense/globals/quest_service.gd:165)
+         [3] claim (res://sense/globals/quest_service.gd:115)
+         [4] _test_tutorial_t01_claim_transaction (res://tests/inventory_transaction_tests.gd:744)
+         [5] _ready (res://tests/inventory_transaction_tests.gd:36)
+WARNING: [SaveService] Refusing to write an invalid snapshot
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _write_live_snapshot (res://sense/globals/save_service.gd:126)
+         [1] finalize_pending_claim (res://sense/globals/save_service.gd:221)
+         [2] _apply_pending_claim (res://sense/globals/quest_service.gd:225)
+         [3] claim (res://sense/globals/quest_service.gd:109)
+         [4] _test_quest_claim_transaction (res://tests/inventory_transaction_tests.gd:801)
+         [5] _ready (res://tests/inventory_transaction_tests.gd:37)
+[INVENTORY TRANSACTION TEST] ALL PASSED
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2641)
+ERROR: 4 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:810)

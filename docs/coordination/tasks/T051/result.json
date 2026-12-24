@@ -1,0 +1,36 @@
+{
+  "task_id": "T051",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã sửa WorldChest dùng GameState.grant cho Gold/Diamonds, lưu nguyên card instance đã roll và phát receipt applied/unsupported/unapplied. Test channel, wallet, không grant trùng, Shard không hỗ trợ, generic item và so khớp 833 box × 2 seed; giữ SAVE/PROTOCOL v8.",
+  "proposal_vi": "Coordinator review diff và commit T051 trên worker/meta/base; nếu muốn cấp generic item/currency THS cần một adapter inventory có hỗ trợ ID rõ ràng, không suy đoán mapping.",
+  "files_changed": [
+    "sense/maps/world/world_chest.gd",
+    "tests/ths_logic_tests.gd",
+    "docs/coordination/tasks/T051/report.md",
+    "docs/coordination/tasks/T051/result.json"
+  ],
+  "evidence": [
+    "XDG_DATA_HOME=/tmp/opencode/T051/target-data XDG_CONFIG_HOME=/tmp/opencode/T051/target-config godot --headless --path . res://tests/ThsLogicTests.tscn -> 20 passed, 0 failed; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "ThsLogicTests -> chest-local resolver matches all 833 unambiguous source boxes × 2 fixed seeds and RNG states",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T051/gate -> exit 0, 37 passed, 0 failed",
+    "/tmp/opencode/T051/gate/*.log -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "sense/globals/save_service.gd -> SAVE_VERSION := 8; sense/network/lan_session.gd -> PROTOCOL_VERSION := 8; unchanged",
+    "git diff --check -> pass"
+  ],
+  "handoff_contracts": [
+    "WorldChest.apply_reward(reward: Dictionary) -> {applied: {gold, diamonds, items}, unsupported: Array, unapplied: Array}",
+    "WorldChest.rewards_applied(result: Dictionary) emits the same structured application receipt; last_application_result retains it",
+    "WorldChest.chest_opened(box_id, reward) remains unchanged; reward contains original rolled items plus unsupported entries when applicable"
+  ],
+  "risks": [
+    "Wallet and card application are partial rather than atomic; failed wallet amounts are explicit in unapplied while valid cards may still apply.",
+    "Generic THS items and non-Gold/Diamond currency IDs remain unsupported because no authorized GameState inventory mapping exists.",
+    "WorldChest duplicates resolver selection logic to preserve resolver-discarded currencies; exhaustive box/seed regression guards mitigate drift."
+  ],
+  "next_step_vi": "Review bốn file được phép và commit trên nhánh worker/meta/base theo message T051 đã yêu cầu."
+}

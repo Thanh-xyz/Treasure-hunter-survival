@@ -1,0 +1,140 @@
+{
+  "package": "com.megacombat.treasurehunter",
+  "compile_sdk": "36",
+  "application_class": "com.pairip.application.Application",
+  "permissions": 19,
+  "components": 54,
+  "smali_classes": 22648,
+  "top_package_prefixes": [
+    [
+      "com.google.android",
+      9521
+    ],
+    [
+      "com.google.common",
+      1983
+    ],
+    [
+      "androidx.datastore.preferences",
+      566
+    ],
+    [
+      "com.google.firebase",
+      548
+    ],
+    [
+      "com.appsflyer.internal",
+      445
+    ],
+    [
+      "kotlinx.coroutines.flow",
+      361
+    ],
+    [
+      "com.facebook.appevents",
+      279
+    ],
+    [
+      "com.google.zxing",
+      269
+    ],
+    [
+      "androidx.core.view",
+      269
+    ],
+    [
+      "com.android.billingclient",
+      256
+    ],
+    [
+      "org.checkerframework.checker",
+      232
+    ],
+    [
+      "androidx.core.app",
+      224
+    ],
+    [
+      "androidx.work.impl",
+      220
+    ],
+    [
+      "com.facebook.internal",
+      208
+    ],
+    [
+      "com.unity3d.player",
+      202
+    ],
+    [
+      "androidx.constraintlayout.core",
+      199
+    ],
+    [
+      "androidx.appcompat.widget",
+      199
+    ],
+    [
+      "com.google.unity",
+      192
+    ],
+    [
+      "android.support.v4",
+      188
+    ],
+    [
+      "androidx.privacysandbox.ads",
+      188
+    ],
+    [
+      "com.google.gson",
+      182
+    ],
+    [
+      "com.facebook.share",
+      167
+    ],
+    [
+      "com.facebook.login",
+      155
+    ],
+    [
+      "androidx.datastore.core",
+      147
+    ],
+    [
+      "androidx.fragment.app",
+      141
+    ],
+    [
+      "com.facebook.gamingservices",
+      135
+    ],
+    [
+      "com.gameanalytics.sdk",
+      133
+    ],
+    [
+      "kotlinx.coroutines.channels",
+      128
+    ],
+    [
+      "androidx.core.content",
+      119
+    ],
+    [
+      "kotlin",
+      114
+    ]
+  ],
+  "pairip_classes": 47,
+  "game_android_package_classes": 3,
+  "native_libraries": 9,
+  "scripting_assemblies": 199,
+  "protection_indicators": {
+    "Google Play Integrity": 149,
+    "Pairip application/licensing/VM protection": 47,
+    "Signature verification": 2,
+    "Pairip VM decryptor": 1
+  }
+}

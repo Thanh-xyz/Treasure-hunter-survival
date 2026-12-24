@@ -1,0 +1,37 @@
+{
+  "task_id": "T065",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm codec LAN thuần static v8 cho snapshot/intent: JSON xác định, SHA-256, giới hạn 65536 byte, kiểm tra thứ tự và ràng buộc sender. Suite riêng: 55 assertions, 0 failures; full strict gate: 42 passed, 0 failed, không SCRIPT ERROR/Parse Error. Không sửa transport, save, UI hoặc harness.",
+  "proposal_vi": "Coordinator review và đăng ký ThsLanSyncEnvelopeTests sau khi T062 merge. Transport phải xác thực peer/host, giữ watermark theo session và chỉ tăng sau khi apply thành công; checksum không thay thế xác thực hay kiểm tra schema/quyền.",
+  "files_changed": [
+    "sense/systems/lan/ths_lan_sync_envelope_service.gd",
+    "tests/ThsLanSyncEnvelopeTests.tscn",
+    "tests/ths_lan_sync_envelope_tests.gd",
+    "docs/coordination/tasks/T065/report.md",
+    "docs/coordination/tasks/T065/result.json"
+  ],
+  "evidence": [
+    "Isolated Godot 4.6 tests/ThsLanSyncEnvelopeTests.tscn -> exit 0; 55 assertions, 0 failures; 0 SCRIPT ERROR:, 0 Parse Error:; /tmp/opencode/T065-targeted/targeted.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T065-tests -> exit 0; 42 passed, 0 failed; 0 SCRIPT ERROR:, 0 Parse Error: across 42 logs; /tmp/opencode/T065-full-gate.log",
+    "git diff --check -> exit 0",
+    "Static purity review -> all methods static; no transport, file I/O, tree or autoload access"
+  ],
+  "handoff_contracts": [
+    "ThsLanSyncEnvelopeService at sense/systems/lan/ths_lan_sync_envelope_service.gd; constants MAX_WIRE_BYTES=65536 and EXPECTED_PROTOCOL_VERSION=8; no signals or integration side effects.",
+    "pack_snapshot_envelope(snapshot: Dictionary, seq: int, host_peer_id: int=1) -> Dictionary; unpack_snapshot_envelope(wire_json: String, last_applied_seq: int=-1) -> Dictionary.",
+    "pack_intent_envelope(intent: Dictionary, seq: int, sender_peer_id: int) -> Dictionary; unpack_intent_envelope(wire_json: String, expected_sender_peer_id: int, last_sender_seq: int=-1) -> Dictionary.",
+    "Pack success: {ok:true,reason:'',wire_json,envelope}; envelope: {protocol_version:8,kind:meta_snapshot|meta_intent,seq,host_peer_id|sender_peer_id,payload_sha256,payload_json}. Unpack success: {ok:true,reason:'',seq,host_peer_id,snapshot} or {ok:true,reason:'',seq,sender_peer_id,intent}; errors: {ok:false,reason:String}. Detached JSON trees; integral numbers restored to ints.",
+    "Reasons: invalid_seq, invalid_last_seq, invalid_peer_id, invalid_payload, payload_too_large, invalid_json, wrong_protocol_version, wrong_kind, stale_seq, invalid_envelope, checksum_mismatch, sender_mismatch. JSON-safe numeric magnitude <=9007199254740991; nesting <=24. Caller owns per-session watermarks and schema/authorization checks."
+  ],
+  "risks": [
+    "Unkeyed SHA-256 detects corruption, not authenticated malicious replacement; header metadata is not covered by the payload checksum. Authenticate transport and validate host separately.",
+    "Caller must maintain watermarks per session/peer and advance only after successful apply; no persistent replay state. Do not expose private host snapshot receipts/facts.",
+    "Shared harness registration intentionally deferred to Coordinator after T062; existing fixture errors, HUD fallbacks and leak/resource warnings are documented in report.md."
+  ],
+  "next_step_vi": "Coordinator review commit T065 và đăng ký suite sau T062."
+}

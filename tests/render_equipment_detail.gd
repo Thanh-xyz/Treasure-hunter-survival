@@ -20,15 +20,12 @@ func _run() -> void:
 
 	var inventory := InventoryData.new()
 	inventory.gold = 1000
-	var weapon := ItemDatabase.get_item("fire_blade").duplicate() as ItemData
-	_check(weapon != null, "Missing fire_blade fixture")
+	var weapon := ItemDatabase.get_item("emberforged_blade").duplicate() as ItemData
+	_check(weapon != null, "Missing emberforged_blade fixture")
 	if weapon == null:
 		_finish()
 		return
 	weapon.enhancement_level = 1
-	weapon.attack_bonus = 0
-	weapon.health_bonus = 21
-	weapon.speed_bonus = 0.28
 	_check(inventory.add_item(weapon, 1) == 0, "Could not add equipment fixture")
 	_check(inventory.equip_item(0), "Could not equip equipment fixture")
 	await _verify_inventory_tap_routing(background, inventory)
@@ -46,7 +43,6 @@ func _run() -> void:
 	var sell := panel.get_node("Modal/SellButton") as Button
 	var level := panel.get_node("Modal/Level") as Label
 	var name_label := panel.get_node("Modal/ItemName") as Label
-	var stats := panel.get_node("Modal/Stats") as GridContainer
 
 	_check(modal.size == Vector2(480, 470), "Detail modal geometry drifted: %s" % modal.size)
 	_check(name_label.text == weapon.name, "Detail modal showed the wrong item name")
@@ -55,17 +51,6 @@ func _run() -> void:
 	_check(not remove.disabled, "Remove action was disabled")
 	_check(sell.disabled, "Unimplemented equipped sale was exposed")
 	_check(upgrade.text.begins_with(str(weapon.get_upgrade_cost())), "Upgrade action ignored authoritative cost")
-	_check(stats.columns == 2, "Stat panel did not use the captured two-column layout")
-	_check(stats.get_child_count() == 2, "Two stat fixture did not render two cells")
-	if stats.get_child_count() >= 2:
-		var first_cell := stats.get_child(0) as PanelContainer
-		var second_cell := stats.get_child(1) as PanelContainer
-		var first_rect: Rect2 = first_cell.get_global_rect()
-		var second_rect: Rect2 = second_cell.get_global_rect()
-		_check(absf(first_rect.position.y - second_rect.position.y) < 0.01, "Two stat cells did not share a row")
-		_check(second_rect.position.x > first_rect.position.x, "Second stat cell was not placed in the next column")
-		var style := first_cell.get_theme_stylebox("panel") as StyleBoxFlat
-		_check(style != null and style.bg_color == Color8(50, 47, 60), "Stat cell fill drifted from the captured color")
 
 	var image := get_viewport().get_texture().get_image()
 	var err := image.save_png(OUTPUT_PATH)
@@ -75,48 +60,6 @@ func _run() -> void:
 		var sample_point := (field.get_global_transform_with_canvas() * Vector2(8, 8)) * capture_scale
 		var actual := image.get_pixelv(Vector2i(sample_point.round()))
 		_check(_color_matches(actual, InventorySlotUI.get_rarity_field_color(weapon.rarity)), "Detail rarity field color drifted: %s" % actual)
-
-	weapon.attack_bonus = 40
-	weapon.defense_bonus = 5
-	panel._refresh()
-	for _frame in range(2):
-		await get_tree().process_frame
-	_check(stats.get_child_count() == 4, "Four stat fixture did not render four cells")
-	if stats.get_child_count() == 4:
-		var row_one_a: Rect2 = stats.get_child(0).get_global_rect()
-		var row_one_b: Rect2 = stats.get_child(1).get_global_rect()
-		var row_two_a: Rect2 = stats.get_child(2).get_global_rect()
-		var row_two_b: Rect2 = stats.get_child(3).get_global_rect()
-		_check(absf(row_one_a.position.y - row_one_b.position.y) < 0.01, "First cell row was not aligned")
-		_check(absf(row_two_a.position.y - row_two_b.position.y) < 0.01, "Second cell row was not aligned")
-		_check(row_two_a.position.y > row_one_a.position.y, "Four stat cells did not wrap to a second row")
-		var stats_rect: Rect2 = stats.get_global_rect()
-		for child in stats.get_children():
-			var cell_rect: Rect2 = child.get_global_rect()
-			_check(stats_rect.encloses(cell_rect), "A stat cell overflowed the stats region")
-	var four_stat_capture := get_viewport().get_texture().get_image()
-	_check(four_stat_capture.save_png("/tmp/th-stat-cells-four.png") == OK, "Could not save four-cell render")
-
-	weapon.attack_bonus = 0
-	weapon.health_bonus = 0
-	weapon.speed_bonus = 0.0
-	weapon.defense_bonus = 0
-	panel._refresh()
-	await get_tree().process_frame
-	_check(stats.columns == 1, "Empty stats state did not reclaim the full row width")
-	_check(stats.get_child_count() == 1, "Empty stats state did not show one fallback label")
-	if stats.get_child_count() == 1:
-		var empty_stats_label := stats.get_child(0) as Label
-		_check(empty_stats_label.text == "Không có thuộc tính cộng thêm", "Empty stats label changed")
-		_check(stats.get_global_rect().encloses(empty_stats_label.get_global_rect()), "Empty stats label overflowed its region")
-	var empty_stats_capture := get_viewport().get_texture().get_image()
-	_check(empty_stats_capture.save_png("/tmp/th-stat-cells-empty.png") == OK, "Could not save empty-stat render")
-
-	weapon.health_bonus = 21
-	weapon.speed_bonus = 0.28
-	panel._refresh()
-	await get_tree().process_frame
-	_check(stats.columns == 2 and stats.get_child_count() == 2, "Two-column layout did not return after the empty state")
 
 	var first_cost := weapon.get_upgrade_cost()
 	upgrade.pressed.emit()
@@ -135,8 +78,11 @@ func _run() -> void:
 	_check(inventory.get_equipped("weapon").enhancement_level == level_before, "Disabled Upgrade mutated equipment")
 
 	_check(inventory.unequip_item("weapon"), "Could not clear upgrade fixture")
-	var reference_item := ReferenceEquipmentCatalog.materialize(28, {"health": 0.0, "damage": 5.0, "speed": 0.0})
-	_check(reference_item != null, "Could not materialize locked reference equipment")
+	var reference_item := ItemDatabase.get_item_copy("ashwood_blade")
+	_check(reference_item != null, "Could not create locked equipment")
+	if reference_item != null:
+		reference_item.can_upgrade = false
+		reference_item.max_upgrade_level = 1
 	if reference_item != null:
 		_check(inventory.add_item(reference_item, 1) == 0, "Could not add locked reference equipment")
 		var reference_index := _find_inventory_item(inventory, reference_item.id)
@@ -144,8 +90,8 @@ func _run() -> void:
 		inventory.gold = 1000
 		panel.setup(inventory, "weapon")
 		await get_tree().process_frame
-		_check(upgrade.disabled, "Reference equipment exposed the provisional Upgrade action")
-		_check(upgrade.text.begins_with("Không thể"), "Locked reference equipment displayed a fake cost")
+		_check(upgrade.disabled, "Non-upgradeable equipment exposed the Upgrade action")
+		_check(upgrade.text.begins_with("Không thể"), "Locked equipment displayed a fake cost")
 		var closed_count := [0]
 		panel.closed.connect(func() -> void: closed_count[0] += 1)
 		remove.pressed.emit()

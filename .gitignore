@@ -2,3 +2,8 @@
 .godot/
 .vscode/settings.json
 /android/
+tools/bin/
+
+# Python caches
+__pycache__/
+*.pyc

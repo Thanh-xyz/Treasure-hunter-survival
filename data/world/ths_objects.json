@@ -1,0 +1,82 @@
+{
+  "provenance": {
+    "confidence": "approximate",
+    "notes": "Authentic square block data parsed from object.md; unsupported chests excluded from wiki dataset",
+    "source": "docs/wiki_cache/object.md"
+  },
+  "square_blocks": [
+    {
+      "block_index": 0,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 40%",
+      "drop_rate_pct": 40.0,
+      "drop_rate_prob": 0.4,
+      "hp": 400,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 1,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 40%",
+      "drop_rate_pct": 40.0,
+      "drop_rate_prob": 0.4,
+      "hp": 900,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 2,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 40%",
+      "drop_rate_pct": 40.0,
+      "drop_rate_prob": 0.4,
+      "hp": 1100,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 3,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 60%",
+      "drop_rate_pct": 60.0,
+      "drop_rate_prob": 0.6,
+      "hp": 300,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 4,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 60%",
+      "drop_rate_pct": 60.0,
+      "drop_rate_prob": 0.6,
+      "hp": 450,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 5,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 60%",
+      "drop_rate_pct": 60.0,
+      "drop_rate_prob": 0.6,
+      "hp": 600,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 6,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 70%",
+      "drop_rate_pct": 70.0,
+      "drop_rate_prob": 0.7,
+      "hp": 800,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 7,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 70%",
+      "drop_rate_pct": 70.0,
+      "drop_rate_prob": 0.7,
+      "hp": 900,
+      "hp_is_approximate": true
+    },
+    {
+      "block_index": 8,
+      "booty": "Drop equipment, health potions, and ingredient stones (common, rare, epic) Drop rate: 70%",
+      "drop_rate_pct": 70.0,
+      "drop_rate_prob": 0.7,
+      "hp": 800,
+      "hp_is_approximate": true
+    }
+  ],
+  "square_blocks_count": 9
+}

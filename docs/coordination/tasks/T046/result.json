@@ -1,0 +1,38 @@
+{
+  "task_id": "T046",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "failed",
+  "verdict": "WARN",
+  "fidelity_score": "high",
+  "summary_vi": "Đã triển khai service và suite mục tiêu: 15.239 assertions, 0 lỗi; kiểm tra 20.295 PNG hợp lệ. Chưa chạy full gate, chưa commit; màu nền rarity là màu trình bày dẫn xuất và quy đổi phần trăm chưa suy diễn.",
+  "proposal_vi": "Chạy ./tools/run_all_tests.sh --keep-logs /tmp/opencode/T046-tests, xử lý mọi hồi quy rồi cập nhật report/result; chỉ commit sau khi full gate đạt.",
+  "files_changed": [
+    "sense/systems/assets/ths_sprite_catalog_service.gd",
+    "tests/ThsSpriteCatalogTests.tscn",
+    "tests/ths_sprite_catalog_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T046/report.md",
+    "docs/coordination/tasks/T046/result.json"
+  ],
+  "evidence": [
+    "XDG_DATA_HOME=/tmp/opencode/T046-target/data XDG_CONFIG_HOME=/tmp/opencode/T046-target/cfg godot --headless --path . res://tests/ThsSpriteCatalogTests.tscn -> exit 0; 15,239 assertions, 0 failures; 20,295 PNGs verified",
+    "git diff --check -> pass"
+  ],
+  "handoff_contracts": [
+    "ThsSpriteCatalogService.get_rarity_style(Variant) -> {rare_type,name,border_hex,bg_hex,text_hex}",
+    "ThsSpriteCatalogService.get_equipment_type_label(Variant) -> String; get_stat_type_label(Variant) -> String",
+    "ThsSpriteCatalogService.format_stat_bound(Dictionary) -> String; set is_percent=true when percent rendering is explicitly appropriate",
+    "ThsSpriteCatalogService.resolve_icon_path(category:String, identifier:Variant='') -> verified res:// PNG path (fallback for unknowns)",
+    "ThsSpriteCatalogService.get_card_presentation(Dictionary) -> {id,display_name,equipment_label,rarity,icon_path,stat_lines}",
+    "ThsSpriteCatalogService.verify_all_icon_paths() -> {total,valid,missing}"
+  ],
+  "risks": [
+    "Mandatory full strict suite not yet executed.",
+    "No commit created because requested full validation gate has not passed.",
+    "Background rarity hexes are derived presentation choices; source evidence only establishes rarity text colors.",
+    "statValueType semantics remain unconverted pending authoritative enum evidence."
+  ],
+  "next_step_vi": "Chạy full strict gate, rồi cập nhật kết quả và commit nếu toàn bộ suite đạt."
+}

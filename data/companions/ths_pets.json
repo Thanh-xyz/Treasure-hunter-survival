@@ -1,0 +1,4274 @@
+[
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      72,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      234,
+      235,
+      236,
+      237
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_0.png",
+    "id": 38,
+    "name": "Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 20.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.25,
+        "minValue": 0.05,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 5.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      73,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      238,
+      239,
+      240,
+      241
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_1.png",
+    "id": 41,
+    "name": "Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 100.0,
+        "minValue": 10.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.25,
+        "minValue": 0.05,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      74,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      242,
+      243,
+      244,
+      245
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 42,
+    "name": "Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 100.0,
+        "minValue": 10.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.5,
+        "minValue": 0.1,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 5.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_0.png",
+    "id": 72,
+    "name": "Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 240.0,
+        "minValue": 80.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.3,
+        "minValue": 0.1,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 73,
+    "name": "Pet_4",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 74,
+    "name": "Pet_5",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 191,
+    "name": "Pet_6",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 192,
+    "name": "Pet_7",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 193,
+    "name": "Pet_8",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 194,
+    "name": "Pet_9",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 195,
+    "name": "Pet_10",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 196,
+    "name": "Pet_11",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 197,
+    "name": "Pet_12",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 198,
+    "name": "Pet_13",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 199,
+    "name": "Pet_14",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 200,
+    "name": "Pet_15",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 201,
+    "name": "Pet_16",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 202,
+    "name": "Pet_17",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 203,
+    "name": "Pet_18",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 204,
+    "name": "Pet_19",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 205,
+    "name": "Pet_20",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 206,
+    "name": "Pet_21",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 207,
+    "name": "Pet_22",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 208,
+    "name": "Pet_23",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 234,
+    "name": "Pet_24",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 235,
+    "name": "Pet_25",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 236,
+    "name": "Pet_26",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 237,
+    "name": "Pet_27",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 238,
+    "name": "Pet_28",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 239,
+    "name": "Pet_29",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 240,
+    "name": "Pet_30",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 241,
+    "name": "Pet_31",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 242,
+    "name": "Pet_32",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 243,
+    "name": "Pet_33",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 244,
+    "name": "Pet_34",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 245,
+    "name": "Pet_35",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 246,
+    "name": "Pet_36",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 2.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 6,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 3.0,
+        "minValue": 1.0,
+        "statDataType": 0,
+        "statType": 9,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 247,
+    "name": "Pet_37",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 248,
+    "name": "Pet_38",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 249,
+    "name": "Pet_39",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 250,
+    "name": "Pet_40",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 251,
+    "name": "Pet_41",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 252,
+    "name": "Pet_42",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 253,
+    "name": "Pet_43",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 254,
+    "name": "Pet_44",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 255,
+    "name": "Pet_45",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 256,
+    "name": "Pet_46",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 257,
+    "name": "Pet_47",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 258,
+    "name": "Pet_48",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 259,
+    "name": "Pet_49",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 260,
+    "name": "Pet_50",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 261,
+    "name": "Pet_51",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 262,
+    "name": "Pet_52",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 263,
+    "name": "Pet_53",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 264,
+    "name": "Pet_54",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 265,
+    "name": "Pet_55",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 747,
+    "name": "Pet_56",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 30.0,
+        "minValue": 10.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 15.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 748,
+    "name": "Pet_57",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 749,
+    "name": "Pet_58",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 750,
+    "name": "Pet_59",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 751,
+    "name": "Pet_60",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 752,
+    "name": "Pet_61",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 753,
+    "name": "Pet_62",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 754,
+    "name": "Pet_63",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 120.0,
+        "minValue": 40.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 0.6,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.4
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 803,
+    "name": "Event_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 100.0,
+        "minValue": 30.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 1.0,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 130.0,
+        "minValue": 30.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 829,
+    "name": "Halloween_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 50.0,
+        "minValue": 30.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 4.0,
+        "minValue": 0.2,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 50.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 872,
+    "name": "Thanksgiving_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 909,
+    "name": "Noel_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 981,
+    "name": "LunarNewYear_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      981
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1011,
+    "name": "LunarNewYear_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1040
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1018,
+    "name": "Birthday_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1040,
+    "name": "Birthday_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1070,
+      1088,
+      1089
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1069,
+    "name": "EasterFestival_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1070,
+    "name": "EasterFestival_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1088,
+    "name": "EasterFestival_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1089,
+    "name": "EasterFestival_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1105
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1104,
+    "name": "Vip_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1105,
+    "name": "Vip_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 16,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1136
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1135,
+    "name": "Event_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1136,
+    "name": "Event_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1183,
+      1184,
+      1185,
+      1186,
+      1187,
+      1188
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1182,
+    "name": "Gift_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1183,
+    "name": "Gift_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1184,
+    "name": "Gift_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1185,
+    "name": "Gift_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1186,
+    "name": "Gift_Pet_4",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1187,
+    "name": "Gift_Pet_5",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1188,
+    "name": "Gift_Pet_6",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1308
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1307,
+    "name": "Halloween_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 2.0,
+        "minValue": 0.5,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1308,
+    "name": "Halloween_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 2.0,
+        "minValue": 0.5,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1346
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1345,
+    "name": "Vip_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1105
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1346,
+    "name": "Vip_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1416
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1415,
+    "name": "Pet_Tournament_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 35,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 35.0,
+        "minValue": 3.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1040
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1416,
+    "name": "Pet_Tournament_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1537
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1536,
+    "name": "Thanksgiving_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 33,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1040
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1537,
+    "name": "Thanksgiving_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1721
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1720,
+    "name": "Noel_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1721,
+    "name": "Noel_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1769
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1768,
+    "name": "Vip_Pet_4",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 34,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1769,
+    "name": "Vip_Pet_5",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1898,
+    "name": "LunarNewYear_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1721
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 1899,
+    "name": "LunarNewYear_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 29,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2015
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2014,
+    "name": "Vip_Pet_6",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 14,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1040
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2015,
+    "name": "Vip_Pet_7",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 28,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2081
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2080,
+    "name": "Birthday_Pet_2",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 15.0,
+        "minValue": 7.5,
+        "statDataType": 0,
+        "statType": 1,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2081,
+    "name": "Birthday_Pet_3",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2178
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2177,
+    "name": "Vip_Pet_8",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 144.0,
+        "minValue": 68.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 36,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2178,
+    "name": "Vip_Pet_9",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 144.0,
+        "minValue": 68.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 36,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2206
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2205,
+    "name": "Thailand_Pet_0",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2206,
+    "name": "Thailand_Pet_1",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 5,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 31,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2474
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2473,
+    "name": "Halloween_Pet_4",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 2.0,
+        "minValue": 0.5,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2474,
+    "name": "Halloween_Pet_5",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 2.0,
+        "minValue": 0.5,
+        "statDataType": 0,
+        "statType": 2,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 26,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2492
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2491,
+    "name": "Pet_64",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2492,
+    "name": "Pet_65",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2494
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2493,
+    "name": "Pet_66",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2494,
+    "name": "Pet_67",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      2496
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2495,
+    "name": "Pet_68",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 2496,
+    "name": "Pet_69",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      3664
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3663,
+    "name": "Vip_Pet_10",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 144.0,
+        "minValue": 68.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 19,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 37,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3664,
+    "name": "Vip_Pet_11",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 144.0,
+        "minValue": 68.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 4,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.8,
+        "minValue": 5.1,
+        "statDataType": 0,
+        "statType": 37,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3742,
+    "name": "Pet_70",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3743,
+    "name": "Pet_71",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      1899
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3744,
+    "name": "Pet_72",
+    "rare_type": 0,
+    "stats": [],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [
+      3748
+    ],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3747,
+    "name": "Gift_Pet_7",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 25,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  },
+  {
+    "can_upgrade": true,
+    "craft_outputs": [],
+    "icon_url": "Assets/Game/Resources/UIIcons/Pet_2.png",
+    "id": 3748,
+    "name": "Gift_Pet_8",
+    "rare_type": 0,
+    "stats": [
+      {
+        "maxValue": 200.0,
+        "minValue": 100.0,
+        "statDataType": 0,
+        "statType": 0,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 6.0,
+        "minValue": 2.0,
+        "statDataType": 0,
+        "statType": 18,
+        "statValueType": 0,
+        "value": 0.0
+      },
+      {
+        "maxValue": 10.0,
+        "minValue": 5.0,
+        "statDataType": 0,
+        "statType": 25,
+        "statValueType": 0,
+        "value": 0.0
+      }
+    ],
+    "upgrade_rate": 1.5
+  }
+]

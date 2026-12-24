@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://docs/coordination/tasks/T057/render.gd" id="1"]
+
+[node name="T057" type="Node"]
+script = ExtResource("1")

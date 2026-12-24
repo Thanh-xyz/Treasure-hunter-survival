@@ -50,11 +50,15 @@ func _ready() -> void:
 	mobile_hud = MobileHUD.new()
 	mobile_hud.name = "MobileHUD"
 	hud.add_child(mobile_hud)
+	# World boss notices (5 min, 1 min, rise) wherever the player is (plan phase E)
+	var boss_clock := WorldBossClock.new()
+	boss_clock.name = "WorldBossClock"
+	add_child(boss_clock)
 	mobile_hud.bind_player(player, hud)
 
 	# Load initial map (last safe zone from the save, never mid-dungeon)
 	var start_zone := "town"
-	if loaded and GameContent.ZONES.has(GameState.current_zone) and GameState.current_zone != "dungeon":
+	if loaded and GameContent.ZONES.has(GameState.current_zone) and GameState.current_zone != "dungeon" and not GameState.current_zone in GameContent.OVERWORLD_RINGS:
 		start_zone = GameState.current_zone
 	SceneTransitionService.load_initial_map(start_zone)
 

@@ -1,0 +1,41 @@
+{
+  "task_id": "T089",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm ThsCollectionsArtifactsBridge thuần static với 4 API, phân trang đủ 2.159 collections và 103 artifacts, giữ provenance/rarity nguồn và deep-copy. Suite mục tiêu đạt 17.996 assertions, 0 lỗi; xác minh 745 đường dẫn PNG duy nhất, 0 thiếu. Full strict gate đạt 53 passed, 0 failed; 54 log có 0 SCRIPT ERROR và 0 Parse Error. Không đổi save/protocol v8 hoặc UI/data.",
+  "proposal_vi": "Coordinator review commit T089 rồi cho ths_adb_art dùng trực tiếp overview/cards/page. section_filter dùng chính xác chuỗi equipmentType: 23,24,25,33,34,35; chuỗi rỗng lấy tất cả. Giữ chú thích question-icon fallback và config_only; không suy diễn ownership, set bonus, activation cost hoặc drop rate từ các thẻ trình bày.",
+  "files_changed": [
+    "sense/systems/collections/ths_collections_artifacts_bridge.gd",
+    "tests/ThsCollectionsArtifactsBridgeTests.tscn",
+    "tests/ths_collections_artifacts_bridge_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T089/report.md",
+    "docs/coordination/tasks/T089/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T089-targeted/targeted.log -> isolated Godot 4.6 run exit 0; 17996 assertions, 0 failures; 745 unique icon paths, 0 missing",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T089-tests -> exit 0; 53 passed, 0 failed; transcript /tmp/opencode/T089-gate.log",
+    "54 targeted/full-gate logs -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "/tmp/opencode/T089-tests/validate_ths_data.log -> 0 Errors, 2 existing Warnings",
+    "Licensed Card.json ordered IDs -> exact match: 2159 collections and 103 artifacts",
+    "bash -n tools/run_all_tests.sh; git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "res://sense/systems/collections/ths_collections_artifacts_bridge.gd: class_name ThsCollectionsArtifactsBridge; pure static RefCounted, no signals; all nested outputs detached",
+    "get_collections_overview() -> {collection_count,artifact_count,sections,rarities,artifact_categories,artifact_rarities,source_status,provenance}; section/rarity keys are source numeric decimal strings; provenance contains full matching manifest entries",
+    "get_collection_cards_page(page:int=1,page_size:int=12,section_filter:String='') -> {page,page_size,total_items,total_pages,items:Array[Dictionary]}; exact section strings 23/24/25/33/34/35; nonpositive page/size normalize to 1; page clamps to last; empty page=1,total_pages=0",
+    "get_artifact_cards() -> Array[Dictionary], all 103 config artifacts in catalog source order",
+    "Card -> {id:int,title:String,subtitle:String,icon_path:String,rarity:Dictionary,details:Array[String],source_status:String}; source_status=config_only; unresolved artwork explicitly discloses verified question-icon fallback",
+    "verify_collection_icons() -> {ok:bool,checked:int,missing:Array[String]}; checked counts unique resolved collection AND artifact PNG paths; missing sorted; 745 currently verified"
+  ],
+  "risks": [
+    "Verified PNG existence does not imply exact per-entry artwork; established sprite catalog uses disclosed fallback for missing/ambiguous art.",
+    "Full gate retains existing fixture diagnostics and HUD/resource/exit-leak warnings; detailed counts and retained logs are listed in report.md.",
+    "No UI integration, visual render or exported PCK packaging validation was in scope; unrelated pre-existing worktree changes remain untouched."
+  ],
+  "next_step_vi": "Coordinator review commit T089 và bàn giao 4 API cùng hợp đồng phân trang/icon cho ths_adb_art."
+}

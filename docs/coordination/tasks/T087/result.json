@@ -1,0 +1,34 @@
+{
+  "task_id": "T087",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm sweep JSON root-only O(N) cho 2 API ZoneBridge và 3 API VikingBridge; giữ nguyên các nhóm cũ, kiểm tra deep-copy và save v8. Thêm LAN Arena hai peer: client gửi start, host xử lý win, client nhận snapshot checksum v8 với score=12, wins=1, match_active=false. Hai suite chạy 8.90s/9.93s, không lỗi; unified gate 51 passed, 0 failed, không TypedArray/SCRIPT ERROR/Parse Error.",
+  "proposal_vi": "Coordinator review và tích hợp commit T087; không cần sửa runtime, dữ liệu, save schema, protocol hoặc runner. Giữ lại các cảnh báo fixture/legacy đã ghi rõ trong report và log.",
+  "files_changed": [
+    "tests/ths_save_compatibility_tests.gd",
+    "tests/ths_meta_integration_tests.gd",
+    "docs/coordination/tasks/T087/report.md",
+    "docs/coordination/tasks/T087/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T087/ThsSaveCompatibilityTests.log + .time: exit 0, 8.90s, 301 API probes, 727 round-trips, 470100 assertions, 0 failures",
+    "/tmp/opencode/T087/ThsMetaIntegrationTests.log + .time: exit 0, 9.93s, 24 groups, 542 mutation cases, 14099 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T087/gate: exit 0, 51 passed, 0 failed; 51 logs scanned, 0 SCRIPT ERROR:, 0 Parse Error:, 0 TypedArray",
+    "python3 tools/validate_ths_data.py: exit 0, 0 Errors, 2 known upstream duplicate-ID Warnings",
+    "git diff --check and staged scope/branch checks passed; existing function-body comparison: 0 changes outside additive _ready registration"
+  ],
+  "handoff_contracts": [
+    "No new production APIs, signals, save fields or LAN protocol fields; SAVE_VERSION=8 and PROTOCOL_VERSION=8 preserved",
+    "Regression coverage: ThsOverworldZoneBridge 2/2 and ThsVikingShopBridge 3/3 public APIs; LanSession start_arena_match -> host win settlement -> checksummed replica convergence"
+  ],
+  "risks": [
+    "Two-peer LAN delivery is deterministic in-process, not a socket/ENet test",
+    "Host-local settlement uses the existing host bridge _controller.dispatch_command test seam because no public host-local dispatch facade exists",
+    "Known legacy leak/HUD warnings, intentional corruption/validation diagnostics and two upstream duplicate-ID warnings remain documented"
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T087 vào nhánh điều phối."
+}

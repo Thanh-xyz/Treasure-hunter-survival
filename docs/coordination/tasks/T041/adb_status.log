@@ -1,0 +1,4 @@
+ADB_STATUS=online
+R58W70GXK6J            device usb:1-1 product:a04snnxx model:SM_A047F device:a04s transport_id:9
+SCREEN_SIZE=720x1600
+TOP_ACTIVITY=  mCurrentFocus=Window{c3667a4 u0 com.megacombat.treasurehunter/com.google.firebase.MessagingUnityPlayerActivity}

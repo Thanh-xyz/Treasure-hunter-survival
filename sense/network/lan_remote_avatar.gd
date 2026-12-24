@@ -1,6 +1,6 @@
 class_name LanRemoteAvatar
 extends Node2D
-## Presentation-only avatar for another LAN peer.
+## Presentation-only avatar for another LAN peer using authentic CharacterPaperdoll rig.
 
 const NAME_FONT := preload("res://assets/Font/Pixellari.ttf")
 
@@ -13,7 +13,7 @@ var current_health: int = 100
 var max_health: int = 100
 var dead: bool = false
 
-var _sprite: AnimatedSprite2D
+var _paperdoll: CharacterPaperdoll
 var _last_position: Vector2
 var _health_bar: ProgressBar
 
@@ -28,13 +28,13 @@ func _ready() -> void:
 	z_index = 2
 	if LanSession.is_host():
 		add_to_group("player")
-	_sprite = AnimatedSprite2D.new()
-	_sprite.sprite_frames = PixelArt.make_guest_frames()
-	_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-	_sprite.scale = Vector2(1.22, 1.35)
-	_sprite.position = Vector2(0, 4)
-	_sprite.play("idle_down")
-	add_child(_sprite)
+
+	var paperdoll_scene := preload("res://sense/entities/player/character_paperdoll.tscn")
+	_paperdoll = paperdoll_scene.instantiate() as CharacterPaperdoll
+	_paperdoll.name = "CharacterPaperdoll"
+	_paperdoll.scale = Vector2(1.5, 1.5)
+	_paperdoll.position = Vector2(0, 4)
+	add_child(_paperdoll)
 
 	var label := Label.new()
 	label.text = display_name
@@ -44,14 +44,14 @@ func _ready() -> void:
 	label.add_theme_color_override("font_outline_color", Color(0.04, 0.03, 0.05))
 	label.add_theme_constant_override("outline_size", 5)
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	label.position = Vector2(-60, -30)
+	label.position = Vector2(-60, -55)
 	label.size = Vector2(120, 22)
 	label.scale = Vector2(0.6, 0.6)
 	add_child(label)
 
 	_health_bar = ProgressBar.new()
 	_health_bar.show_percentage = false
-	_health_bar.position = Vector2(-18, -18)
+	_health_bar.position = Vector2(-18, -41)
 	_health_bar.size = Vector2(36, 5)
 	_health_bar.add_theme_stylebox_override("background", UiTheme.box(Color(0.025, 0.025, 0.03), Color(0.02, 0.02, 0.02), 1))
 	_health_bar.add_theme_stylebox_override("fill", UiTheme.box(Color(0.08, 0.65, 0.16), Color(0.08, 0.65, 0.16), 0))
@@ -81,14 +81,22 @@ func _process(delta: float) -> void:
 func apply_vitals(hp: int, maximum: int, is_dead_state: bool) -> void:
 	max_health = maxi(maximum, 1)
 	current_health = clampi(hp, 0, max_health)
+	var was_dead := dead
 	dead = is_dead_state or current_health <= 0
 	if _health_bar:
 		_health_bar.max_value = max_health
 		_health_bar.value = current_health
 		_health_bar.visible = not dead
-	if _sprite:
-		_sprite.rotation = PI * 0.5 if dead else 0.0
-		_sprite.modulate.a = 0.65 if dead else 1.0
+	if _paperdoll:
+		if dead:
+			if not was_dead:
+				_paperdoll.play("death")
+			_paperdoll.modulate.a = 0.65
+		else:
+			if was_dead:
+				_paperdoll.reset_pose()
+				_paperdoll.play("idle_down")
+			_paperdoll.modulate.a = 1.0
 
 
 func take_damage(amount: int) -> void:
@@ -96,12 +104,17 @@ func take_damage(amount: int) -> void:
 		LanSession.damage_peer(peer_id, amount)
 
 
+func apply_status(kind: String, duration: float, magnitude: float) -> void:
+	if LanSession.is_host() and not dead:
+		LanSession.apply_peer_status(peer_id, kind, duration, magnitude)
+
+
 func is_dead() -> bool:
 	return dead
 
 
 func _play_motion(moving: bool) -> void:
-	if _sprite == null:
+	if _paperdoll == null:
 		return
 	if dead:
 		return
@@ -111,11 +124,4 @@ func _play_motion(moving: bool) -> void:
 	else:
 		direction = "down" if target_facing.y > 0.0 else "up"
 	var animation := ("move_" if moving else "idle_") + direction
-	if _sprite.animation != animation:
-		_sprite.play(animation)
-
-
-func _draw() -> void:
-	draw_set_transform(Vector2.ZERO, 0.0, Vector2(1.0, 0.4))
-	draw_circle(Vector2(0, 9), 8.0, Color(0, 0, 0, 0.24))
-	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+	_paperdoll.play(animation)

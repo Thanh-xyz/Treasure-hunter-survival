@@ -1,0 +1,98 @@
+[
+  {
+    "asset_id": "th.ui.buttons.button_close_6576",
+    "category": "ui",
+    "source_path": null,
+    "target_path": "assets/treasure_hunter/ui/buttons/button_close_6576.png",
+    "file_format": "png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "transparency": "transparent_or_partial",
+    "animation": null,
+    "usage": [],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    },
+    "evidence_status": "verified_file_metadata",
+    "integration_status": "selected",
+    "notes": [
+      "Extracted from assets/assets-ths/exports/TreasureHunter_UnityPy_images/unity_data/sprites/sharedassets1.assets/Button_Close__6576.png under authorized owner license agreement."
+    ]
+  },
+  {
+    "asset_id": "th.ui.buttons.button1_0_6916",
+    "category": "ui",
+    "source_path": null,
+    "target_path": "assets/treasure_hunter/ui/buttons/button1_0_6916.png",
+    "file_format": "png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "transparency": "transparent_or_partial",
+    "animation": null,
+    "usage": [],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    },
+    "evidence_status": "verified_file_metadata",
+    "integration_status": "selected",
+    "notes": [
+      "Extracted from assets/assets-ths/exports/TreasureHunter_UnityPy_images/unity_data/sprites/sharedassets1.assets/Button1_0__6916.png under authorized owner license agreement."
+    ]
+  },
+  {
+    "asset_id": "th.ui.buttons.button_0_7104",
+    "category": "ui",
+    "source_path": null,
+    "target_path": "assets/treasure_hunter/ui/buttons/button_0_7104.png",
+    "file_format": "png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "transparency": "transparent_or_partial",
+    "animation": null,
+    "usage": [],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    },
+    "evidence_status": "verified_file_metadata",
+    "integration_status": "selected",
+    "notes": [
+      "Extracted from assets/assets-ths/exports/TreasureHunter_UnityPy_images/unity_data/sprites/sharedassets1.assets/Button_0__7104.png under authorized owner license agreement."
+    ]
+  }
+]

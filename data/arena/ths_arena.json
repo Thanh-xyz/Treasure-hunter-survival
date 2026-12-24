@@ -1,0 +1,126 @@
+{
+  "achievement": {
+    "matches_required": 100,
+    "reward_type": "Legendary Pet",
+    "scope": "Seasonal combined PvP & Clan matches"
+  },
+  "clan_arena": {
+    "entry_fee_clan_diamonds": 10,
+    "match_duration_seconds": 180,
+    "min_members_required": 5,
+    "points_draw": 0,
+    "points_floor": 0,
+    "points_loss": -2,
+    "points_win": 2,
+    "ranking_scope": "Top 10 Clans by Clan Arena Points",
+    "rewards_per_match": {
+      "draw": {
+        "arena_coin": 0,
+        "points": 0
+      },
+      "loss": {
+        "reward_rule": "-2 Clan Arena Points and 2 Arena Coin for every member who fought"
+      },
+      "win": {
+        "reward_rule": "+2 Clan Arena Points for the Clan and 5 Arena Coin for every member who fought"
+      }
+    },
+    "totems_per_clan": 2,
+    "win_conditions": [
+      "Destroy 1 enemy Totem",
+      "Defeat every enemy player"
+    ]
+  },
+  "event_schedules": [
+    {
+      "asia_utc": [
+        "08:30 -> 09:30",
+        "13:30 -> 15:30"
+      ],
+      "days": "Day 9 - Day 14",
+      "eu_us_utc": [
+        "15:30 -> 16:30",
+        "20:30 -> 21:30"
+      ],
+      "event": "PvP Arena",
+      "phase": "Phase 1"
+    },
+    {
+      "asia_utc": [
+        "08:30 -> 09:30",
+        "13:30 -> 15:30"
+      ],
+      "days": "From Day 22 until the day before the last day of the month",
+      "eu_us_utc": [
+        "15:30 -> 16:30",
+        "20:30 -> 21:30"
+      ],
+      "event": "PvP Arena",
+      "phase": "Phase 2"
+    },
+    {
+      "asia_utc": [
+        "10:00 -> 11:00",
+        "16:00 -> 17:00"
+      ],
+      "days": "Day 10 - Day 15",
+      "eu_us_utc": [
+        "17:00 -> 18:00",
+        "22:00 -> 23:00"
+      ],
+      "event": "Clan Arena",
+      "phase": "Phase 1"
+    },
+    {
+      "asia_utc": [
+        "10:00 -> 11:00",
+        "16:00 -> 17:00"
+      ],
+      "days": "From Day 24 until the day before the last day of the month",
+      "eu_us_utc": [
+        "17:00 -> 18:00",
+        "22:00 -> 23:00"
+      ],
+      "event": "Clan Arena",
+      "phase": "Phase 2"
+    }
+  ],
+  "provenance": {
+    "confidence": "exact",
+    "source": "docs/wiki_cache/arena.md"
+  },
+  "pvp_arena": {
+    "elimination_points": 1,
+    "entry_fee_diamonds": 10,
+    "match_duration_seconds": 120,
+    "points_draw": 0,
+    "points_loss": -2,
+    "points_reset": "All Player Arena Points reset to 0 after phase rewards",
+    "points_win": 2,
+    "ranking_scope": "Top 50 players by Player Arena Points",
+    "rewards_per_match": {
+      "draw": {
+        "arena_coin": 0,
+        "points": 0
+      },
+      "loss": {
+        "arena_coin_rule": "-2 Player Arena Points and 1 Arena Coin",
+        "points": -2
+      },
+      "win": {
+        "arena_coin_rule": "+2 Player Arena Points and 2 Arena Coin (3 if your Player Arena Points are above 80, 4 if 110 or more)",
+        "points": 2
+      }
+    },
+    "starting_points": 10,
+    "tier_division": {
+      "arena_1": {
+        "max_points": 19,
+        "min_power": 150
+      },
+      "arena_2": {
+        "min_points": 20
+      }
+    }
+  }
+}

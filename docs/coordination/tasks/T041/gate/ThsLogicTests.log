@@ -1,0 +1,150 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+[ItemDatabase] Icon atlas initialized: 16x28 icons (32x32 each)
+[ItemDatabase] Sprite sheet: 512x867 pixels
+=== Running THS Authentic Logic Tests ===
+Testing ThsEnums...
+PASS: ThsEnums
+Testing ThsCardDatabase...
+PASS: ThsCardDatabase
+Testing ThsCardDatabase Upgrade...
+PASS: ThsCardDatabase Upgrade
+Testing ThsBoxResolver...
+PASS: ThsBoxResolver
+Testing ThsQuestDatabase...
+PASS: ThsQuestDatabase
+Testing WorldChest Channeling...
+PASS: WorldChest Channeling
+Testing Overworld Chest Integration...
+[Blacksmith] Loaded 16 items from ItemDatabase
+  - HELMET: 3 items
+  - ARMOR: 3 items
+  - BOOTS: 3 items
+  - WEAPON: 4 items
+  - BACK: 3 items
+PASS: Overworld Chest Integration
+Testing Miner Idle Production...
+PASS: Miner Idle Production
+Testing ThsTitleDatabase and Title System...
+PASS: ThsTitleDatabase and Title System
+Testing THS Equipment Crafting and Fusion...
+PASS: THS Equipment Crafting and Fusion
+Testing Authentic Zone Death Penalties...
+PASS: Authentic Zone Death Penalties
+Testing GameState THS Card Collection & Equipment...
+PASS: GameState THS Card Collection & Equipment
+Testing ThsContentDatabase...
+EXPECTED DIAGNOSTIC: Currency ID 22 is ambiguous (2 records)
+ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_currency (res://sense/globals/ths_content_database.gd:370)
+       [1] test_ths_content_database (res://tests/ths_logic_tests.gd:958)
+       [2] _ready (res://tests/ths_logic_tests.gd:82)
+EXPECTED DIAGNOSTIC: Box ID 38 is ambiguous (2 records)
+ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_box (res://sense/items/ths_box_resolver.gd:62)
+       [1] test_ths_content_database (res://tests/ths_logic_tests.gd:978)
+       [2] _ready (res://tests/ths_logic_tests.gd:82)
+PASS: ThsContentDatabase
+Testing Authentic THS World Map UI...
+PASS: Authentic THS World Map UI
+Testing Authentic THS Character Rig & VFX...
+PASS: Authentic THS Character Rig & VFX
+Testing Wave 2 array catalogs: exhaustive source equality, filters, copies...
+PASS: Wave 2 array catalogs
+Testing Wave 2 section catalogs...
+PASS: Wave 2 section catalogs
+Testing Wave 2 delegated catalogs and row helpers...
+PASS: Wave 2 facades
+Testing Wave 2 fail-closed guards; following ambiguity errors/warnings are EXPECTED...
+ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_box (res://sense/items/ths_box_resolver.gd:62)
+       [1] get_box (res://sense/globals/ths_content_database.gd:515)
+       [2] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:295)
+       [3] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_currency (res://sense/globals/ths_content_database.gd:370)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:295)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+WARNING: [ThsBoxResolver] Box ID 38 has 2 entries, but none matched discriminator rare_type 99
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] get_box (res://sense/items/ths_box_resolver.gd:59)
+         [1] get_box (res://sense/globals/ths_content_database.gd:515)
+         [2] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:297)
+         [3] _ready (res://tests/ths_logic_tests.gd:98)
+WARNING: [ThsContentDatabase] Currency ID 22 has 2 entries, but none matched discriminator 'unknown'
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] get_currency (res://sense/globals/ths_content_database.gd:367)
+         [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:297)
+         [2] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTIC: resolve_box(38) remains ambiguous; no grants
+ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_box (res://sense/items/ths_box_resolver.gd:62)
+       [1] resolve_box (res://sense/items/ths_box_resolver.gd:89)
+       [2] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:328)
+       [3] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTICS: duplicate fixture ID 0, three invalid row IDs, ambiguous fixture ID 0
+WARNING: [ThsContentDatabase] Duplicate ID 0: T005 fixture
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _index_rows (res://sense/globals/ths_content_database.gd:228)
+         [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:334)
+         [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:215)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:334)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:215)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:334)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:215)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:334)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Ambiguous catalog ID 0 (2 records)
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _unique_row (res://sense/globals/ths_content_database.gd:239)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:335)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTIC: invalid parallel season rewards
+ERROR: [ThsContentDatabase] Invalid parallel season rewards: 0
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:221)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:341)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTIC: invalid catalog root shape
+ERROR: [ThsContentDatabase] Expected array: T005 invalid root
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:211)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:345)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+PASS: Wave 2 duplicate guards
+THS Logic Tests Finished: 19 Passed, 0 Failed
+ALL THS LOGIC TESTS PASSED
+WARNING: Player: HUD not found, adding inventory panel to self
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _add_inventory_to_hud (res://sense/entities/player/player.gd:1134)
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2641)

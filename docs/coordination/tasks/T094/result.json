@@ -1,0 +1,42 @@
+{
+  "task_id": "T094",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm ThsEconomyShopBridge thuần với 4 API, phân trang/tìm kiếm, provenance và metadata giá trung thực; giữ 835 box, 57 currency, 30 ingredient, 121 item và các ID trùng. Kiểm tra 6 đường dẫn PNG duy nhất trên 892 thẻ. Targeted suite đạt 13.292 assertions, 0 failures; strict gate đạt 55 passed, 0 failed, exit 0; không có SCRIPT ERROR hoặc Parse Error. Chỉ commit 6 file được phép, giữ save/protocol v8.",
+  "proposal_vi": "Coordinator review commit T094 rồi tích hợp. Worker 7 dùng các API read-only và khóa thẻ composite đã ghi trong report; không coi thẻ là offer mua hàng hay icon fallback là bằng chứng đúng artwork. Không bổ sung giá, tỷ giá hoặc xác suất từ dữ liệu chưa công bố.",
+  "files_changed": [
+    "sense/systems/economy/ths_economy_shop_bridge.gd",
+    "tests/ThsEconomyShopBridgeTests.tscn",
+    "tests/ths_economy_shop_bridge_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T094/report.md",
+    "docs/coordination/tasks/T094/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T094-targeted/targeted.log -> exit 0; 13292 assertions, 0 failures; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "verify_economy_icons -> ok=true, checked=6, missing=[] across 892 cards",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T094-tests -> exit 0; 55 passed, 0 failed; /tmp/opencode/T094-gate.log",
+    "All 55 retained gate logs plus targeted log -> 0 SCRIPT ERROR:, 0 Parse Error:; known fixture/leak diagnostics enumerated in report.md",
+    "bash -n tools/run_all_tests.sh; git diff --check; git diff --cached --check -> clean; staged path set exactly six authorized files on worker/logic/base",
+    "Authorized six-file commit message: feat(economy): add pure ThsEconomyShopBridge and register in 55/55 gate (T094)"
+  ],
+  "handoff_contracts": [
+    "ThsEconomyShopBridge.get_economy_overview() -> detached counts, exact manifest provenance and honest pricing_status; 835/57/30/121 source definitions.",
+    "ThsEconomyShopBridge.get_box_cards_page(page:int=1,page_size:int=12,query:String=\"\") -> {page,page_size,total_items,total_pages,items:Array[Dictionary]}; source order, size clamp 1..100, page clamp, empty search page=1/total_pages=0; trimmed case-insensitive name/decimal-ID substring query.",
+    "ThsEconomyShopBridge.get_currency_cards() -> detached Array[Dictionary], all 57 source records including both ID 22 definitions.",
+    "Cards: {id:String,title:String,subtitle:String,icon_path:String,details:Array[String],source_status:String}; source_status=config_only; keys box:<source ID>:<first-pack rare_type> and currency:<source ID>:<exact name>, not gameplay IDs. Icons resolve through sprite catalog and may be verified fallback PNGs. No purchase authority.",
+    "ThsEconomyShopBridge.verify_economy_icons() -> {ok:bool,checked:int,missing:Array[String]}; checks unique resolved disk PNG paths across every box/currency card; missing sorted.",
+    "No signals, save fields or LAN changes; SAVE_VERSION=8 and PROTOCOL_VERSION=8 preserved. Full contracts: docs/coordination/tasks/T094/report.md."
+  ],
+  "risks": [
+    "Verified fallback icons indicate file existence, not matching artwork fidelity.",
+    "Ingredients/items are counted in overview; no ingredient/item-card endpoint is added beyond the four authorized APIs.",
+    "Pre-existing deleted .import and untracked UID/task artifacts are excluded from the task commit.",
+    "Existing full-harness fixture errors, ObjectDB/resource leak diagnostics and HUD/save warnings remain; details in report.md. New suite emits none."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T094; Worker 7 nối UI qua hợp đồng read-only."
+}

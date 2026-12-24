@@ -1,0 +1,44 @@
+{
+  "task_id": "T088",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối Session Arena với start/settlement và cập nhật signal tại chỗ; Viking dùng đủ 12 thẻ/icon bridge, giữ dữ liệu chưa công bố. Xvfb 720×1600: 107 assertions, 0 lỗi; chuỗi Win/Draw/Loss đạt điểm 12/12/10, revision 2/4/6. Gate 51 passed, 0 failed; không SCRIPT ERROR/Parse Error. Giữ 15 views và điều khiển cũ.",
+  "proposal_vi": "Coordinator review commit T088 và tích hợp vào develop. Giữ icon fallback trung thực khi chưa có ánh xạ sprite Viking cụ thể; không suy diễn giá hoặc điều kiện mở khóa.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T088/render.gd",
+    "docs/coordination/tasks/T088/render.tscn",
+    "docs/coordination/tasks/T088/render.log",
+    "docs/coordination/tasks/T088/gate.log",
+    "docs/coordination/tasks/T088/arena_scoreboard.png",
+    "docs/coordination/tasks/T088/viking_cards.png",
+    "docs/coordination/tasks/T088/reference_20261223-212353.png",
+    "docs/coordination/tasks/T088/report.md",
+    "docs/coordination/tasks/T088/result.json",
+    "docs/reports/visual-diffs/T088_arena_viking_ui.png"
+  ],
+  "evidence": [
+    "adb_state: online; tools/adb_inspect.sh status -> SM-A047F, 720x1600; read-only capture retained",
+    "docs/coordination/tasks/T088/render.log -> exit 0, 107 assertions, 0 failures; 12 exact bridge Texture2D icons, full-width cards",
+    "docs/reports/visual-diffs/T088_arena_viking_ui.png -> Arena/Viking proof 1456x1636",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T088/gate -> exit 0; 51 passed, 0 failed",
+    "Recursive render/gate log scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "GameState.dispatch_meta_command: start_arena_match and record_arena_result with actor_id, monotonic request_id, match_id/mode/winner_id and pre_result policy",
+    "GameState.meta_runtime_updated updates SessionArena in place",
+    "ThsVikingShopBridge.get_viking_overview/get_viking_presentation_cards consumed without fabricated prices/unlocks"
+  ],
+  "risks": [
+    "Session-only UI; no paid admission, persistent rewards or online matchmaking",
+    "Start defaults to PvP division 1; division switching not added",
+    "Bridge-provided generic icons retained where entity-specific mapping is unavailable",
+    "Known fixture/legacy warnings detailed in report; final render has non-fatal XCreateIC/V-Sync warnings"
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T088; không push hoặc mở PR tự động."
+}

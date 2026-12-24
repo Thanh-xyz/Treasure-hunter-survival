@@ -1,0 +1,50 @@
+{
+  "task_id": "T083",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm Session Quests với bộ đếm runtime, nút +1 Progress và badge phản ứng; không tự cấp thưởng hay đoán mục tiêu. Thay icon [?] bằng icon tính năng có giấy phép cho 9 view. Render Xvfb 720×1600: 1335 assertions, 260 cards, 0 failures. Gate 49 passed/0 failed, không SCRIPT ERROR hay Parse Error. Đã tạo proof 3 panel và kiểm tra diff.",
+  "proposal_vi": "Coordinator review commit T083 và tích hợp theo lane art. Giữ các nhiệm vụ thiếu yêu cầu/stat/assigned target ở trạng thái unavailable; chỉ mở rộng khi runtime có hợp đồng mục tiêu công bố. Không coi bộ đếm preview là tiến độ gameplay xác thực.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T083/RenderPreview.tscn",
+    "docs/coordination/tasks/T083/render.gd",
+    "docs/coordination/tasks/T083/compose.py",
+    "docs/coordination/tasks/T083/render.log",
+    "docs/coordination/tasks/T083/gate.log",
+    "docs/coordination/tasks/T083/gate_warnings.log",
+    "docs/coordination/tasks/T083/diagnostics.log",
+    "docs/coordination/tasks/T083/reference_20261223-210600.png",
+    "docs/coordination/tasks/T083/codex_quests.png",
+    "docs/coordination/tasks/T083/clan_icons.png",
+    "docs/coordination/tasks/T083/events_icons.png",
+    "docs/coordination/tasks/T083/report.md",
+    "docs/coordination/tasks/T083/result.json",
+    "docs/reports/visual-diffs/T083_quests_icons_polish.png"
+  ],
+  "evidence": [
+    "adb_state: online; SM_A047F 720x1600; read-only reference capture in T083",
+    "Xvfb RenderPreview.tscn -> exit 0; 1335 assertions, 260 cards, 0 failures",
+    "Real mouse clicks -> revision +1, tracked=1, count=1 then 2; published threshold dispatch -> ready=1",
+    "docs/reports/visual-diffs/T083_quests_icons_polish.png -> 2192x1636 three-panel proof; component screenshots 720x1600",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T083/gate -> exit 0; 49 passed, 0 failed",
+    "diagnostics.log -> 0 SCRIPT ERROR:, 0 Parse Error: across 50 logs; 6 reused assets verified commercial_use=yes",
+    "git diff --check -> passed; only authorized paths selected for task commit"
+  ],
+  "handoff_contracts": [
+    "GameState.dispatch_meta_command: record_quest_progress with quest_id and absolute progress count/level_index; no rewards",
+    "GameState.get_meta_runtime_summary().quest_progress_counts -> header tracked/ready",
+    "Detached export_snapshot().quests -> per-ID session progress, read-only UI mirror",
+    "MetaCard icon_path metadata -> actual texture path; licensed feature fallback via SpriteCatalog.resolve_icon_path"
+  ],
+  "risks": [
+    "Scoped card audit covers first page of every dataset in 9 target views, not all pages.",
+    "Unpublished stat objectives or unassigned variable targets remain unavailable; session preview is not verified gameplay progress.",
+    "Inherited tab strip can partially clip the active Codex tab; remains horizontally scrollable.",
+    "Existing fixture warnings/errors and resource-leak warnings retained in gate_warnings.log; Xvfb XCreateIC/VSync warnings remain."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T083; không push hay mở PR tự động."
+}

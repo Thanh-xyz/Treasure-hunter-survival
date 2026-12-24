@@ -1,0 +1,49 @@
+{
+  "task_id": "T043",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã triển khai ThsMetaRuntimeController dùng chung offline/LAN host, snapshot JSON tách biệt, revision đơn điệu, dispatch nguyên tử và chặn client. Tái sử dụng đủ 7 service; không sửa save/protocol v8 hoặc UI. Suite mới đạt 161 assertions, 0 lỗi; strict gate đạt 36 passed, 0 failed, không SCRIPT ERROR/Parse Error. Các dữ liệu VIP tier, helmet/boots và synergy chưa công bố được xử lý fail-closed, không tự tạo công thức.",
+  "proposal_vi": "Coordinator review và tích hợp commit T043; worker7 nối UI qua API trong report.md. Import và dispatch chỉ nhận trạng thái/sự kiện đáng tin cậy từ local hoặc host; không mở trực tiếp thành RPC. Cần hợp đồng dữ liệu được phê duyệt nếu muốn chọn VIP tier số, helmet/boots, synergy riêng hoặc clan membership thay vì catalog entity selection.",
+  "files_changed": [
+    "sense/systems/runtime/ths_meta_runtime_controller.gd",
+    "tests/ThsMetaRuntimeControllerTests.tscn",
+    "tests/ths_meta_runtime_controller_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T043/report.md",
+    "docs/coordination/tasks/T043/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T043-target/target.log -> 161 assertions, 0 failures; no SCRIPT ERROR: or Parse Error:",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T043-tests -> exit 0; 36 passed, 0 failed",
+    "grep -REn 'SCRIPT ERROR:|Parse Error:' /tmp/opencode/T043-tests /tmp/opencode/T043-target/target.log -> zero matches",
+    "git diff --check -> exit 0",
+    "sense/globals/save_service.gd:12 SAVE_VERSION := 8; sense/network/lan_session.gd:12 PROTOCOL_VERSION := 8; both untouched",
+    "docs/coordination/tasks/T043/report.md -> API contracts, source limitations, initial stale class-cache failure and known fixture warnings recorded"
+  ],
+  "handoff_contracts": [
+    "ThsMetaRuntimeController extends RefCounted at res://sense/systems/runtime/ths_meta_runtime_controller.gd; no signals/autoload/SceneTree requirements",
+    "static create_default_state(role: String = offline) -> Dictionary; roles offline/host/client, unknown role fails closed to client",
+    "export_snapshot() -> detached full trusted session Dictionary; import_snapshot(snapshot: Dictionary) -> {ok, reason}, atomic trusted restore, not a public LAN/save schema",
+    "get_state_summary() -> detached {role, revision, active_loadout, layers, companions, quest_progress_counts: {tracked, ready}, arena, clan, vip}",
+    "dispatch_command(command: Dictionary) -> {ok, reason, revision}; type discriminator; client denied, failures atomic, semantic no-op/replay keeps revision",
+    "equip_appearance: {type, slots}; numeric body/eyes/face_hair/hair catalog IDs or null; resolves layers; non-null helmet/boots unavailable",
+    "equip_companions: {type, mount_id, pet_id}; catalog IDs or null; service combined stats only, no fabricated synergy",
+    "record_quest_progress: {type, quest_id, progress: {count, level_index?, target_count?}}; absolute host-verified counters, readiness evaluation only, no grants",
+    "record_arena_result: {type, actor_id, request_id, result, policy?}; trusted pre-seeded arena match; authority settlement and existing scoring, replay/conflict protection; no external wallet effects",
+    "set_clan_selection: {type, selection: {entity_name, role}} or empty selection; canonical Leader/Co-leader/Member; catalog entity selection, not membership mutation",
+    "set_vip_tier: {type, tier}; only null supported by current published service catalog; numeric tiers rejected as unpublished_on_wiki",
+    "Full snapshots/summaries contain privileged host arena facts and role; never forward client payloads directly or expose import as RPC; complete contract in docs/coordination/tasks/T043/report.md"
+  ],
+  "risks": [
+    "VIP service publishes no tier IDs/thresholds; only unknown/null tier can be validated. Appearance facade lacks helmet/boots catalog; no distinct companion synergy formula is published.",
+    "Clan service exposes entity catalog and roles, not clan-instance membership catalog; selection contract is explicitly entity_name plus canonical role.",
+    "Host must supply trusted arena match lifecycle, identity and policy. Runtime is neither RPC authentication nor external wallet/persistence integration.",
+    "Existing harness fixture errors/warnings and ObjectDB/resource leak diagnostics remain documented; targeted runtime suite has none.",
+    "Initial full gate encountered stale global class cache; editor import refreshed ignored environment cache. Unrelated pre-existing worktree changes are excluded from commit."
+  ],
+  "next_step_vi": "Coordinator review commit T043 và bàn giao API cho worker7 nối UI offline/host."
+}

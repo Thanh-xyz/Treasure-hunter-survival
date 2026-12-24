@@ -1,0 +1,59 @@
+{
+  "task_id": "T091",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối Final War với bridge T086: đủ 10 thẻ, header rõ ràng, giữ nguyên chi tiết và trạng thái chưa công bố. Arena/Viking không còn icon [?]; giữ icon bridge hợp lệ, thay fallback bằng biểu tượng ngữ nghĩa có giấy phép. Render 720×1600: 449 assertions, 90 thẻ, 0 lỗi; gate 52 passed, 0 failed; giữ 15 views và các điều khiển hiện có.",
+  "proposal_vi": "Coordinator review commit T091 và ảnh proof trước khi tích hợp. Các icon thay thế là dấu hiệu ngữ nghĩa, không phải xác nhận hình dạng nhân vật/phần thưởng; không sửa bridge, dữ liệu, save hay LAN.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T091/render.gd",
+    "docs/coordination/tasks/T091/render.tscn",
+    "docs/coordination/tasks/T091/compose.py",
+    "docs/coordination/tasks/T091/diagnostics.py",
+    "docs/coordination/tasks/T091/render.log",
+    "docs/coordination/tasks/T091/gate.log",
+    "docs/coordination/tasks/T091/diagnostics.log",
+    "docs/coordination/tasks/T091/gate_warnings.log",
+    "docs/coordination/tasks/T091/scope.log",
+    "docs/coordination/tasks/T091/icon_paths.json",
+    "docs/coordination/tasks/T091/provenance.json",
+    "docs/coordination/tasks/T091/reference_20261223-213714.png",
+    "docs/coordination/tasks/T091/final_war.png",
+    "docs/coordination/tasks/T091/final_war_page1_bottom.png",
+    "docs/coordination/tasks/T091/final_war_page2.png",
+    "docs/coordination/tasks/T091/final_war_page2_bottom.png",
+    "docs/coordination/tasks/T091/arena.png",
+    "docs/coordination/tasks/T091/arena_page1_bottom.png",
+    "docs/coordination/tasks/T091/viking.png",
+    "docs/coordination/tasks/T091/viking_page1_bottom.png",
+    "docs/coordination/tasks/T091/viking_page2.png",
+    "docs/coordination/tasks/T091/viking_page2_bottom.png",
+    "docs/coordination/tasks/T091/report.md",
+    "docs/coordination/tasks/T091/result.json",
+    "docs/reports/visual-diffs/T091_finalwar_arena_viking.png"
+  ],
+  "evidence": [
+    "adb_state: online; SM_A047F 720x1600; read-only reference_20261223-213714.png (server selector, not target-screen parity)",
+    "Xvfb Godot 4.6 scoped render -> exit 0; 449 assertions; 90 cards; all 10 Final War cards; 0 failures; widths >=480px; non-null non-question Texture2D across all target datasets/pages",
+    "python3 docs/coordination/tasks/T091/compose.py -> 2192x1636 three-panel proof; 11 manifest-verified commercially licensed icons",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T091/gate -> exit 0; 52 passed, 0 failed",
+    "diagnostics.py -> 54 final logs; 0 SCRIPT ERROR:; 0 Parse Error:; 92 existing fixture/harness diagnostic lines retained",
+    "git diff --check -> exit 0; scoped commit on worker/art/base with requested T091 message"
+  ],
+  "handoff_contracts": [
+    "ThsFinalWarPresentationBridge.get_final_war_overview() / get_final_war_cards() consumed read-only; bridge cards and service files unchanged",
+    "Final War Published cards: 8+2 pagination; all bridge titles/subtitles/details preserved; resolved icons retain precedence",
+    "Question/missing icons use existing licensed semantic section markers only; icon_path metadata records actual texture",
+    "All 15 views, seven legacy tabs, existing session commands, save version and LAN protocol preserved"
+  ],
+  "risks": [
+    "Semantic replacement art is not a verified unit likeness or reward illustration; no live target-screen pixel-parity claim.",
+    "Long lists require existing scrolling/pagination; screenshots show visible regions, with additional bottom/page-two evidence.",
+    "Existing Xvfb/fixture/HUD/leak warnings remain documented; independent coordinator review is still required."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T091 sau khi kiểm tra proof."
+}

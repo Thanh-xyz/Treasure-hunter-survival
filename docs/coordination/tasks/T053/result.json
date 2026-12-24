@@ -1,0 +1,35 @@
+{
+  "task_id": "T053",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã sửa 4 manifest lỗi thời: season 8, skins 636, collections 2159, cosmetics 81. Thêm selector đích rõ ràng cho 25 bộ dữ liệu và kiểm tra nghiêm số lượng, cấu trúc, UTF-8/JSON, coverage. Validator đạt 25/25, 0 lỗi; 34 ca âm đều exit 1; strict gate đạt 38 passed, 0 failed, không SCRIPT ERROR/Parse Error. Không đổi gameplay JSON, save hay LAN v8.",
+  "proposal_vi": "Coordinator review và tích hợp commit T053. Giữ selector wiki/Monsters mô tả riêng với selector đích thực thi; khi thêm dataset phải cập nhật catalog validator. Các cảnh báo fixture/leak hiện hữu nằm ngoài phạm vi này.",
+  "files_changed": [
+    "data/manifest/ths_source_manifest.json",
+    "tools/validate_ths_data.py",
+    "docs/coordination/tasks/T053/report.md",
+    "docs/coordination/tasks/T053/result.json"
+  ],
+  "evidence": [
+    "python3 tools/validate_ths_data.py -> exit 0; 25/25 verified; 0 Errors, 2 tracked upstream Warnings; /tmp/opencode/T053/validator.log",
+    "Temporary copied-data CLI checks -> 34 rejection cases exit 1, restored copy exit 0; /tmp/opencode/T053/negative-checks.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T053-tests -> exit 0; 38 passed, 0 failed; /tmp/opencode/T053/gate-summary.log",
+    "Retained gate logs -> 0 SCRIPT ERROR:, 0 Parse Error:; existing 62 WARNING:, 27 ERROR:, 7 ObjectDB leak notices, 1 resources-in-use notice",
+    "git diff --check -> exit 0; provenance comparison against HEAD -> URLs, file references, hashes and timestamps unchanged"
+  ],
+  "handoff_contracts": [
+    "Manifest target_record_selector: ordered list[str]; ['$'] selects root list; named top-level lists are summed; all 25 entries required",
+    "tools/validate_ths_data.py: validate_manifest_targets(Path) -> bool; validates exact target coverage, selector, nonempty structure and count",
+    "tools/validate_ths_data.py: validate_config_selector(dict, Path) -> None; raises ValueError on unsupported or mismatched executable licensed-config selectors",
+    "No new Godot/UI signal or runtime API; SAVE_VERSION and PROTOCOL_VERSION remain 8"
+  ],
+  "risks": [
+    "Wiki source selectors and Monsters secondary selector remain descriptive; target selectors/counts are strictly enforced for all 25 datasets, but full-field source equality is not newly implemented for every dataset.",
+    "Existing fixture/teardown diagnostics and pre-existing deleted .import/untracked files remain outside scope and unstaged."
+  ],
+  "next_step_vi": "Coordinator review độc lập và tích hợp commit T053 trên worker/logic/base."
+}

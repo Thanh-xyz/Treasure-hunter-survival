@@ -3,12 +3,12 @@ extends Control
 
 signal closed
 
-const BUTTON_BLUE := preload("res://assets/treasure_hunter/ui/reference/button_blue.png")
-const BUTTON_RED := preload("res://assets/treasure_hunter/ui/reference/button_red.png")
-const ICON_GOLD := preload("res://assets/treasure_hunter/ui/reference/icon_gold.png")
-const ICON_HEALTH := preload("res://assets/treasure_hunter/ui/reference/icon_health.png")
-const ICON_DAMAGE := preload("res://assets/treasure_hunter/ui/reference/icon_damage.png")
-const ICON_SPEED := preload("res://assets/treasure_hunter/ui/reference/icon_speed.png")
+# Licensed THS stat silhouettes, presented at 32 px with nearest-neighbor filtering.
+const STAT_ICON_SIZE := 32
+var ICON_GOLD: Texture2D = InventorySlotUI.licensed_ui_texture("th.ui.icons.icon_gold")
+var ICON_HEALTH: Texture2D = InventorySlotUI.licensed_ui_texture("th.ui.icons.icon_health")
+var ICON_DAMAGE: Texture2D = InventorySlotUI.licensed_ui_texture("th.ui.icons.icon_damage")
+var ICON_SPEED: Texture2D = InventorySlotUI.licensed_ui_texture("th.ui.icons.icon_speed")
 
 var inventory_data: InventoryData
 var slot_type := ""
@@ -27,6 +27,7 @@ var _sell_button: Button
 
 func _ready() -> void:
 	theme = UiTheme.get_theme()
+	texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	set_anchors_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	_build_ui()
@@ -60,46 +61,42 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 
-## Match the reference modal dismissal without invoking equipment actions.
-func _gui_input(event: InputEvent) -> void:
-	if not visible:
-		return
-	if not (event is InputEventMouseButton or event is InputEventScreenTouch):
-		return
-	if _modal.get_rect().has_point(event.position):
-		return
-	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-		close_panel()
-		accept_event()
-	elif event is InputEventScreenTouch and event.pressed:
-		close_panel()
-		accept_event()
-
-
 func _build_ui() -> void:
+	var dim := ColorRect.new()
+	dim.name = "Backdrop"
+	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	dim.color = Color(0, 0, 0, 0.5)
+	add_child(dim)
 	_modal = Panel.new()
 	_modal.name = "Modal"
 	_modal.anchor_left = 0.5
-	_modal.anchor_top = 0.69
+	_modal.anchor_top = 0.56
 	_modal.anchor_right = 0.5
-	_modal.anchor_bottom = 0.69
+	_modal.anchor_bottom = 0.56
 	_modal.offset_left = -240.0
 	_modal.offset_top = -235.0
 	_modal.offset_right = 240.0
 	_modal.offset_bottom = 235.0
 	_modal.add_theme_stylebox_override("panel", _panel_style())
 	add_child(_modal)
+	var header := Panel.new()
+	header.name = "HeaderField"
+	header.position = Vector2(22, 22)
+	header.size = Vector2(436, 116)
+	header.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	header.add_theme_stylebox_override("panel", InventorySlotUI.licensed_ui_style("th.ui.icons.panel_5885"))
+	_modal.add_child(header)
 
 	_name_label = _label("Item Name", 32, UiTheme.C_TEXT)
 	_name_label.name = "ItemName"
-	_name_label.position = Vector2(24, 18)
+	_name_label.position = Vector2(24, 26)
 	_name_label.size = Vector2(432, 42)
 	_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_modal.add_child(_name_label)
 
 	_level_label = _label("Level 1 (Max 10)", 23, UiTheme.C_TEXT)
 	_level_label.name = "Level"
-	_level_label.position = Vector2(24, 58)
+	_level_label.position = Vector2(24, 72)
 	_level_label.size = Vector2(432, 34)
 	_level_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_modal.add_child(_level_label)
@@ -108,12 +105,12 @@ func _build_ui() -> void:
 	separator.name = "HeaderSeparator"
 	separator.position = Vector2(24, 100)
 	separator.size = Vector2(432, 2)
-	separator.color = Color(0.12, 0.11, 0.14, 0.85)
+	separator.color = Color(0, 0, 0, 0)
 	_modal.add_child(separator)
 
 	_item_field = Panel.new()
 	_item_field.name = "ItemField"
-	_item_field.position = Vector2(52, 126)
+	_item_field.position = Vector2(40, 164)
 	_item_field.size = Vector2(104, 104)
 	_modal.add_child(_item_field)
 
@@ -127,12 +124,12 @@ func _build_ui() -> void:
 	_item_field.add_child(_item_icon)
 
 	_stats = GridContainer.new()
-	_stats.name = "Stats"
 	_stats.columns = 2
-	_stats.position = Vector2(184, 122)
-	_stats.size = Vector2(244, 132)
-	_stats.add_theme_constant_override("h_separation", 8)
-	_stats.add_theme_constant_override("v_separation", 8)
+	_stats.name = "Stats"
+	_stats.position = Vector2(170, 164)
+	_stats.size = Vector2(274, 96)
+	_stats.add_theme_constant_override("h_separation", 4)
+	_stats.add_theme_constant_override("v_separation", 4)
 	_modal.add_child(_stats)
 
 	_description = _label("", 23, UiTheme.C_TEXT)
@@ -146,7 +143,7 @@ func _build_ui() -> void:
 
 	_remove_button = _action_button("Tháo", Vector2(30, 360), Vector2(126, 70))
 	_remove_button.name = "RemoveButton"
-	_apply_texture_button_styles(_remove_button)
+	_apply_licensed_button_styles(_remove_button, "th.ui.buttons.button1_0_6920")
 	_remove_button.pressed.connect(_on_remove_pressed)
 	_modal.add_child(_remove_button)
 
@@ -161,15 +158,14 @@ func _build_ui() -> void:
 	_sell_button.name = "SellButton"
 	_sell_button.disabled = true
 	_sell_button.tooltip_text = "Chưa hỗ trợ bán trực tiếp trang bị đang mặc."
-	_apply_flat_button_styles(_sell_button, Color8(179, 44, 58), Color8(235, 75, 86))
-	_apply_texture_button_states(_sell_button, BUTTON_RED)
+	_apply_licensed_button_styles(_sell_button, "th.ui.buttons.button_red_1_6676")
 	_modal.add_child(_sell_button)
 
 	var close_button := Button.new()
 	close_button.name = "CloseButton"
-	# Retain the node/callback for compatibility; the captured detail has no X.
-	close_button.visible = false
-	close_button.text = "X"
+	close_button.icon = InventorySlotUI.licensed_ui_texture("th.ui.buttons.button_close_6576")
+	close_button.tooltip_text = "Đóng"
+	close_button.add_theme_stylebox_override("normal", StyleBoxEmpty.new())
 	close_button.position = Vector2(424, 10)
 	close_button.size = Vector2(42, 42)
 	close_button.focus_mode = Control.FOCUS_NONE
@@ -210,46 +206,42 @@ func _rebuild_stats(item: ItemData) -> void:
 	for child in _stats.get_children():
 		child.queue_free()
 	var rows := 0
-	if item.health_bonus != 0:
+	if item.get_scaled_health_bonus() != 0:
 		_add_stat_row(ICON_HEALTH, _signed_number(item.get_scaled_health_bonus(), 0))
 		rows += 1
-	if item.attack_bonus != 0:
+	if item.get_scaled_speed_bonus() != 0.0:
+		_add_stat_row(ICON_SPEED, _signed_number(item.get_scaled_speed_bonus(), 0))
+		rows += 1
+	if item.get_scaled_attack_bonus() != 0:
 		_add_stat_row(ICON_DAMAGE, _signed_number(item.get_scaled_attack_bonus(), 0))
 		rows += 1
-	if item.speed_bonus != 0.0:
-		_add_stat_row(ICON_SPEED, _signed_number(item.get_scaled_speed_bonus(), 2))
-		rows += 1
-	if item.defense_bonus != 0:
+	if item.get_scaled_defense_bonus() != 0:
 		_add_stat_row(null, "DEF %s" % _signed_number(item.get_scaled_defense_bonus(), 0))
 		rows += 1
-	_stats.columns = 1 if rows == 0 else 2
 	if rows == 0:
 		var empty := _label("Không có thuộc tính cộng thêm", 20, UiTheme.C_MUTED)
 		empty.name = "EmptyStats"
-		empty.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		_stats.add_child(empty)
 
 
 func _add_stat_row(icon: Texture2D, value: String) -> void:
 	var cell := PanelContainer.new()
-	cell.name = "StatCell"
-	cell.custom_minimum_size = Vector2(0, 42)
-	cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	cell.add_theme_stylebox_override("panel", _stat_cell_style())
-
+	cell.custom_minimum_size = Vector2(132, 44)
+	cell.add_theme_stylebox_override("panel", UiTheme.box(Color8(40, 37, 46), Color.TRANSPARENT, 0))
 	var row := HBoxContainer.new()
-	row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	row.add_theme_constant_override("separation", 6)
+	row.custom_minimum_size = Vector2(0, STAT_ICON_SIZE)
+	row.add_theme_constant_override("separation", 4)
 	if icon != null:
 		var icon_rect := TextureRect.new()
 		icon_rect.texture = icon
-		icon_rect.custom_minimum_size = Vector2(28, 28)
+		icon_rect.custom_minimum_size = Vector2(STAT_ICON_SIZE, STAT_ICON_SIZE)
 		icon_rect.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		icon_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		icon_rect.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		row.add_child(icon_rect)
-	var value_label := _label(value, 24, UiTheme.C_TEXT)
+	var value_label := _label(value, 22, UiTheme.C_TEXT)
 	value_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	value_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	row.add_child(value_label)
 	cell.add_child(row)
 	_stats.add_child(cell)
@@ -323,11 +315,8 @@ func _action_button(text: String, position: Vector2, button_size: Vector2) -> Bu
 	return button
 
 
-func _panel_style() -> StyleBoxFlat:
-	var style := UiTheme.box(Color8(75, 70, 80), Color8(143, 143, 146), 5)
-	style.shadow_color = Color(0, 0, 0, 0.7)
-	style.shadow_size = 6
-	return style
+func _panel_style() -> StyleBoxTexture:
+	return InventorySlotUI.licensed_ui_style("th.ui.buttons.button_0_7104", 10)
 
 
 func _item_field_style(rarity: int) -> StyleBoxFlat:
@@ -336,35 +325,19 @@ func _item_field_style(rarity: int) -> StyleBoxFlat:
 	return style
 
 
-func _stat_cell_style() -> StyleBoxFlat:
-	var style := StyleBoxFlat.new()
-	style.bg_color = Color8(50, 47, 60)
-	style.content_margin_left = 6.0
-	style.content_margin_top = 3.0
-	style.content_margin_right = 6.0
-	style.content_margin_bottom = 3.0
-	return style
-
-
 func _apply_texture_button_styles(button: Button) -> void:
-	_apply_texture_button_states(button, BUTTON_BLUE)
-	var disabled := _flat_button_style(Color8(54, 58, 65), Color8(92, 94, 99))
-	button.add_theme_stylebox_override("disabled", disabled)
+	_apply_licensed_button_styles(button, "th.ui.buttons.button1_0_6916")
 
 
-## Apply source artwork to interactive states while preserving disabled styling.
-func _apply_texture_button_states(button: Button, texture: Texture2D) -> void:
-	for state in ["normal", "hover", "pressed"]:
-		var style := StyleBoxTexture.new()
-		style.texture = texture
-		style.texture_margin_left = 14
-		style.texture_margin_top = 14
-		style.texture_margin_right = 14
-		style.texture_margin_bottom = 14
+func _apply_licensed_button_styles(button: Button, asset_id: String) -> void:
+	for state in ["normal", "hover", "pressed", "disabled"]:
+		var style := InventorySlotUI.licensed_ui_style(asset_id)
 		if state == "hover":
-			style.modulate_color = Color(1.08, 1.08, 1.08, 1)
+			style.modulate_color = Color(1.1, 1.1, 1.1)
 		elif state == "pressed":
-			style.modulate_color = Color(0.82, 0.82, 0.82, 1)
+			style.modulate_color = Color(0.8, 0.8, 0.8)
+		elif state == "disabled":
+			style.modulate_color = Color(0.55, 0.55, 0.55)
 		button.add_theme_stylebox_override(state, style)
 
 

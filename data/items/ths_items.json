@@ -1,0 +1,2663 @@
+[
+  {
+    "box_id": 192,
+    "cost": [
+      {
+        "currency_id": 2,
+        "value": 2
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 0,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 1,
+    "max_day": 30,
+    "name": "Box_1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 193,
+    "cost": [
+      {
+        "currency_id": 2,
+        "value": 5
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 1,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 1,
+    "max_day": 30,
+    "name": "Box_2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 194,
+    "cost": [
+      {
+        "currency_id": 2,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 2,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 1,
+    "max_day": 30,
+    "name": "Box_3",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": -1,
+    "cost": [],
+    "description": "",
+    "icon_url": "",
+    "id": 3,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "--",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 225,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 1
+      }
+    ],
+    "description": "Guaranteed a common skin, but you might get something rarer.",
+    "icon_url": "",
+    "id": 4,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 226,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 5
+      }
+    ],
+    "description": "Guaranteed a rare skin, but you might get something rarer.",
+    "icon_url": "",
+    "id": 5,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 227,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 5
+      }
+    ],
+    "description": "Guaranteed 2 epic skin, but you might get something rarer.",
+    "icon_url": "",
+    "id": 6,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_3",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 228,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 5
+      }
+    ],
+    "description": "You can skip Ad for 111 times",
+    "icon_url": "",
+    "id": 7,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_4",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 229,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 10
+      }
+    ],
+    "description": "You can skip Ad for 333 times",
+    "icon_url": "",
+    "id": 8,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_5",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 230,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 15
+      }
+    ],
+    "description": "You can skip Ad for 555 times",
+    "icon_url": "",
+    "id": 9,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_6",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 184,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 15
+      }
+    ],
+    "description": "Get 10 TH coins",
+    "icon_url": "",
+    "id": 10,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_7",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 185,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 15
+      }
+    ],
+    "description": "Get 52 TH coins",
+    "icon_url": "",
+    "id": 11,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_8",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 186,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 15
+      }
+    ],
+    "description": "Get 220 TH coins",
+    "icon_url": "",
+    "id": 12,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_9",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 175,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "Guaranteed a common skin, but you might get something rarer.",
+    "icon_url": "",
+    "id": 13,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Skin Box 1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 176,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 20
+      }
+    ],
+    "description": "Guaranteed a rare skin, but you might get something rarer.",
+    "icon_url": "",
+    "id": 14,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Skin Box 2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 178,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 50
+      }
+    ],
+    "description": "Guaranteed 2 epic skin, but you might get something rarer.",
+    "icon_url": "",
+    "id": 15,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Skin Box 3",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 171,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 20
+      }
+    ],
+    "description": "You can skip Ad for 111 times",
+    "icon_url": "",
+    "id": 16,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Skip Ad 1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 172,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 40
+      }
+    ],
+    "description": "You can skip Ad for 333 times",
+    "icon_url": "",
+    "id": 17,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Skip Ad 2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 173,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 60
+      }
+    ],
+    "description": "You can skip ad for 555 times",
+    "icon_url": "",
+    "id": 18,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Skip Ad 3",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 166,
+    "cost": [
+      {
+        "currency_id": 3,
+        "value": 200
+      }
+    ],
+    "description": "Get 1 common artifact",
+    "icon_url": "",
+    "id": 19,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 6,
+    "max_day": 30,
+    "name": "BoxShard_1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 167,
+    "cost": [
+      {
+        "currency_id": 3,
+        "value": 500
+      }
+    ],
+    "description": "Get 1 rare artifact",
+    "icon_url": "",
+    "id": 20,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 6,
+    "max_day": 30,
+    "name": "BoxShard_2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 168,
+    "cost": [
+      {
+        "currency_id": 3,
+        "value": 1000
+      }
+    ],
+    "description": "Get 1 epic artifact",
+    "icon_url": "",
+    "id": 21,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 6,
+    "max_day": 30,
+    "name": "BoxShard_3",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 170,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 200
+      }
+    ],
+    "description": "Receive a random item from the Collection",
+    "icon_url": "",
+    "id": 22,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Collection",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 182,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "Receive one of the following foods that help with Bonus Gold, Diamond, or Ingredient Drop",
+    "icon_url": "",
+    "id": 23,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Buff x2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 182,
+    "cost": [
+      {
+        "currency_id": 5,
+        "value": 10
+      }
+    ],
+    "description": "Receive one of the following foods that help with Bonus Gold, Diamond, or Ingredient Drop",
+    "icon_url": "",
+    "id": 24,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 9,
+    "max_day": 30,
+    "name": "BoxArena_1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 183,
+    "cost": [
+      {
+        "currency_id": 5,
+        "value": 50
+      }
+    ],
+    "description": "Receive a random Sky Pet",
+    "icon_url": "",
+    "id": 25,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 9,
+    "max_day": 30,
+    "name": "BoxArena_2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 187,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 99
+      }
+    ],
+    "description": "Get 1200 TH coins",
+    "icon_url": "",
+    "id": 26,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 2,
+    "max_day": 30,
+    "name": "BoxIAP_10",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 174,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "Add 50 Craft Number",
+    "icon_url": "",
+    "id": 27,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Craft Level 1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 223,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 100
+      }
+    ],
+    "description": "Add 750 Craft Number",
+    "icon_url": "",
+    "id": 28,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Craft Level 2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 169,
+    "cost": [
+      {
+        "currency_id": 3,
+        "value": 2000
+      }
+    ],
+    "description": "Get 1 Legendary artifact",
+    "icon_url": "",
+    "id": 29,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 6,
+    "max_day": 30,
+    "name": "BoxShard_4",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 195,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 50
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 30,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_1",
+    "rare_type": 0,
+    "vip_level": 1
+  },
+  {
+    "box_id": 196,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 200
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 31,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_2",
+    "rare_type": 0,
+    "vip_level": 2
+  },
+  {
+    "box_id": 197,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 450
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 32,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_3",
+    "rare_type": 0,
+    "vip_level": 3
+  },
+  {
+    "box_id": 198,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 800
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 33,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_4",
+    "rare_type": 0,
+    "vip_level": 4
+  },
+  {
+    "box_id": 199,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 1250
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 34,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_5",
+    "rare_type": 0,
+    "vip_level": 5
+  },
+  {
+    "box_id": 200,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 1800
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 35,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_6",
+    "rare_type": 0,
+    "vip_level": 6
+  },
+  {
+    "box_id": 201,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 2450
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 36,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_7",
+    "rare_type": 0,
+    "vip_level": 7
+  },
+  {
+    "box_id": 202,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 3200
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 37,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_8",
+    "rare_type": 0,
+    "vip_level": 8
+  },
+  {
+    "box_id": 203,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 4050
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 38,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_9",
+    "rare_type": 0,
+    "vip_level": 9
+  },
+  {
+    "box_id": 204,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 5000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 39,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_10",
+    "rare_type": 0,
+    "vip_level": 10
+  },
+  {
+    "box_id": 205,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 6050
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 40,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_11",
+    "rare_type": 0,
+    "vip_level": 11
+  },
+  {
+    "box_id": 206,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 7200
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 41,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_12",
+    "rare_type": 0,
+    "vip_level": 12
+  },
+  {
+    "box_id": 207,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 8450
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 42,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_13",
+    "rare_type": 0,
+    "vip_level": 13
+  },
+  {
+    "box_id": 208,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 9800
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 43,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_14",
+    "rare_type": 0,
+    "vip_level": 14
+  },
+  {
+    "box_id": 209,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 11250
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 44,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_15",
+    "rare_type": 0,
+    "vip_level": 15
+  },
+  {
+    "box_id": 210,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 12800
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 45,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_16",
+    "rare_type": 0,
+    "vip_level": 16
+  },
+  {
+    "box_id": 211,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 14450
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 46,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_17",
+    "rare_type": 0,
+    "vip_level": 17
+  },
+  {
+    "box_id": 212,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 16200
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 47,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_18",
+    "rare_type": 0,
+    "vip_level": 18
+  },
+  {
+    "box_id": 213,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 18050
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 48,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_19",
+    "rare_type": 0,
+    "vip_level": 19
+  },
+  {
+    "box_id": 214,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 49,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_20",
+    "rare_type": 0,
+    "vip_level": 20
+  },
+  {
+    "box_id": 216,
+    "cost": [
+      {
+        "currency_id": 0,
+        "value": 2
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 50,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 4,
+    "max_day": 30,
+    "name": "Beginner Limited",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 241,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 50
+      }
+    ],
+    "description": "Guaranteed an common avatar frame, but you might get something rarer.",
+    "icon_url": "",
+    "id": 51,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Box Avatar Frame",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 246,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 1
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 52,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 13,
+    "max_day": 30,
+    "name": "BoxHeal_1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 263,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "Add 10 Announcement Point",
+    "icon_url": "",
+    "id": 53,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Announcement",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 546,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 7
+      }
+    ],
+    "description": "Give epic clan equipment, but you can get rarier equipment",
+    "icon_url": "",
+    "id": 54,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "EquipmentClanBack",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 547,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 7
+      }
+    ],
+    "description": "Give epic clan equipment, but you can get rarier equipment",
+    "icon_url": "",
+    "id": 55,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "EquipmentClanBoot",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 548,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 7
+      }
+    ],
+    "description": "Give epic clan equipment, but you can get rarier equipment",
+    "icon_url": "",
+    "id": 56,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "EquipmentClanCloth",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 549,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 7
+      }
+    ],
+    "description": "Give epic clan equipment, but you can get rarier equipment",
+    "icon_url": "",
+    "id": 57,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "EquipmentClanHelmet",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 550,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 7
+      }
+    ],
+    "description": "Give epic clan equipment, but you can get rarier equipment",
+    "icon_url": "",
+    "id": 58,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "EquipmentClanWeapons",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 59,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Sell Ingredient",
+    "rare_type": 0,
+    "vip_level": 1
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 60,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Ingredient Map",
+    "rare_type": 0,
+    "vip_level": 2
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 61,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Event Item Map",
+    "rare_type": 0,
+    "vip_level": 3
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 62,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Use Hp",
+    "rare_type": 0,
+    "vip_level": 4
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 20
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 63,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Attack Mob",
+    "rare_type": 0,
+    "vip_level": 5
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 64,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Move",
+    "rare_type": 0,
+    "vip_level": 6
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 100
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 65,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Shield",
+    "rare_type": 0,
+    "vip_level": 12
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 66,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Use Skip Ad",
+    "rare_type": 0,
+    "vip_level": 8
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 67,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_1 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 1
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 68,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_2 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 2
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 69,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_3 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 3
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 70,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_4 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 4
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 71,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_5 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 5
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 72,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_6 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 6
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 73,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_7 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 7
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 74,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_8 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 8
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 75,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_9 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 9
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 76,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_10 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 10
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 77,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_11 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 11
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 78,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_12 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 12
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 79,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_13 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 13
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 80,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_14 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 14
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 81,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_15 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 15
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 82,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_16 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 16
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 83,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_17 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 17
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 84,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_18 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 18
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 85,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_19 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 19
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 86,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_20 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 20
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 87,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_21 Automation Tile",
+    "rare_type": 0,
+    "vip_level": 21
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 88,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_AutoReturnToSafeZone",
+    "rare_type": 0,
+    "vip_level": 11
+  },
+  {
+    "box_id": 564,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 150
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 89,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Collection Pet",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 100
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 90,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Auto Merge",
+    "rare_type": 0,
+    "vip_level": 9
+  },
+  {
+    "box_id": 594,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 22050
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 91,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_21",
+    "rare_type": 0,
+    "vip_level": 21
+  },
+  {
+    "box_id": 646,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 92,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_22",
+    "rare_type": 0,
+    "vip_level": 22
+  },
+  {
+    "box_id": 648,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 93,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_23",
+    "rare_type": 0,
+    "vip_level": 23
+  },
+  {
+    "box_id": 650,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 94,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_24",
+    "rare_type": 0,
+    "vip_level": 24
+  },
+  {
+    "box_id": 652,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 95,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_25",
+    "rare_type": 0,
+    "vip_level": 25
+  },
+  {
+    "box_id": 661,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 100
+      },
+      {
+        "currency_id": 38,
+        "value": 1
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 96,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 14,
+    "max_day": 30,
+    "name": "Bonus V3 Transfer Ticket",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 736,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 97,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_26",
+    "rare_type": 0,
+    "vip_level": 26
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 100
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 98,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Equipment Set 3",
+    "rare_type": 0,
+    "vip_level": 26
+  },
+  {
+    "box_id": 737,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 99,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_27",
+    "rare_type": 0,
+    "vip_level": 27
+  },
+  {
+    "box_id": 738,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 100,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_28",
+    "rare_type": 0,
+    "vip_level": 28
+  },
+  {
+    "box_id": 739,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 101,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_29",
+    "rare_type": 0,
+    "vip_level": 29
+  },
+  {
+    "box_id": 740,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 102,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_30",
+    "rare_type": 0,
+    "vip_level": 30
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 103,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Expand Camera",
+    "rare_type": 0,
+    "vip_level": 1
+  },
+  {
+    "box_id": -1,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 20
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 104,
+    "is_daily_reward": false,
+    "is_limited": true,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 11,
+    "max_day": 30,
+    "name": "VipStat_Equipment Set",
+    "rare_type": 0,
+    "vip_level": 2
+  },
+  {
+    "box_id": 804,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 10
+      }
+    ],
+    "description": "Add 1 Vip Score",
+    "icon_url": "",
+    "id": 105,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Vip Score 1",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 805,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 100
+      }
+    ],
+    "description": "Add 11 Vip Score",
+    "icon_url": "",
+    "id": 106,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Vip Score 2",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 806,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 1000
+      }
+    ],
+    "description": "Add 111 Vip Score",
+    "icon_url": "",
+    "id": 107,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Vip Score 3",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 564,
+    "cost": [
+      {
+        "currency_id": 4,
+        "value": 200
+      }
+    ],
+    "description": "Receive a random item from the Pet Collections",
+    "icon_url": "",
+    "id": 108,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 3,
+    "max_day": 30,
+    "name": "Collection Pet",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 819,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 109,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_31",
+    "rare_type": 0,
+    "vip_level": 31
+  },
+  {
+    "box_id": 820,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 110,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_32",
+    "rare_type": 0,
+    "vip_level": 32
+  },
+  {
+    "box_id": 821,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 111,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_33",
+    "rare_type": 0,
+    "vip_level": 33
+  },
+  {
+    "box_id": 822,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 112,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_34",
+    "rare_type": 0,
+    "vip_level": 34
+  },
+  {
+    "box_id": 823,
+    "cost": [
+      {
+        "currency_id": 12,
+        "value": 20000
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 113,
+    "is_daily_reward": true,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 7,
+    "max_day": 30,
+    "name": "VipLevel_35",
+    "rare_type": 0,
+    "vip_level": 35
+  },
+  {
+    "box_id": 827,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 30
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 114,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Catapult Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 828,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 30
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 115,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Balloon Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 829,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 116,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Fire Trap Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 830,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 117,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Freeze Trap Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 831,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 118,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Poison Trap Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 832,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 119,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Wind Trap Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  },
+  {
+    "box_id": 833,
+    "cost": [
+      {
+        "currency_id": 27,
+        "value": 10
+      }
+    ],
+    "description": "",
+    "icon_url": "",
+    "id": 120,
+    "is_daily_reward": false,
+    "is_limited": false,
+    "is_stackable": false,
+    "is_tradable": false,
+    "item_class": 1,
+    "item_type": 10,
+    "max_day": 30,
+    "name": "Damage Trap Blueprint",
+    "rare_type": 0,
+    "vip_level": 0
+  }
+]

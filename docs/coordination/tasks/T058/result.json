@@ -1,0 +1,41 @@
+{
+  "task_id": "T058",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối facade meta transient vào GameState, signal chỉ phát khi lệnh thành công tăng revision; reset/load xóa state transient, không đổi save/LAN v8. Suite mới đạt 87 assertions, 0 failures; full gate đạt 39 passed, 0 failed, không SCRIPT ERROR/Parse Error. Khác biệt cần review: controller hiện không có constructor nhận role nên dùng API .new() và import_snapshot(create_default_state(role)) sẵn có.",
+  "proposal_vi": "Coordinator review tương thích constructor: không gọi .new(\"offline\") vì controller hiện không hỗ trợ đối số; cách triển khai giữ đúng hành vi và phạm vi 5 file. Đăng ký ThsGameStateMetaBridgeTests cùng ThsEncounterDropBridgeTests sau T056, rồi tích hợp. Không đổi runner trong task này.",
+  "files_changed": [
+    "sense/globals/game_state.gd",
+    "tests/ThsGameStateMetaBridgeTests.tscn",
+    "tests/ths_game_state_meta_bridge_tests.gd",
+    "docs/coordination/tasks/T058/report.md",
+    "docs/coordination/tasks/T058/result.json"
+  ],
+  "evidence": [
+    "Isolated XDG Godot 4.6 res://tests/ThsGameStateMetaBridgeTests.tscn -> exit 0; 87 assertions, 0 failures; /tmp/opencode/T058-target/target.log; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T058-tests -> exit 0; 39 passed, 0 failed; /tmp/opencode/T058-gate.log; all retained logs: 0 SCRIPT ERROR:, 0 Parse Error:",
+    "Byte comparisons against HEAD -> to_dict/from_dict bodies unchanged; save_service.gd, lan_session.gd and tools/run_all_tests.sh unchanged; SAVE_VERSION=8 and PROTOCOL_VERSION=8 asserted",
+    "git diff --check -> exit 0; task commit restricted to five authorized paths on worker/logic/base",
+    "Known full-gate fixture/engine diagnostics retained and listed in report.md; targeted suite clean"
+  ],
+  "handoff_contracts": [
+    "GameState.meta_runtime_updated(summary: Dictionary): detached current summary; once per successful dispatch with increased revision; no emission for failure, no-op, replay or reset",
+    "GameState.get_meta_runtime_controller() -> RefCounted: cached transient controller; lazy offline initialization; trusted local/session API, not RPC",
+    "GameState.reset_meta_runtime_controller(role: String = \"offline\") -> void: recreates revision-0 controller; offline/host/client supported; unknown role becomes client; silent",
+    "GameState.dispatch_meta_command(command: Dictionary) -> Dictionary: delegates existing controller schema; reply has ok/reason/revision; supports equip_appearance, equip_companions, record_quest_progress, record_arena_result, set_clan_selection and existing commands",
+    "GameState.get_meta_runtime_summary() -> Dictionary: deep detached role/revision/active_loadout/layers/companions/quest_progress_counts/arena/clan/vip",
+    "GameState.reset_profile() and from_dict() clear transient meta state to offline revision 0; no new persisted or LAN fields; no legacy equipment/stat/quest coupling",
+    "Coordinator registration required: res://tests/ThsGameStateMetaBridgeTests.tscn; tools/run_all_tests.sh intentionally untouched"
+  ],
+  "risks": [
+    "Brief requests .new(\"offline\"), but current controller has no _init(role). Existing zero-argument constructor plus validated role import is used instead; interactive clarification unavailable. Coordinator should approve this compatibility adaptation.",
+    "Transient state intentionally disappears on load/reset. Direct controller dispatch/import bypasses GameState signal; UI should use the facade dispatcher.",
+    "Existing full-suite negative-fixture diagnostics and resource/ObjectDB warnings remain; no script or parse errors and all strict gates pass.",
+    "Unrelated pre-existing worktree changes were not modified or committed."
+  ],
+  "next_step_vi": "Review thích nghi constructor, đăng ký suite sau T056 và tích hợp commit T058."
+}

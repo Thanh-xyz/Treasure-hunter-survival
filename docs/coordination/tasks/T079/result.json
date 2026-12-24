@@ -1,0 +1,38 @@
+{
+  "task_id": "T079",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm ThsOverworldZoneBridge thuần static: tọa độ tile → vòng vuông danh nghĩa, descriptor tử vong/PvP và cảnh báo chuyển vùng. Suite riêng đạt 441 assertions, 0 failures; strict gate đạt 47 passed, 0 failed; 0 SCRIPT ERROR và 0 Parse Error. Giữ save/protocol v8, không sửa HUD, runner hay data.",
+  "proposal_vi": "Coordinator đăng ký ThsOverworldZoneBridgeTests sau T078 và nối banner_text vào ticker MobileHud. Dùng zone_id rỗng để nhận biết ngoài bản đồ; không dùng các cờ false làm quyền vào vùng an toàn. Không thay thế hình học terrain/admission có border wobble bằng bridge danh nghĩa này.",
+  "files_changed": [
+    "sense/systems/world/ths_overworld_zone_bridge.gd",
+    "tests/ThsOverworldZoneBridgeTests.tscn",
+    "tests/ths_overworld_zone_bridge_tests.gd",
+    "docs/coordination/tasks/T079/report.md",
+    "docs/coordination/tasks/T079/result.json"
+  ],
+  "evidence": [
+    "Isolated Godot 4.6 tests/ThsOverworldZoneBridgeTests.tscn -> exit 0; 441 assertions, 0 failures; /tmp/opencode/T079-targeted/targeted.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T079-tests -> exit 0; 47 passed, 0 failed",
+    "Scan 48 final logs -> 0 SCRIPT ERROR:, 0 Parse Error:; existing generic fixture/harness diagnostics listed in report.md",
+    "git diff --check -> exit 0; protected runner/HUD/shared/data paths unchanged; SAVE_VERSION and PROTOCOL_VERSION remain 8",
+    "Commit on worker/logic/base: feat(world): add pure ThsOverworldZoneBridge for tile zone resolution and crossing alerts (T079); only five authorized files"
+  ],
+  "handoff_contracts": [
+    "ThsOverworldZoneBridge.resolve_zone_at_tile(tile_x: int, tile_y: int) -> detached Dictionary {zone_id, display_name, tile_x, tile_y, ring_distance, outer_half_extent, pvp_enabled, danger_zone, death_penalty, geometry_status}; inclusive Chebyshev extents from progression data; geometry_status=nominal_square_half_extent",
+    "ThsOverworldZoneBridge.evaluate_zone_transition(previous_zone_id: String, tile_x: int, tile_y: int) -> detached Dictionary {changed, from_zone, to_zone, entering_danger, entering_safe, banner_text, current_zone}; canonicalizes legacy previous IDs; caller retains prior zone ID; unchanged banner is empty",
+    "Changed Ash/Snow destinations emit PvP Danger Zone banners including 30% Gold drop; entering_danger also true for Ash->Snow; entering_safe only for Village; Meadow remains PvP neutral",
+    "Beyond Snow extent: zone_id/display_name empty, outer_half_extent=0, death_penalty={}, PvP/danger false; transition to unknown emits no safety/banner; unknown previous IDs canonicalize to empty",
+    "No signals, persistence, networking or UI wiring added. Coordinator must register tests/ThsOverworldZoneBridgeTests.tscn after T078."
+  ],
+  "risks": [
+    "Nominal squares intentionally differ from live wobbled terrain near ring boundaries; not authoritative admission geometry.",
+    "Suite registration and MobileHud ticker integration remain coordinator/UI work outside T079 scope.",
+    "Full gate retains existing fixture errors and exit leak warnings documented in report; targeted suite has none."
+  ],
+  "next_step_vi": "Review commit, tích hợp và đăng ký suite sau T078; nối banner_text vào ticker."
+}

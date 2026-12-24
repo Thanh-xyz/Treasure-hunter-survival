@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://render_player_anim_test"]
+
+[ext_resource type="Script" path="res://tests/render_player_animation.gd" id="1_test"]
+
+[node name="RenderPlayerAnimation" type="Node2D"]
+script = ExtResource("1_test")

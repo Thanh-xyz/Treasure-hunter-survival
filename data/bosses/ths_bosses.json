@@ -1,0 +1,2639 @@
+{
+  "all_boss_cards": [
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 39,
+      "name": "Red Dragon",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 8000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 2.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 51,
+      "name": "Spider Overlord",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 5000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 25.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 52,
+      "name": "Devouring Blossom",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 10000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 50.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 53,
+      "name": "Orc Warlord",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 15000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 100.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 1.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 81,
+      "name": "Blue Dragon",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 123000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 300.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 2.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 150.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 82,
+      "name": "Swarm Lord",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 15000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 50.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 5.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.1
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 50.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 83,
+      "name": "Lexicon Wraith",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 8000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 40.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 84,
+      "name": "Grumbletroll",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 30000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 1.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 1.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 40.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 121,
+      "name": "Red TRex",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 10000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 2.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 135,
+      "name": "Orc",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 5000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 300.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 136,
+      "name": "Orc Leader",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 50000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 600.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 137,
+      "name": "Orc King",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 100000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.1
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 224,
+      "name": "Undead TRex",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 10000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 2.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 598,
+      "name": "Ogre Shaman",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 400000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 900.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 600.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 599,
+      "name": "Ogre Warrior",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 350000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 400.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 783,
+      "name": "Viking Village Main",
+      "rare_type": 3,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 500000.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 785,
+      "name": "Viking Leader",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 500000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 789,
+      "name": "Viking King",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 14,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 15,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 792,
+      "name": "SnowBearRun",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 500000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 794,
+      "name": "Merchandise Bear",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 804,
+      "name": "Moonlit Warden",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 2.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 813,
+      "name": "Moonlit Shadow",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 838,
+      "name": "Nightmare Warden",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 10.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 845,
+      "name": "Dracula",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 874,
+      "name": "Highnoon Phantom",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 893,
+      "name": "Viking Main Fury",
+      "rare_type": 3,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 500000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 894,
+      "name": "Viking Leader Fury",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 1.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 15,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 16,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 895,
+      "name": "Viking King Fury",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 3000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 1.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 14,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 15,
+          "statValueType": 0,
+          "value": 300.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 896,
+      "name": "Viking Main Titan",
+      "rare_type": 3,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 897,
+      "name": "Viking Leader Titan",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 750.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 15,
+          "statValueType": 0,
+          "value": 600.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 450.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 16,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 898,
+      "name": "Viking King Titan",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 6000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 750.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 14,
+          "statValueType": 0,
+          "value": 200.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 15,
+          "statValueType": 0,
+          "value": 600.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 906,
+      "name": "Merchandise Noel",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 907,
+      "name": "Blizzard Warden",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1000,
+      "name": "New Year Warden",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1001,
+      "name": "New Year Blossom",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1500000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1036,
+      "name": "Birthday",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1039,
+      "name": "Blizzard Warrior",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1063,
+      "name": "Wolfie",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1189,
+      "name": "Oculus",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 900000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 2.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 150.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1190,
+      "name": "Sanguis Oculus",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 2700000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 8.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1191,
+      "name": "Cacodaemon",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 9000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 2.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1456,
+      "name": "Aquasaur",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 700000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 15,
+          "statValueType": 0,
+          "value": 150.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1457,
+      "name": "Brachiosaurus",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 700000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 150.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1458,
+      "name": "Crocodylosaurus",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 500000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 800.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 5.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.3
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 5,
+          "statValueType": 0,
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1459,
+      "name": "Pterosaur",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 5.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.2
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 26,
+          "statValueType": 0,
+          "value": 250.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1460,
+      "name": "Tyrannosaurus",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 6500000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 19,
+          "statValueType": 0,
+          "value": 75.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1548,
+      "name": "Highnoon Warden",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 0.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1922,
+      "name": "Silver Steed",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 1923,
+      "name": "Golden Steed Warden",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 4.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 0.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 4,
+          "statValueType": 0,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 2217,
+      "name": "Poison Slime King",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 1000000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 300.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 2.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 36,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    },
+    {
+      "equipment_type": 12,
+      "icon_url": "",
+      "id": 2218,
+      "name": "Undead TRex Tournament",
+      "rare_type": 0,
+      "stats": [
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 0,
+          "statValueType": 0,
+          "value": 10000000.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 1,
+          "statValueType": 0,
+          "value": 1500.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 2,
+          "statValueType": 0,
+          "value": 3.0
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 3,
+          "statValueType": 0,
+          "value": 2.5
+        },
+        {
+          "maxValue": 0.0,
+          "minValue": 0.0,
+          "statDataType": 0,
+          "statType": 28,
+          "statValueType": 0,
+          "value": 600.0
+        }
+      ]
+    }
+  ],
+  "all_boss_cards_count": 51,
+  "major_bosses": [
+    {
+      "alias": null,
+      "card_id": 83,
+      "id": 83,
+      "name": "Lexicon Wraith",
+      "rewards": {
+        "last_hit": [
+          "Rare Ingredient",
+          "5 Member Scores",
+          "5 Clan Scores",
+          "5 Clan Diamond"
+        ]
+      },
+      "spawn": "Watch Ads/ Smash tiles",
+      "wiki_name": "Lexicon Wraith"
+    },
+    {
+      "alias": null,
+      "card_id": 82,
+      "id": 82,
+      "name": "Swarm Lord",
+      "rewards": {
+        "last_hit": [
+          "Rare Ingredient",
+          "10 Member Scores",
+          "10 Clan Scores",
+          "10 Clan Diamond",
+          "10 Diamond"
+        ]
+      },
+      "spawn": "Watch Ads/ Smash tiles",
+      "wiki_name": "Swarm Lord"
+    },
+    {
+      "alias": "Grumble Troll",
+      "card_id": 84,
+      "id": 84,
+      "name": "Grumbletroll",
+      "rewards": {
+        "last_hit": [
+          "Epic Ingredient",
+          "15 Member Scores",
+          "15 Clan Scores",
+          "15 Clan Diamond",
+          "15 Diamond"
+        ]
+      },
+      "spawn": "Watch Ads/ Smash tiles",
+      "wiki_name": "Grumble Troll"
+    },
+    {
+      "alias": null,
+      "card_id": 81,
+      "id": 81,
+      "name": "Blue Dragon",
+      "rewards": {
+        "last_hit": [
+          "Legendary Ingredient",
+          "20 Member Scores",
+          "20 Clan Scores",
+          "20 Clan Diamond",
+          "20 Diamond"
+        ]
+      },
+      "spawn": "Watch Ads/ Smash tiles",
+      "wiki_name": "Blue Dragon"
+    },
+    {
+      "alias": null,
+      "card_id": 39,
+      "id": 39,
+      "name": "Red Dragon",
+      "rewards": {
+        "last_hit": [
+          "15 Diamond",
+          "1 Scroll Pet"
+        ]
+      },
+      "spawn": "Smash tiles",
+      "wiki_name": "Red Dragon"
+    },
+    {
+      "alias": "Red Trex",
+      "card_id": 121,
+      "id": 121,
+      "name": "Red TRex",
+      "rewards": {
+        "last_hit": [
+          "Legendary Ingredient",
+          "Epic Ingredient",
+          "5 Diamond",
+          "50,000 Gold"
+        ],
+        "participate": [
+          "Epic Ingredient",
+          "10,000 Gold"
+        ]
+      },
+      "spawn": "World Boss / Randomly Palace",
+      "wiki_name": "Red Trex"
+    },
+    {
+      "alias": "Undead Trex",
+      "card_id": 224,
+      "id": 224,
+      "name": "Undead TRex",
+      "rewards": {
+        "last_hit": [
+          "Legendary Ingredient",
+          "Epic Ingredient",
+          "500 Clan Diamond",
+          "300 Clan Score",
+          "300 Member Score",
+          "500 Diamond",
+          "50,000 Gold",
+          "5 Clan Trophy"
+        ],
+        "participate": [
+          "Epic Ingredient",
+          "166 Member Score",
+          "10,000 Gold"
+        ]
+      },
+      "spawn": "Boss Clan / Randomly Place.",
+      "wiki_name": "Undead Trex"
+    },
+    {
+      "alias": null,
+      "card_id": 813,
+      "id": 813,
+      "name": "Moonlit Shadow",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common Ingredient (Poison, AOE)",
+          "1 Diamond"
+        ],
+        "last_hit": [
+          "1 Epic Ingredient (Poison, AOE)",
+          "1 Rare Ingredient (Poison, AOE)",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond, 50 Diamond"
+        ],
+        "participate": [
+          "1 Rare Ingredient (Poison, AOE)",
+          "33 Member Clan Score"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "Moonlit Shadow"
+    },
+    {
+      "alias": null,
+      "card_id": 845,
+      "id": 845,
+      "name": "Dracula",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common Ingredient (Poison, AOE)"
+        ],
+        "last_hit": [
+          "1 Epic Ingredient (Poison, AOE)",
+          "1 Rare Ingredient (Poison, AOE)",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond",
+          "50 Diamond"
+        ],
+        "participate": [
+          "1 Rare Ingredient (Poison, AOE)",
+          "33 Member Clan Scores"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "Dracula"
+    },
+    {
+      "alias": null,
+      "card_id": 804,
+      "id": 804,
+      "name": "Moonlit Warden",
+      "rewards": {
+        "last_hit": [
+          "1 Epic Ingredient (Poison, AOE)",
+          "1 Rare Ingredient (Poison, AOE)",
+          "5,000 Gold"
+        ],
+        "participate": [
+          "1 Rare Ingredient (Poison, AOE)",
+          "2,500 Gold"
+        ]
+      },
+      "spawn": "Boss Season Event",
+      "wiki_name": "Moonlit Warden"
+    },
+    {
+      "alias": "High noon Phantom",
+      "card_id": 874,
+      "id": 874,
+      "name": "Highnoon Phantom",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common Ingredient (Poison, AOE)"
+        ],
+        "last_hit": [
+          "1 Common Ingredient (Poison, AOE)",
+          "1 Epic Ingredient (Poison, AOE)",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond",
+          "50 Diamond"
+        ],
+        "participate": [
+          "1 Common Ingredient (Poison, AOE)",
+          "33 Member Clan Scores"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "High noon Phantom"
+    },
+    {
+      "alias": null,
+      "card_id": 1039,
+      "id": 1039,
+      "name": "Blizzard Warrior",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common - Freeze Ingredient",
+          "5 Diamond"
+        ],
+        "last_hit": [
+          "1 Common - Freeze Ingredient",
+          "1 Epic - Freeze Ingredient",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond",
+          "50 Diamond"
+        ],
+        "participate": [
+          "1 Common - Freeze Ingredient",
+          "33 Member Clan Scores"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "Blizzard Warrior"
+    },
+    {
+      "alias": null,
+      "card_id": 1001,
+      "id": 1001,
+      "name": "New Year Blossom",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common - Fire Ingredient",
+          "5 Diamond"
+        ],
+        "last_hit": [
+          "1 Common - Fire Ingredient",
+          "1 Epic - Fire Ingredient",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond",
+          "50 Diamond"
+        ],
+        "participate": [
+          "1 Common - Fire Ingredient",
+          "33 Member Clan Scores"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "New Year Blossom"
+    },
+    {
+      "alias": null,
+      "card_id": 1063,
+      "id": 1063,
+      "name": "Wolfie",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common - Heal Ingredient",
+          "5 Diamond"
+        ],
+        "last_hit": [
+          "1 Common - Heal Ingredient",
+          "1 Epic - Heal Ingredient",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond",
+          "50 Diamond"
+        ],
+        "participate": [
+          "1 Common - Heal Ingredient",
+          "33 Member Clan Scores"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "Wolfie"
+    },
+    {
+      "alias": null,
+      "card_id": 1036,
+      "id": 1036,
+      "name": "Birthday",
+      "rewards": {
+        "kill_tiny": [
+          "1 Common - AOE Ingredient",
+          "5 Diamond"
+        ],
+        "last_hit": [
+          "1 Common - AOE Ingredient",
+          "1 Epic - AOE Ingredient",
+          "100 Member Scores",
+          "100 Clan Scores, 100 Clan Diamond- 50 Diamond"
+        ],
+        "participate": [
+          "1 Common - AOE Ingredient",
+          "33 Member Clan Scores"
+        ]
+      },
+      "spawn": "Boss Event / Watch Ads",
+      "wiki_name": "Birthday"
+    }
+  ],
+  "major_bosses_count": 15
+}

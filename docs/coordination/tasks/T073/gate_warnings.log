@@ -1,0 +1,22 @@
+      1 ERROR: 4 resources still in use at exit (run with --verbose for details).
+      1 ERROR: Attempted to push_back a variable of type 'Dictionary' into a TypedArray of type 'String'.
+      1 ERROR: Condition "!_p->typed.validate(value, "push_back")" is true.
+      6 ERROR: Parse JSON failed. Error at line 0: Expected '}'
+      6 ERROR: Parse JSON failed. Error at line 0: Expected key
+      3 ERROR: Parse JSON failed. Error at line 136: Unterminated string
+      1 ERROR: ShopComponent: Item 'missing_item' not found in ItemDatabase!
+      3 ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+      1 ERROR: [ThsContentDatabase] Ambiguous catalog ID 0 (2 records)
+      2 ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+      1 ERROR: [ThsContentDatabase] Expected array: T005 invalid root
+      1 ERROR: [ThsContentDatabase] Invalid parallel season rewards: 0
+      3 ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+      6 WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+      8 WARNING: Player: HUD not found, adding inventory panel to self
+      6 WARNING: [SaveService] Corrupt save at user://saves/fixture_profile.json, trying backup
+     28 WARNING: [SaveService] Corrupt save at user://saves/test_profile.json, trying backup
+      6 WARNING: [SaveService] Corrupt save at user://saves/ths_compatibility_t031.json, trying backup
+      4 WARNING: [SaveService] Refusing to write an invalid snapshot
+      1 WARNING: [ThsBoxResolver] Box ID 38 has 2 entries, but none matched discriminator rare_type 99
+      1 WARNING: [ThsContentDatabase] Currency ID 22 has 2 entries, but none matched discriminator 'unknown'
+      1 WARNING: [ThsContentDatabase] Duplicate ID 0: T005 fixture

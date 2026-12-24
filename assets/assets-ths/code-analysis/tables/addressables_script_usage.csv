@@ -1,0 +1,19 @@
+assembly,namespace,class,category,instance_count,example_game_objects,asset_files
+Assembly-CSharp,,SortingObject,misc,136,Birthday_Ball;Birthday_Baloon (1);Birthday_Baloon (2);Birthday_Baloon (6);Birthday_Baloon_Medium;Birthday_Baloon_Small (1);Birthday_Candle;Birthday_Candle (1);Birthday_Lolipop (1);Birthday_PieSingle;Birthday_PieSingle (1);Birthday_PieSingle (2);Birthday_Present;Birthday_Village_Gate;Birthday_Weapon (4);Lolipop;LunarNewYear_Holer_1;Present (2);Present1;Teddy,CAB-11c30b4f05b051c23536191bbb7c2577
+Assembly-CSharp,,DistanceChecker,misc,8,Donx;Flower;Gate;HealingPool;Oliver;Statue;Store;Village Shadow,CAB-11c30b4f05b051c23536191bbb7c2577
+Unity.TextMeshPro,TMPro,TextMeshPro,misc,8,ClanName;HpPercent;PlayerName;Value,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Unity.TextMeshPro,TMPro,TMP_FontAsset,misc,6,,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,FontSize,misc,4,ClanName;PlayerName,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,GetColorByClanId,clan_social,4,GetColor;HealthBar,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,TabButtonUI,ui,3,Tab Button (1);Tab Button (2);Tween,CAB-e0d42f990cf0c6d73625de56098cc377
+UnityEngine.UI,UnityEngine.UI,Button,ui,3,Tab Button (1);Tab Button (2);Tween,CAB-e0d42f990cf0c6d73625de56098cc377
+UnityEngine.UI,UnityEngine.UI,LayoutElement,ui,3,Tab Button (1);Tab Button (2);Tween,CAB-e0d42f990cf0c6d73625de56098cc377
+Assembly-CSharp,,CharacterBody,character,2,Balloon_0 Body;Catapult_0 Body,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,EffectStatusUI,combat,2,EffectStatusUI_Mob,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,GetColorByTeamId,misc,2,HealthBar,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,HealthBar,combat,2,HealthBar,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+Assembly-CSharp,,LanguageUI,ui,2,Text (TMP),CAB-e0d42f990cf0c6d73625de56098cc377
+Assembly-CSharp,,OutlineAble,misc,2,Balloon_0 Body;Catapult_0 Body,CAB-625e337b77142135ad3865f48a5c0721;CAB-df8a284633b2ea31434551f5e8818a57
+UnityEngine.UI,UnityEngine.UI,Text,ui,2,Text (TMP),CAB-e0d42f990cf0c6d73625de56098cc377
+UnityEngine.UI,UnityEngine.UI,Image,ui,1,Tween,CAB-e0d42f990cf0c6d73625de56098cc377
+UnityEngine.UI,UnityEngine.UI,Outline,ui,1,Text (TMP),CAB-e0d42f990cf0c6d73625de56098cc377

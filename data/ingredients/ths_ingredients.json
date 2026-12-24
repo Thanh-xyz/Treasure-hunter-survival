@@ -1,0 +1,965 @@
+[
+  {
+    "card_id": 64,
+    "code_name": "Stone_1",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Health (HP)   - Tier 1 Unlimited",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Health (HP)",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 0,
+    "stats": [
+      {
+        "max_value": 50.0,
+        "min_value": 10.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 65,
+    "code_name": "Stone_2",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Speed   - Tier 1 Unlimited",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Speed",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 9,
+    "stats": [
+      {
+        "max_value": 0.4,
+        "min_value": 0.08,
+        "stat_type": 2
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 66,
+    "code_name": "Stone_3",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Damage   - Tier 1 Unlimited",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Damage",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 1,
+    "stats": [
+      {
+        "max_value": 7.5,
+        "min_value": 2.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 67,
+    "code_name": "Stone_4",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Craft Chance   - Tier 1",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Craft Chance",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 20,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 7
+      },
+      {
+        "max_value": 100.0,
+        "min_value": 100.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 68,
+    "code_name": "Stone_5",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Critical   - Tier 1  double damage Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Critical",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 2,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 5
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 69,
+    "code_name": "Stone_6",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Defense   - Tier 1  Lowers Damage Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Defense",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 5,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 4
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 70,
+    "code_name": "Stone_7",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Inventory Slot   - Tier 1 Max: 16 Slot",
+    "icon_url": "",
+    "max_cap": 16,
+    "name": "Inventory Slot",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 24,
+    "stats": [
+      {
+        "max_value": 1.0,
+        "min_value": 0.7,
+        "stat_type": 6
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 71,
+    "code_name": "Stone_0",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Ingredient Slot   - Tier 1 Max: 40 Slot",
+    "icon_url": "",
+    "max_cap": 40,
+    "name": "Ingredient Slot",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 25,
+    "stats": [
+      {
+        "max_value": 1.0,
+        "min_value": 0.7,
+        "stat_type": 9
+      },
+      {
+        "max_value": 30.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 1,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 225,
+    "code_name": "Stone_8",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Critical Bonus   - Tier 2  On a critical hit, adds bonus damage equal to 2 x Critical Bonus Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Critical Bonus",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 6,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 14
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 2,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 226,
+    "code_name": "Stone_9",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Dodge   - Tier 2 Avoid Enemy Attack Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Dodge",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 10,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 15
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 2,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 227,
+    "code_name": "Stone_10",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Accuracy   - Tier 2 Ignore dodge  Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Accuracy",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 4,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 16
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 2,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 228,
+    "code_name": "Stone_11",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Life steal   - Tier 2 Healing base on attack damage on each hit Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Life steal",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 11,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 18
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 2,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 229,
+    "code_name": "Stone_12",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Counterattack   - Tier 2 Return attack after taking dame Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Counterattack",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 12,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 19
+      },
+      {
+        "max_value": 37.0,
+        "min_value": 32.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 2,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 358,
+    "code_name": "--",
+    "confidence": "config_only",
+    "conflict_status": "missing_wiki_definition",
+    "description": "",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "--",
+    "source_scope": "config_only",
+    "sources": [],
+    "stat_type": -1,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 17
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": null,
+    "wiki_match_status": "unresolved"
+  },
+  {
+    "card_id": 359,
+    "code_name": "Stone_14",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Increase Gold   - Tier 3 Drop rate from mob and boss Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Increase Gold",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 21,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 23
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 3,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 360,
+    "code_name": "Stone_15",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Increase Diamond   - Tier 3 Drop rate from mob and boss Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Increase Diamond",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 22,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 24
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 3,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 361,
+    "code_name": "Stone_16",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Increase ingredient   - Tier 3   Drop rate from tile Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Increase ingredient",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 23,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 25
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 3,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 362,
+    "code_name": "Stone_17",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Multitarget   - Tier 4 Attack multiple enemies in the area Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Multitarget",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Farm from tiles",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 19,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 28
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 4,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 814,
+    "code_name": "Stone_18",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Poison   - Tier 4  S lowed, blood loss over time Max: 450",
+    "icon_url": "",
+    "max_cap": 450,
+    "name": "Poison",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 16,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 26
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 4,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 899,
+    "code_name": "Stone_19",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Freeze   - Tier 4 Inflict freeze, cause get rooted, attack slower Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Freeze",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 15,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 29
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 4,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 999,
+    "code_name": "Stone_20",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Fire   - Tier 4 Inflict burn when attack  true dame, reduce def Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Fire",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 14,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 31
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 4,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 1066,
+    "code_name": "Stone_22",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Heal   - Tier 4 Regenerates health every 10s (up to 10% of max health at 600) Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Heal",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 18,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 33
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 4,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 1732,
+    "code_name": "Stone_23",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Wind  - Tier 4 Chance on hit to lower the enemy's Accuracy and Dodge for 10s Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Wind",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "From Ads/ Mira",
+      "Quest",
+      "From boss event/chest",
+      "Leaderboard",
+      "Vip/Event"
+    ],
+    "stat_type": 26,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 34
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 4,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 1901,
+    "code_name": "Stone_24",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Summon  - Tier 5 When activated, the stone will summon monsters Max: 1800",
+    "icon_url": "",
+    "max_cap": 1800,
+    "name": "Summon",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Tournament",
+      "Final War"
+    ],
+    "stat_type": 27,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 35
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 5,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 2158,
+    "code_name": "Stone_25",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Magic Resist  - Tier 5 Reduces your opponent's attributes when you are attacked by: Poison, Fire, Ice,Wind Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Magic Resist",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Vip/Event",
+      "Leaderboard"
+    ],
+    "stat_type": 28,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 36
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 5,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 2159,
+    "code_name": "Stone_26",
+    "confidence": "exact",
+    "conflict_status": "none",
+    "description": "Fury  - Tier 5 When HP is below 10%, each hit has a chance to be a Fury hit: it cannot be dodged, ignores Defense and deals double damage Max: 600",
+    "icon_url": "",
+    "max_cap": 600,
+    "name": "Fury",
+    "source_scope": "wiki_and_config",
+    "sources": [
+      "Vip/Event"
+    ],
+    "stat_type": 29,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 37
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": 5,
+    "wiki_match_status": "matched"
+  },
+  {
+    "card_id": 2160,
+    "code_name": "Stone_27",
+    "confidence": "config_only",
+    "conflict_status": "missing_wiki_definition",
+    "description": "",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Stone_27",
+    "source_scope": "config_only",
+    "sources": [],
+    "stat_type": -1,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 35
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": null,
+    "wiki_match_status": "unresolved"
+  },
+  {
+    "card_id": 2161,
+    "code_name": "Stone_28",
+    "confidence": "config_only",
+    "conflict_status": "missing_wiki_definition",
+    "description": "",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Stone_28",
+    "source_scope": "config_only",
+    "sources": [],
+    "stat_type": -1,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 35
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": null,
+    "wiki_match_status": "unresolved"
+  },
+  {
+    "card_id": 2162,
+    "code_name": "Stone_29",
+    "confidence": "config_only",
+    "conflict_status": "missing_wiki_definition",
+    "description": "",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Stone_29",
+    "source_scope": "config_only",
+    "sources": [],
+    "stat_type": -1,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 35
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": null,
+    "wiki_match_status": "unresolved"
+  },
+  {
+    "card_id": 2163,
+    "code_name": "Stone_30",
+    "confidence": "config_only",
+    "conflict_status": "missing_wiki_definition",
+    "description": "",
+    "icon_url": "",
+    "max_cap": null,
+    "name": "Stone_30",
+    "source_scope": "config_only",
+    "sources": [],
+    "stat_type": -1,
+    "stats": [
+      {
+        "max_value": 5.0,
+        "min_value": 1.0,
+        "stat_type": 35
+      },
+      {
+        "max_value": 35.0,
+        "min_value": 30.0,
+        "stat_type": 8
+      }
+    ],
+    "tier": null,
+    "wiki_match_status": "unresolved"
+  }
+]

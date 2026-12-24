@@ -1,0 +1,24 @@
+=== Emberfield Headless Test Suite (4.6.stable.official.89cea1439) ===
+[PASS] validate_ths_data.py
+[PASS] ThsLogicTests
+[PASS] ThsVikingTests
+[PASS] ThsClanTests
+[PASS] ThsFinalWarTests
+[PASS] ThsEventsVipTests
+[PASS] ThsArenaTests
+[PASS] CharacterPaperdollTest
+[PASS] SaveFixtureTests
+[PASS] ProvenanceTests
+[PASS] OverworldTests
+[PASS] CombatTests
+[PASS] CompanionTests
+[PASS] BossTests
+[PASS] EquipmentSystemTests
+[PASS] WorldDataTests
+[PASS] SurvivalTests
+[PASS] InventoryTransactionTests
+[PASS] LegacySystemTests
+[PASS] AppearanceTests
+[PASS] ArtCatalogTests
+[PASS] AudioServiceTests
+=== Summary: 22 passed, 0 failed ===

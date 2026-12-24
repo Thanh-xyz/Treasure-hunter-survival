@@ -1,0 +1,7 @@
+# T048 — World schedule countdowns
+
+Implemented `ThsWorldScheduleService` with pure deterministic formatting, Arena countdown projections from the arena schedule table, documented published weekly bonus and month-end Chaos windows, UTC daily boundary projection, explicit unpublished season-dependent/Final War/chest fallbacks, and live boss countdown injection. Event countdown projections are informational only; they do not authorize admission.
+
+Targeted verification: `XDG_DATA_HOME=/tmp/opencode/T048-target/data XDG_CONFIG_HOME=/tmp/opencode/T048-target/cfg godot --headless --path . res://tests/ThsWorldScheduleTests.tscn` -> 34 checks, 0 failures, no script/parse errors. `./tools/run_all_tests.sh --keep-logs /tmp/opencode/T048-tests` -> exit 0, 38 passed, 0 failed. Logs include expected fixture/test diagnostics (e.g. invalid missing-item and intentionally corrupt JSON cases), but no `SCRIPT ERROR:` or GDScript `Parse Error:`. `git diff --check` passed. Arena results consider published Asia and EU/US windows together because this API has no region argument; this is an earliest-across-regions projection, not a selected server-region timer.
+
+The task brief file was absent from `docs/coordination/tasks/T048/brief.md`; the user-provided T048 contract explicitly required committing only the authorized files, so commit `1031cb547` contains exactly those six paths. Pre-existing unrelated worktree changes were left untouched.

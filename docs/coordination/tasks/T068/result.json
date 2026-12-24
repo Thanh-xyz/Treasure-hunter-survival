@@ -1,0 +1,38 @@
+{
+  "task_id": "T068",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã đăng ký 3 suite T059/T065/T066, gate đạt 45 passed/0 failed. Giữ nguyên các nhóm cũ, chuyển so sánh JSON sang cấp gốc và bổ sung sweep save/integration cho 3 service. Save suite: 8.89s, 266 API probes, 724 round-trips, 469648 assertions; integration: 9.84s, 18 nhóm, 13761 assertions; đều 0 failures và không có SCRIPT ERROR/Parse Error. Phát hiện khoảng trống broadcast dig hiện hữu ngoài phạm vi sửa.",
+  "proposal_vi": "Coordinator review và tích hợp 5 file; mở task riêng chuẩn hóa StringName dictionary keys tại runtime/codec để start_dig broadcast thành công. Hiện host đã commit nhưng codec trả invalid_payload; test xác nhận lỗi và chống replay, không tuyên bố dig replication đã hoạt động. Giữ SAVE_VERSION/PROTOCOL_VERSION = 8.",
+  "files_changed": [
+    "tools/run_all_tests.sh",
+    "tests/ths_save_compatibility_tests.gd",
+    "tests/ths_meta_integration_tests.gd",
+    "docs/coordination/tasks/T068/report.md",
+    "docs/coordination/tasks/T068/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T068/direct/ThsSaveCompatibilityTests.log -> exit 0; 8.89s; 266 public APIs, 724 round-trips, 469648 assertions, 0 failures",
+    "/tmp/opencode/T068/direct/ThsMetaIntegrationTests.log -> exit 0; 9.84s; 18 groups, 519 mutation cases, 13761 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T068/gate -> exit 0; 45 passed, 0 failed",
+    "/tmp/opencode/T068/gate/validate_ths_data.log -> 0 Errors, 2 Warnings",
+    "Final direct/gate log scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> clean"
+  ],
+  "handoff_contracts": [
+    "No runtime API, save schema or protocol changes; SAVE_VERSION = 8, PROTOCOL_VERSION = 8",
+    "Strict gate now runs 44 scenes plus data validator = 45 checks",
+    "M16-M18 add guard/world/runtime, envelope/runtime and host/two-replica integration checks",
+    "start_dig host commit can precede invalid_payload broadcast failure; authenticated transport remains caller-owned"
+  ],
+  "risks": [
+    "Existing start_dig StringName keys are rejected by codec: committed host dig does not replicate. Repair requires separate runtime write authorization.",
+    "Gate retains unrelated malformed-fixture, HUD, ObjectDB/resource leak and TypedArray engine diagnostics; details in report.md. No SCRIPT ERROR or Parse Error in final logs.",
+    "Pure same-process checks do not validate real transport authentication or sockets."
+  ],
+  "next_step_vi": "Review/tích hợp T068 và giao task riêng sửa chuẩn hóa khóa cho dig broadcast."
+}

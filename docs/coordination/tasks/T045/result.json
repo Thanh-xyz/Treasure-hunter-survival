@@ -1,0 +1,50 @@
+{
+  "task_id": "T045",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "WARN",
+  "fidelity_score": "partial",
+  "summary_vi": "Đã nâng HUD thành 9 hàng chỉ số và 7 hàng thông tin có khung, thêm 5 nút cột trong, ẩn ô trạng thái màu, đưa hotbar sát đáy 720×1600. Render Main thật bằng Xvfb/llvmpipe, 17 kiểm tra đạt; gate 35 passed, 0 failed, không lỗi script/parse. Có ảnh so sánh T010. Còn thiếu nguồn đếm giờ Arena/Chest và hành động guard; dùng trạng thái không khả dụng và trang nhân vật, không giả lập gameplay.",
+  "proposal_vi": "Duyệt cải thiện hình ảnh với các giới hạn đã ghi rõ. Giao riêng hợp đồng cung cấp countdown Arena/Chest và guard; xác nhận icon đào phù hợp. Giữ 8 hotbar binding hiện có theo API/test và ảnh gốc, thay vì xoá slot thứ tám. Không sửa hệ thống, dữ liệu, save hay LAN trong T045.",
+  "files_changed": [
+    "sense/ui/mobile/mobile_hud.gd",
+    "docs/coordination/tasks/T045/RenderHud.tscn",
+    "docs/coordination/tasks/T045/render_hud.gd",
+    "docs/coordination/tasks/T045/render_hud.png",
+    "docs/coordination/tasks/T045/render.log",
+    "docs/coordination/tasks/T045/live_hud_20261223-180411.png",
+    "docs/coordination/tasks/T045/icon_audit.png",
+    "docs/coordination/tasks/T045/import.log",
+    "docs/coordination/tasks/T045/gate-summary.log",
+    "docs/coordination/tasks/T045/meta-integration.log",
+    "docs/coordination/tasks/T045/report.md",
+    "docs/coordination/tasks/T045/result.json",
+    "docs/reports/visual-diffs/T045_hud_overhaul.png"
+  ],
+  "evidence": [
+    "adb_state: online; tools/adb_inspect.sh status -> SM_A047F, 720x1600; read-only fresh capture saved under T045",
+    "Xvfb + LIBGL_ALWAYS_SOFTWARE=1 + gl_compatibility RenderHud.tscn -> exit 0; 17 passed checks, 0 failures; 720x1600 real Main render",
+    "docs/reports/visual-diffs/T045_hud_overhaul.png -> 1456x1636; raw T010 Android capture left, updated HUD right; PNG visually inspected",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T045/gate -> exit 0; 35 passed, 0 failed; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "Initial gate M07 class-cache failure resolved by normal Godot editor import; no source/test changes outside authorized scope",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "All existing MobileHUD public methods preserved; bind_player, open_menu, health/gold and world-boss signal bindings retained",
+    "Eight hotbar_1..hotbar_8 action bindings retained; no save or LAN schema changes",
+    "Settings -> GameMenu system page; bag -> existing inventory handler; gift -> events; dig -> existing auto-dig; shield -> hero info",
+    "No new production assets; existing asset-manifest IDs reused"
+  ],
+  "risks": [
+    "Arena/Chest countdown providers unavailable: framed --:--:-- placeholders, not invented countdowns",
+    "No existing guard activation handler: shield opens hero info, does not activate protection",
+    "Existing sword/action icon reused for dig, not exact pickaxe; gift routes to events, not a purchase shop",
+    "Accuracy is not exposed; nine-row layout uses dodge, crit and lifesteal as its three secondary rows",
+    "Whole-screen parity not claimed: original account/map/art state and Android OS navigation differ",
+    "Known harness warnings: XCreateIC/V-Sync, nested Player HUD fallback; suite ObjectDB leaks and expected save/discriminator fixtures documented in report",
+    "Seeded render freezes real scene for capture, but map boot-time events are not pixel-deterministic"
+  ],
+  "next_step_vi": "Điều phối viên review ảnh T045 và duyệt tích hợp; tách countdown/guard còn thiếu thành hợp đồng gameplay riêng."
+}

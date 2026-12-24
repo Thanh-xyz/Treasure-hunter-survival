@@ -1,0 +1,49 @@
+=== Emberfield Headless Test Suite (4.6.stable.official.89cea1439) ===
+[PASS] validate_ths_data.py
+[FAIL] ThsLogicTests (exit=1)
+       ERROR: Required object "rp_texture" is null.
+       ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+       ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+       ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+       ERROR: Required object "rp_texture" is null.
+       ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+       ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+       ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+       ERROR: Required object "rp_texture" is null.
+       SCRIPT ERROR: Invalid call. Nonexistent function 'hero_portrait' in base 'GDScript'.
+[PASS] CharacterPaperdollTest
+[PASS] SaveFixtureTests
+[PASS] ProvenanceTests
+[PASS] OverworldTests
+[PASS] CombatTests
+[FAIL] CompanionTests (exit=1)
+         FAIL: brown_bunny has real art
+       ERROR: Unable to open file: res://.godot/imported/tilemap_packed.png-91c5b7fe453a756905d0e7537c424daf.ctex.
+       ERROR: Failed loading resource: res://.godot/imported/tilemap_packed.png-91c5b7fe453a756905d0e7537c424daf.ctex.
+       ERROR: Failed loading resource: res://assets/tiny_creatures/Tilemap/tilemap_packed.png.
+         FAIL: shadow_bunny has real art
+       ERROR: Unable to open file: res://.godot/imported/tilemap_packed.png-91c5b7fe453a756905d0e7537c424daf.ctex.
+       ERROR: Failed loading resource: res://.godot/imported/tilemap_packed.png-91c5b7fe453a756905d0e7537c424daf.ctex.
+       ERROR: Failed loading resource: res://assets/tiny_creatures/Tilemap/tilemap_packed.png.
+         FAIL: snow_bunny has real art
+       [COMPANION TEST] 44 FAILED
+[PASS] BossTests
+[PASS] EquipmentSystemTests
+[PASS] WorldDataTests
+[PASS] SurvivalTests
+[PASS] InventoryTransactionTests
+[PASS] LegacySystemTests
+[FAIL] AppearanceTests (exit=1)
+         FAIL: stone_fire_3 uses a licensed pack icon
+       ERROR: Unable to open file: res://.godot/imported/ScrollIce.png-43a59cd444c5e11104d3ea4fe4e8beb9.ctex.
+       ERROR: Failed loading resource: res://.godot/imported/ScrollIce.png-43a59cd444c5e11104d3ea4fe4e8beb9.ctex.
+       ERROR: Failed loading resource: res://assets/ninja_adventure/Items/Scroll/ScrollIce.png.
+         FAIL: card_snow_titan uses a licensed pack icon
+       ERROR: Unable to open file: res://.godot/imported/ScrollEmpty.png-e3db3d480c2a7fe897f7731015ff5b44.ctex.
+       ERROR: Failed loading resource: res://.godot/imported/ScrollEmpty.png-e3db3d480c2a7fe897f7731015ff5b44.ctex.
+       ERROR: Failed loading resource: res://assets/ninja_adventure/Items/Scroll/ScrollEmpty.png.
+         FAIL: fragment_ash uses a licensed pack icon
+       [APPEARANCE TEST] 13 FAILED
+[PASS] ArtCatalogTests
+=== Summary: 13 passed, 3 failed ===
+Failed suites: ThsLogicTests CompanionTests AppearanceTests

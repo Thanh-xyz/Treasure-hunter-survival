@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8d9rendermapviewtest"]
+
+[ext_resource type="Script" path="res://tests/map_view_render_runner.gd" id="1_mapview"]
+
+[node name="MapViewRenderRunner" type="Node"]
+script = ExtResource("1_mapview")

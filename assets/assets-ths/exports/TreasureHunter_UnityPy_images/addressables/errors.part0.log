@@ -1,0 +1,26 @@
+Texture2D	CAB-e0d42f990cf0c6d73625de56098cc377	1989268046708617771	IsADirectoryError: [Errno 21] Is a directory: '/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/base/assets/aa/Android'
+Traceback (most recent call last):
+  File "/home/thanh/Documents/1.Projects/assets-ths/scripts/export_treasure_hunter_images.py", line 79, in export_source
+    image = data.image
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/UnityPy/classes/legacy_patch/Texture2D.py", line 11, in _Texture2d_get_image
+    return Texture2DConverter.get_image_from_texture2d(self)
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/UnityPy/export/Texture2DConverter.py", line 243, in get_image_from_texture2d
+    texture_2d.get_image_data(),
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/UnityPy/classes/legacy_patch/Texture2D.py", line 69, in _Texture2D_get_image_data
+    return get_resource_data(
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/UnityPy/helpers/ResourceReader.py", line 26, in get_resource_data
+    assets_file.load_dependencies(possible_names)
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/UnityPy/files/SerializedFile.py", line 367, in load_dependencies
+    self.environment.load_file(dependency, True)
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/UnityPy/environment.py", line 137, in load_file
+    file = self.fs.open(file, "rb")
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/fsspec/spec.py", line 1417, in open
+    f = self._open(
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/fsspec/implementations/local.py", line 216, in _open
+    return LocalFileOpener(path, mode, fs=self, **kwargs)
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/fsspec/implementations/local.py", line 393, in __init__
+    self._open()
+  File "/home/thanh/tools/unitypy/.venv/lib/python3.10/site-packages/fsspec/implementations/local.py", line 398, in _open
+    self.f = open(self.path, mode=self.mode)
+IsADirectoryError: [Errno 21] Is a directory: '/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/base/assets/aa/Android'
+

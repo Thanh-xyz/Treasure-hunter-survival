@@ -1,0 +1,450 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Identifier "EquipmentCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:45)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:46)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "t" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/items/item_database.gd:46)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:52)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:60)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:202)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:203)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "p" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/items/item_database.gd:203)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:204)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "tier" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/items/item_database.gd:204)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:206)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:207)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:207)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:209)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:214)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:220)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:221)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "e" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/items/item_database.gd:221)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:235)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:236)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:245)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:247)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_database.gd:253)
+ERROR: Failed to load script "res://sense/items/item_database.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Failed to instantiate an autoload, script 'res://sense/items/item_database.gd' does not inherit from 'Node'.
+   at: start (main/main.cpp:4407)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_data.gd:562)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "cap" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_data.gd:562)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_data.gd:670)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "result_id" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_data.gd:670)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_data.gd:675)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_data.gd:691)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_data.gd:157)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "rarity_key" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/items/item_data.gd:157)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_data.gd:161)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_data.gd:247)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_data.gd:252)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "sockets" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/items/item_data.gd:252)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/items/item_data.gd:286)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/ui/crafting/crafting_recipe.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/ui/crafting/recipe_database.gd:0)
+ERROR: Failed to load script "res://sense/ui/crafting/recipe_database.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:52)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:91)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:95)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:104)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:113)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:114)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:151)
+SCRIPT ERROR: Parse Error: Identifier "ThsCardDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:201)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "inst" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:201)
+SCRIPT ERROR: Parse Error: Identifier "ThsCardDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:242)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "cost" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:242)
+SCRIPT ERROR: Parse Error: Identifier "ThsCardDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:246)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "upgraded" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:246)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:284)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:309)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:313)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:314)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:315)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:316)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:461)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:478)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:483)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "rolled" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:483)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:488)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "diamonds" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:488)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:502)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "e" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:502)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:520)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "cost" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:520)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:542)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:546)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:548)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:589)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "cost" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:589)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:601)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:608)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:639)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "sockets" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:639)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:651)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:672)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:689)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:718)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:720)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:776)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "card_id" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:776)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:780)
+SCRIPT ERROR: Parse Error: Identifier "BossCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/game_state.gd:791)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "c" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/game_state.gd:791)
+ERROR: Failed to load script "res://sense/globals/game_state.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Failed to instantiate an autoload, script 'res://sense/globals/game_state.gd' does not inherit from 'Node'.
+   at: start (main/main.cpp:4407)
+SCRIPT ERROR: Parse Error: Identifier "EquipmentBalance" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:391)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:553)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:618)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:619)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:620)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:624)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "cap" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/save_service.gd:624)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:632)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:634)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:637)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:638)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "active_key" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/globals/save_service.gd:638)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:648)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:764)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:766)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:792)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:797)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:799)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:803)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:920)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:925)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:941)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/globals/save_service.gd:944)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/globals/quest_service.gd:0)
+ERROR: Failed to load script "res://sense/globals/quest_service.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Failed to instantiate an autoload, script 'res://sense/globals/save_service.gd' does not inherit from 'Node'.
+   at: start (main/main.cpp:4407)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/network/lan_session.gd:396)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "actual" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/network/lan_session.gd:396)
+SCRIPT ERROR: Parse Error: Identifier "StatusEffects" not declared in the current scope.
+          at: GDScript::reload (res://sense/network/lan_session.gd:419)
+SCRIPT ERROR: Parse Error: Could not find type "StatusEffects" in the current scope.
+          at: GDScript::reload (res://sense/network/lan_session.gd:420)
+SCRIPT ERROR: Parse Error: Could not find type "StatusEffects" in the current scope.
+          at: GDScript::reload (res://sense/network/lan_session.gd:425)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "dot" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/network/lan_session.gd:426)
+ERROR: Failed to load script "res://sense/network/lan_session.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Failed to instantiate an autoload, script 'res://sense/network/lan_session.gd' does not inherit from 'Node'.
+   at: start (main/main.cpp:4407)
+SCRIPT ERROR: Parse Error: Identifier "WorldBossClock" not declared in the current scope.
+          at: GDScript::reload (res://sense/main.gd:54)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "boss_clock" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/main.gd:54)
+ERROR: Failed to load script "res://sense/main.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:8)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:9)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:10)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:11)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:309)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:310)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:311)
+SCRIPT ERROR: Parse Error: Identifier "ArtCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/equipment_detail_panel.gd:312)
+ERROR: Failed to load script "res://sense/ui/inventory/equipment_detail_panel.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Attempt to open script 'res://sense/ui/augment/augment_panel.gd' resulted in error 'File not found'.
+   at: load_source_code (modules/gdscript/gdscript.cpp:1127)
+ERROR: Failed loading resource: res://sense/ui/augment/augment_panel.gd.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: res://sense/ui/gems/GemPanel.tscn:24 - Parse Error: [ext_resource] referenced non-existent resource at: res://sense/ui/augment/augment_panel.gd.
+   at: _printerr (scene/resources/resource_format_text.cpp:40)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_panel.gd:697)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_panel.gd:707)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_panel.gd:707)
+SCRIPT ERROR: Parse Error: Could not find type "GemPanel" in the current scope.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_panel.gd:745)
+ERROR: Failed to load script "res://sense/ui/inventory/inventory_panel.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+SCRIPT ERROR: Parse Error: Identifier "StatusEffects" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:207)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "statuses" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:207)
+SCRIPT ERROR: Parse Error: Could not find type "CharacterPaperdoll" in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:212)
+SCRIPT ERROR: Parse Error: Could not find type "CharacterPaperdoll" in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:306)
+SCRIPT ERROR: Parse Error: Identifier "ThsTitleDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:400)
+SCRIPT ERROR: Parse Error: Identifier "ThsTitleDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:402)
+SCRIPT ERROR: Parse Error: Identifier "PlayerAppearance" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:413)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "outfit" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:413)
+SCRIPT ERROR: Parse Error: Identifier "PlayerAppearance" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:417)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "new_frames" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:417)
+SCRIPT ERROR: Parse Error: Identifier "PlayerAppearance" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:425)
+SCRIPT ERROR: Parse Error: Identifier "PlayerAppearance" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:425)
+SCRIPT ERROR: Parse Error: Identifier "StatusEffects" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1016)
+SCRIPT ERROR: Parse Error: Identifier "StatusEffects" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1016)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "had" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1023)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "dot" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1024)
+SCRIPT ERROR: Parse Error: Identifier "StatusEffects" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1032)
+SCRIPT ERROR: Parse Error: Identifier "MountVisual" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1489)
+SCRIPT ERROR: Parse Error: Identifier "ThsTitleDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1642)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "rolled" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1642)
+SCRIPT ERROR: Parse Error: Identifier "ThsTitleDatabase" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1647)
+SCRIPT ERROR: Parse Error: Identifier "MountVisual" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1692)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "look" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1692)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1706)
+SCRIPT ERROR: Parse Error: Identifier "CompanionCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1738)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "cfg" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/player.gd:1738)
+ERROR: Failed to load script "res://sense/entities/player/player.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:138)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:140)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:142)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:144)
+SCRIPT ERROR: Parse Error: Identifier "ThsEnums" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:146)
+SCRIPT ERROR: Parse Error: Identifier "GemCatalog" not declared in the current scope.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:153)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "actual_damage" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/entities/player/character_stats.gd:153)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/ui/hud/hud.gd:0)
+ERROR: Failed to load script "res://sense/ui/hud/hud.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:60)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:64)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:68)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:72)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:76)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:80)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:86)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:91)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_item' in base 'Nil'.
+          at: CraftingRecipe.validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+          GDScript backtrace (most recent call first):
+              [0] validate_catalog (res://sense/ui/crafting/crafting_recipe.gd:100)
+              [1] register_recipe (res://sense/ui/crafting/recipe_database.gd:47)
+              [2] _add_recipe (res://sense/ui/crafting/recipe_database.gd:112)
+              [3] _create_recipes (res://sense/ui/crafting/recipe_database.gd:96)
+              [4] _ready (res://sense/ui/crafting/recipe_database.gd:21)
+SCRIPT ERROR: Invalid access to property or key 'collection_changed' on a base object of type 'Nil'.
+          at: _ready (res://sense/globals/quest_service.gd:31)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://sense/globals/quest_service.gd:31)
+ERROR: Parameter "t" is null.
+   at: texture_2d_get (./servers/rendering/dummy/storage/texture_storage.h:106)
+   GDScript backtrace (most recent call first):
+       [0] _save_capture (res://tests/render_startup_gate.gd:34)
+       [1] _capture (res://tests/render_startup_gate.gd:18)
+SCRIPT ERROR: Cannot call method 'save_png' on a null value.
+          at: _save_capture (res://tests/render_startup_gate.gd:35)
+          GDScript backtrace (most recent call first):
+              [0] _save_capture (res://tests/render_startup_gate.gd:35)
+              [1] _capture (res://tests/render_startup_gate.gd:18)

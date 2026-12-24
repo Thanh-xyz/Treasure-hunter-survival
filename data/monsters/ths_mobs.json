@@ -1,0 +1,467 @@
+[
+  {
+    "card_id": 33,
+    "name": "Turtle",
+    "rare_type": 0,
+    "reward_description": "25 Gold / Common Equipment",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Turtle",
+    "zone": "Green Zone"
+  },
+  {
+    "card_id": 34,
+    "name": "Snailu",
+    "rare_type": 0,
+    "reward_description": "50 Gold / Rare Equipment",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Snailu",
+    "zone": "Green Zone"
+  },
+  {
+    "card_id": 37,
+    "name": "Mosqui",
+    "rare_type": 0,
+    "reward_description": "70 Gold / Epic Equipment",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Mosqui",
+    "zone": "Green Zone"
+  },
+  {
+    "card_id": 36,
+    "name": "Astromophy",
+    "rare_type": 0,
+    "reward_description": "100 Gold / Legendary Equipment",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Astromophy",
+    "zone": "Green Zone"
+  },
+  {
+    "card_id": 51,
+    "name": "Spider Overlord",
+    "rare_type": 0,
+    "reward_description": "2 Diamond / Legendary Potion",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Spider Overlord",
+    "zone": "Green Zone (Camp Fire)"
+  },
+  {
+    "card_id": 52,
+    "name": "Devouring Blossom",
+    "rare_type": 0,
+    "reward_description": "2 Diamond / Legendary Potion",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Devouring Blossom",
+    "zone": "Green Zone (Camp Fire)"
+  },
+  {
+    "card_id": 53,
+    "name": "Orc Warlord",
+    "rare_type": 0,
+    "reward_description": "3 Diamond / 3 Legendary Potion",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Orc Warlord",
+    "zone": "Green Zone (Camp Fire)"
+  },
+  {
+    "card_id": 209,
+    "name": "Monoevil",
+    "rare_type": 0,
+    "reward_description": "100 Gold / 1 Epic Legendary",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Mono evil",
+    "zone": "Gray Zone"
+  },
+  {
+    "card_id": 210,
+    "name": "Slither",
+    "rare_type": 0,
+    "reward_description": "200 Gold / Legendary Potion",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Slither",
+    "zone": "Gray Zone"
+  },
+  {
+    "card_id": 212,
+    "name": "Graveling",
+    "rare_type": 0,
+    "reward_description": "150 Gold / Rare Ingredient",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Graveling",
+    "zone": "Gray Zone"
+  },
+  {
+    "card_id": 211,
+    "name": "Spectre",
+    "rare_type": 0,
+    "reward_description": "1 Diamond / Epic Ingredient",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Spectre",
+    "zone": "Gray Zone"
+  },
+  {
+    "card_id": 617,
+    "name": "WhiteWolf",
+    "rare_type": 0,
+    "reward_description": "3 Diamond / Rare /30% receive Epic Ingredient",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 5
+      }
+    ],
+    "wiki_name": "White Wolf",
+    "zone": "Ice Zone"
+  },
+  {
+    "card_id": 618,
+    "name": "SnowBear",
+    "rare_type": 0,
+    "reward_description": "2 Diamond / Rare Ingredient",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      }
+    ],
+    "wiki_name": "Snow Bear",
+    "zone": "Ice Zone"
+  },
+  {
+    "card_id": 615,
+    "name": "SnowCow",
+    "rare_type": 0,
+    "reward_description": "3 Diamond / Rare Ingredient",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 28
+      }
+    ],
+    "wiki_name": "Snow Cow",
+    "zone": "Ice Zone"
+  },
+  {
+    "card_id": 616,
+    "name": "SnowMammoth",
+    "rare_type": 0,
+    "reward_description": "5 Shard / Epic Ingredient",
+    "stats": [
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 0
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 1
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 2
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 3
+      },
+      {
+        "max_value": 0.0,
+        "min_value": 0.0,
+        "stat_type": 28
+      }
+    ],
+    "wiki_name": "Snow Mammoth",
+    "zone": "Ice Zone"
+  }
+]

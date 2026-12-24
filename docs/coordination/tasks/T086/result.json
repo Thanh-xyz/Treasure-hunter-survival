@@ -1,0 +1,38 @@
+{
+  "task_id": "T086",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm bridge Final War thuần static: 10 thẻ, 3 giai đoạn, 2 nhóm thưởng; icon PNG xác minh qua catalog, giữ nguyên ID thưởng và các trường chưa công bố. Test riêng 94 checks/0 failures; strict gate 52 passed/0 failed, không SCRIPT ERROR hay Parse Error. Không đổi save/protocol v8.",
+  "proposal_vi": "Agent 7 có thể nối UI qua ba API mới; bracket_count/tier_count là số nhóm thưởng, không phải số phe. Giữ lịch sự kiện null và trạng thái unpublished_on_wiki; icon generic chỉ là dấu mục, không phải ảnh thưởng chính xác. Không dùng thẻ để cấp thưởng hoặc kích hoạt sự kiện.",
+  "files_changed": [
+    "sense/systems/final_war/ths_final_war_presentation_bridge.gd",
+    "tests/ThsFinalWarPresentationBridgeTests.tscn",
+    "tests/ths_final_war_presentation_bridge_tests.gd",
+    "tools/run_all_tests.sh",
+    "docs/coordination/tasks/T086/report.md",
+    "docs/coordination/tasks/T086/result.json"
+  ],
+  "evidence": [
+    "Isolated XDG Godot 4.6 targeted scene -> exit 0; 94 checks, 0 failures; /tmp/opencode/T086-target/target.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T086-tests -> exit 0; 52 passed, 0 failed; /tmp/opencode/T086-gate.log",
+    "Scan 53 logs (52 gate + targeted) -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0",
+    "Static review -> 51 unique registered Godot suites + data validator; no state/clock/RNG dependencies; SAVE_VERSION and PROTOCOL_VERSION remain 8"
+  ],
+  "handoff_contracts": [
+    "ThsFinalWarPresentationBridge at res://sense/systems/final_war/ths_final_war_presentation_bridge.gd: pure static APIs, no signals or state mutations.",
+    "get_final_war_overview() -> Dictionary: detached rules/provenance, phase_count=3, bracket_count=tier_count=2 (reward groups), event_calendar=null; schedule_status/points_status/reward_formula_status=unpublished_on_wiki.",
+    "get_final_war_cards() -> Array[Dictionary]: detached {id,title,subtitle,icon_path,details:Array[String],source_status:published_wiki}; IDs overview, entry, mechanics, phase_preparation, phase_siege, phase_rewards, capture, victory, rewards_top_1, rewards_top_2_12. Published sections retain explicit unknown-field caveats. Icon markers/fallback resolve through sprite catalog; reward IDs remain exact, never grants.",
+    "verify_final_war_icons() -> Dictionary {ok:bool,total:int,missing:Array[String]}: verifies every card icon is an existing res:// PNG; total counts cards, not unique paths."
+  ],
+  "risks": [
+    "Lịch, điểm, công thức thưởng và chi tiết chưa công bố được giữ unknown/null; không suy diễn từ ví dụ season 34.",
+    "Icon mục/fallback generic có chủ ý; UI wiring và kiểm chứng hình ảnh nằm ngoài phạm vi.",
+    "Gate có cảnh báo leak/resource/HUD và diagnostic fixture hiện hữu; liệt kê trong report.md, không có lỗi GDScript. Các thay đổi .import/UID không thuộc task đã có sẵn và được loại khỏi commit."
+  ],
+  "next_step_vi": "Coordinator duyệt commit và bàn giao ba API cho Agent 7 nối UI Final War."
+}

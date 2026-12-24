@@ -1,0 +1,266 @@
+{
+  "buildings": [
+    {
+      "booty": "",
+      "name": "Main Building",
+      "reward": "Attack to competitor's main building, get 10% diamonds",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Attacks intruders entering the village.",
+      "name": "Archer Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Heals clan members.",
+      "name": "Totem",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Stores equipment and materials.",
+      "name": "Storage",
+      "reward": "When breaking warehouse, there is a chance to receive items in the warehouse.",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Alerts when there is an intruder.",
+      "name": "Watch Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Mines unlimited resources (each area has only one type of material).",
+      "name": "Ingredient Miner",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Transports goods.",
+      "name": "Merchandise Building",
+      "reward": "When merchandise horse moved, competitor attack successful. If the competitor has clan, get Clan Diamond &#x26; Clan Score. The rewards (diamond, score clan) will be accumulated when the merchandise horse is not destroyed.",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Produces diamonds for the clan.",
+      "name": "Diamond Miner",
+      "reward": "When diamond miner is attacked, the competitor gets 5% diamond",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Adds trophy points for a limited time. Rain of explosives",
+      "name": "Tower Trophy",
+      "reward": "After a certain time, the trophy will increase depending on hit speed.",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Enhances Clan defense with explosive rain.",
+      "name": "Cannon Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Applies Ice effects when enemies attack",
+      "name": "Frost Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Applies Winds effects when enemies attack",
+      "name": "Cyclone Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Applies Poison effects when enemies attack",
+      "name": "Venom Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Receive random stats buff",
+      "name": "Blessing Tower",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Hatches Eggs into Pets.",
+      "name": "Pet Stable",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Mines gold located in this zone.",
+      "name": "Gold Miner",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    },
+    {
+      "booty": "Crafts offensive or defensive units (Siege and Traps) to suit your Clan's strategy.",
+      "name": "Forge",
+      "reward": "",
+      "source_confidence": "exact",
+      "source_section": "Buildings Table (clan.md)"
+    }
+  ],
+  "buildings_count": 17,
+  "clan_trophies_granted_from_viking": 0,
+  "clan_trophy_rules": {
+    "daily_loss_without_village": {
+      "loss_per_day": 2,
+      "time_utc": "00:00",
+      "trophy_threshold": 30
+    },
+    "daily_quest_all_milestones": 1,
+    "destroy_enemy_main_building": {
+      "gain": 1,
+      "loss": 1,
+      "max_trophy_difference": 20,
+      "requires_own_village": true
+    },
+    "self_village_destroyed_by_leader_cap": 120,
+    "trophy_tower_built": 1
+  },
+  "creation_cost_diamonds": 10,
+  "event_trophy_rewards": {
+    "Area_Clash": {
+      "top1": 10,
+      "top2": 8,
+      "top3": 6,
+      "top4": 4,
+      "top5_10": 2
+    },
+    "Clan_Arena": {
+      "reg_cost_clan_diamond": 10,
+      "top1": 10,
+      "top2": 8,
+      "top3": 6,
+      "top4": 4,
+      "top5_10": 2
+    },
+    "Clan_Merchandise": {
+      "top1": 5,
+      "top2": 4,
+      "top3": 3,
+      "top4": 2,
+      "top5_10": 1
+    },
+    "Clan_Raid": {
+      "top1": 20,
+      "top2": 15,
+      "top3": 10,
+      "top4": 5,
+      "top5_10": 1
+    },
+    "Undead_TRex": {
+      "top1": 5,
+      "top2": 4,
+      "top3": 3,
+      "top4": 2,
+      "top5_20": 1
+    },
+    "Viking_Rush": {
+      "top1": 5,
+      "top2": 4,
+      "top3": 3,
+      "top4": 3,
+      "top5_10": 1
+    }
+  },
+  "final_hit_allowed_roles": [
+    "Leader",
+    "Co-leader"
+  ],
+  "main_building_royalty": {
+    "approx_hits_to_capture": 4,
+    "hit_reduction": 5,
+    "max": 20,
+    "recovery_rate_per_hour": 1
+  },
+  "protection_shield": {
+    "active_shield_duration_hours": 6,
+    "cost_currency": "Diamond",
+    "min_clan_level": 10,
+    "prep_duration_hours": 6,
+    "requires_village": true,
+    "total_duration_hours": 12
+  },
+  "provenance": {
+    "confidence": "exact",
+    "source": "docs/wiki_cache/clan.md"
+  },
+  "siege_units": [
+    {
+      "description": "Siege unit that launches projectiles at enemy Clan buildings from range.",
+      "name": "Catapult",
+      "source_confidence": "exact",
+      "source_section": "Siege Table (clan.md)"
+    },
+    {
+      "description": "Flying Siege unit. Only Archer Towers can attack it.",
+      "name": "Balloon",
+      "source_confidence": "exact",
+      "source_section": "Siege Table (clan.md)"
+    }
+  ],
+  "siege_units_count": 2,
+  "total_clan_entities_count": 24,
+  "traps": [
+    {
+      "effect": "Applies the Fire effect to enemies caught in the blast.",
+      "name": "Fire Trap",
+      "source_confidence": "exact",
+      "source_section": "Traps Table (clan.md)"
+    },
+    {
+      "effect": "Applies the Freeze effect to enemies caught in the blast.",
+      "name": "Freeze Trap",
+      "source_confidence": "exact",
+      "source_section": "Traps Table (clan.md)"
+    },
+    {
+      "effect": "Applies the Poison effect to enemies caught in the blast.",
+      "name": "Poison Trap",
+      "source_confidence": "exact",
+      "source_section": "Traps Table (clan.md)"
+    },
+    {
+      "effect": "Applies the Wind effect to enemies caught in the blast.",
+      "name": "Wind Trap",
+      "source_confidence": "exact",
+      "source_section": "Traps Table (clan.md)"
+    },
+    {
+      "effect": "Deals direct damage to enemies caught in the blast.",
+      "name": "Bomb Trap",
+      "source_confidence": "exact",
+      "source_section": "Traps Table (clan.md)"
+    }
+  ],
+  "traps_count": 5,
+  "unlock_day": 7,
+  "viking_village_destroy_reward_diamonds": 100,
+  "viking_village_is_pve": true,
+  "village_occupation_required_score": 5000,
+  "village_plunder": {
+    "attacker_diamond_gain_pct": 5.0,
+    "defender_diamond_lost_pct": 10.0
+  }
+}

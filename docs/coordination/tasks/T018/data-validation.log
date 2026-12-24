@@ -1,0 +1,21 @@
+=== Validating Synchronized THS Datasets ===
+Cards: 3752 valid records, source equivalence verified, 0 duplicates, 51 bosses, 23 clan bosses
+INFO: Verified tracked upstream duplicate box ID 38 (rare_type 0 vs 1)
+Boxes: 835 valid records, source equivalence verified, 834 unique IDs
+Quests: 567 valid records, source equivalence verified, 13 categories, 39 types
+Items: 121 valid records, source equivalence verified, 0 duplicates
+Titles: 149 valid records, source equivalence verified, 0 duplicates
+INFO: Verified tracked upstream duplicate currency ID 22 (TeamBattle Kill Point vs Announcement)
+Currencies: 57 valid records, source equivalence verified, 56 unique IDs
+Ingredients: 30 valid records, honest unresolved metadata verified
+Mobs: 15 valid records, foreign keys verified
+Bosses: 15 major bosses, 51 total boss cards verified
+Card subsets: 84 mounts, 124 pets, 103 artifacts verified
+Clan: verified with 17 buildings, 5 traps, 2 siege units (total 24 entities)
+Viking Village: verified with 9 units and 2 buildings without fabricated stats
+Arena: verified with authentic 120s match duration, scoring and 4 schedules
+Final War: verified with 200k defender budget and 3 phases
+VIP: verified without fabricated tier rewards
+World Objects: 9 square blocks validated, unsupported chests excluded
+Manifest: 25 provenance entries, multi-source coverage and SHA-256 hashes verified
+=== Validation Result: 0 Errors, 2 Warnings ===

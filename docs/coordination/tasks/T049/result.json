@@ -1,0 +1,35 @@
+{
+  "task_id": "T049",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã bổ sung sweep tương thích save và tích hợp cho Gear, Leaderboards/Progression, MetaRuntime và SpriteCatalog; giữ nguyên các nhóm/assertion có sẵn, không sửa runtime/save/LAN. Hai suite đích đều 0 lỗi; strict gate 37/37, 0 SCRIPT ERROR/Parse Error.",
+  "proposal_vi": "Tích hợp thay đổi test-only sau review. Bằng chứng hiện bao phủ controller thuần và rollback lệnh không hợp lệ; không khẳng định đã kiểm chứng transport LAN hay persistence của trạng thái transient.",
+  "files_changed": [
+    "tests/ths_save_compatibility_tests.gd",
+    "tests/ths_meta_integration_tests.gd",
+    "docs/coordination/tasks/T049/report.md",
+    "docs/coordination/tasks/T049/result.json"
+  ],
+  "evidence": [
+    "ThsSaveCompatibilityTests.tscn isolated XDG run -> exit 0; 245 APIs, 709 round-trips, 675956 assertions, 0 failures",
+    "ThsMetaIntegrationTests.tscn isolated XDG run -> exit 0; 12 groups, 514 mutation cases, 13594 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T049/gate-final -> exit 0; 37 passed, 0 failed",
+    "/tmp/opencode/T049/gate-final diagnostic scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "ThsGearProgressionService.get_all_cards/get_card/get_card_stat_bounds remain source-derived read APIs",
+    "ThsLeaderboardsProgressionService.rank_entries/evaluate_quest_progress remain local evaluators and grant no rewards",
+    "ThsMetaRuntimeController.export_snapshot/import_snapshot/dispatch_command remain trusted transient runtime APIs, not RPC or SaveService schema",
+    "ThsSpriteCatalogService.get_card_presentation returns verified icon paths and detached presentation data"
+  ],
+  "risks": [
+    "Runtime controller validation is pure same-process coverage; no LAN transport integration or transient-state persistence is claimed.",
+    "Pre-existing unrelated untracked task and UID files remain untouched."
+  ],
+  "next_step_vi": "Review và tích hợp commit test-only trên worker/meta/base."
+}

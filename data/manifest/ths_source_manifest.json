@@ -1,0 +1,704 @@
+[
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Cards & Equipment",
+    "notes": "Full equipment and card catalog synchronized from authorized source.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (3752 records)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (3752 records)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/cards/ths_cards.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 3752
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "tracked_upstream_duplicate",
+    "domain": "Boxes & Loot Tables",
+    "notes": "Upstream Box ID 38 contains 2 entries (rare_type 0 vs 1), preserved verbatim with discriminator access.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Box.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Box.json (835 records)",
+    "source_sha256": "60a13687f51cb8122a65c8c96ccca5def1a9533ac19fdf83adcd15cdf5f42983",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Box.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Box.json (835 records)",
+        "source_sha256": "60a13687f51cb8122a65c8c96ccca5def1a9533ac19fdf83adcd15cdf5f42983",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/boxes/ths_boxes.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 835
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Quests & Missions",
+    "notes": "Complete quest milestones, conditions and rewards synchronized from authentic config.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Quest.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Quest.json (567 records)",
+    "source_sha256": "d97a57a02bcd4940e0bc271c1d41eca0d443c05370e78d535e56ca6188161f8d",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Quest.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Quest.json (567 records)",
+        "source_sha256": "d97a57a02bcd4940e0bc271c1d41eca0d443c05370e78d535e56ca6188161f8d",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/quests/ths_quests.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 567
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Items & Economy",
+    "notes": "Consumables, currencies, chests and special tokens synchronized from authentic source.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Item.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Item.json (121 records)",
+    "source_sha256": "77ba1f7220f34da5198c0b3fc0620281a52137f54870f25b12b46a3c34a5247e",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Item.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Item.json (121 records)",
+        "source_sha256": "77ba1f7220f34da5198c0b3fc0620281a52137f54870f25b12b46a3c34a5247e",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/items/ths_items.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 121
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Character Titles",
+    "notes": "Character titles with stat bonuses and unlock criteria synchronized from authentic source.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/CharacterTitle.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "CharacterTitle.json (149 records)",
+    "source_sha256": "20a0cd77c99648017b540ad410c32c9770a45c2e169f11e64cdecb0bef3f835d",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/CharacterTitle.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "CharacterTitle.json (149 records)",
+        "source_sha256": "20a0cd77c99648017b540ad410c32c9770a45c2e169f11e64cdecb0bef3f835d",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/titles/ths_titles.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 149
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "tracked_upstream_duplicate",
+    "domain": "Currencies",
+    "notes": "Currency definitions and base exchange ratios synchronized from authentic source. Duplicate Currency ID 22 preserved with discriminator.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Currency.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Currency.json (57 records)",
+    "source_sha256": "55043ef44d696188ba60a8b6d0d23e6ef172f87717915cbe08a5b60ae0d50bac",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Currency.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Currency.json (57 records)",
+        "source_sha256": "55043ef44d696188ba60a8b6d0d23e6ef172f87717915cbe08a5b60ae0d50bac",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/currencies/ths_currencies.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 57
+  },
+  {
+    "confidence": "unresolved_entities_present",
+    "conflict_status": "unresolved_entities_present",
+    "domain": "Ingredients",
+    "notes": "25 stones matched exactly to wiki; Stones 27-30 and Card 358 preserved as config_only with zero fabricated values.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/ingredient.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "ingredient.md (Ingredients table: 25 rows)",
+    "source_sha256": "f369e20c112b17a62af04a7d66ad9bdf0ece42a0eaa48f39dc78fb8f7da569b4",
+    "source_url": "https://wiki.treasurehunter.asia/game/ingredient.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/ingredient.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "ingredient.md (Ingredients table: 25 rows)",
+        "source_sha256": "f369e20c112b17a62af04a7d66ad9bdf0ece42a0eaa48f39dc78fb8f7da569b4",
+        "source_url": "https://wiki.treasurehunter.asia/game/ingredient.md"
+      },
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType == 15, 30 stone records)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/ingredients/ths_ingredients.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 30
+  },
+  {
+    "confidence": "approximate",
+    "conflict_status": "approximate_numbers",
+    "domain": "Monsters",
+    "notes": "15 overworld monsters with min/max HP/damage ranges from wiki table and resolved Card.json IDs.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/mobs.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "mobs.md (Overworld monsters table: 15 rows)",
+    "source_sha256": "87e847210b6fa93fbf5f7ef07178531d2a2ff2b0d4ac60a1a284e18ae94a4f01",
+    "source_url": "https://wiki.treasurehunter.asia/game/mobs.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/mobs.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "mobs.md (Overworld monsters table: 15 rows)",
+        "source_sha256": "87e847210b6fa93fbf5f7ef07178531d2a2ff2b0d4ac60a1a284e18ae94a4f01",
+        "source_url": "https://wiki.treasurehunter.asia/game/mobs.md"
+      },
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType == 12, 15 mob records)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/monsters/ths_mobs.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 15
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Bosses",
+    "notes": "All 51 boss cards in canonical schema and 15 major bosses with wiki names, card IDs, and authentic rewards.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/boss.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "boss.md (Major bosses table: 15 entries)",
+    "source_sha256": "85f02d44c4630dc7b7d4b70b24c56c5d8ff8303cb489ea32ee4e7d1313fb6ba8",
+    "source_url": "https://wiki.treasurehunter.asia/game/boss.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/boss.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "boss.md (Major bosses table: 15 entries)",
+        "source_sha256": "85f02d44c4630dc7b7d4b70b24c56c5d8ff8303cb489ea32ee4e7d1313fb6ba8",
+        "source_url": "https://wiki.treasurehunter.asia/game/boss.md"
+      },
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (isBoss == true, 51 boss cards)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/bosses/ths_bosses.json",
+    "target_record_selector": ["all_boss_cards"],
+    "target_record_count": 51
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Companions (Mounts)",
+    "notes": "84 mounts synchronized directly from Card.json.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (equipmentType == 9, 84 mount cards)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType == 9, 84 mount cards)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/companions/ths_mounts.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 84
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Companions (Pets)",
+    "notes": "124 pets synchronized directly from Card.json.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (equipmentType == 11, 124 pet cards)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType == 11, 124 pet cards)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/companions/ths_pets.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 124
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Artifacts",
+    "notes": "103 artifacts synchronized directly from Card.json.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (equipmentType == 14, 103 artifact cards)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType == 14, 103 artifact cards)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/artifacts/ths_artifacts.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 103
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Daily Activities",
+    "notes": "21 scheduled world events with exact UTC Asia and EU/US timings.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/daily-activities.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "daily-activities.md (Daily Activities table: 21 activities)",
+    "source_sha256": "42fb88dfb678b339431b81b179e0e7d6cfe27472245ce10602e41ccb3c3fae66",
+    "source_url": "https://wiki.treasurehunter.asia/game/daily-activities.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/daily-activities.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "daily-activities.md (Daily Activities table: 21 activities)",
+        "source_sha256": "42fb88dfb678b339431b81b179e0e7d6cfe27472245ce10602e41ccb3c3fae66",
+        "source_url": "https://wiki.treasurehunter.asia/game/daily-activities.md"
+      }
+    ],
+    "target_file": "data/events/ths_daily_activities.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 21
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Game Events",
+    "notes": "98 calendar and game events synchronized from authentic config.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/GameEvent.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "GameEvent.json (98 events)",
+    "source_sha256": "42111c36e33d5eae7c2a9e71009e5b09b582152c7b1d8db62405dcfe8205c329",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/GameEvent.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "GameEvent.json (98 events)",
+        "source_sha256": "42111c36e33d5eae7c2a9e71009e5b09b582152c7b1d8db62405dcfe8205c329",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/events/ths_game_events.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 98
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Clan System",
+    "notes": "Clan rules and entities: 17 buildings, 5 traps, 2 siege units parsed from authentic clan.md tables.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/clan.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "clan.md (Prose rules + 17 buildings, 5 traps, 2 siege units)",
+    "source_sha256": "0f5021fd8068dbf60e519d232e1b326ab90c9241c34fea68567817d6e4e73d55",
+    "source_url": "https://wiki.treasurehunter.asia/game/clan.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/clan.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "clan.md (Prose rules + 17 buildings, 5 traps, 2 siege units)",
+        "source_sha256": "0f5021fd8068dbf60e519d232e1b326ab90c9241c34fea68567817d6e4e73d55",
+        "source_url": "https://wiki.treasurehunter.asia/game/clan.md"
+      }
+    ],
+    "target_file": "data/clan/ths_clan.json",
+    "target_record_selector": ["buildings", "traps", "siege_units"],
+    "target_record_count": 24
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Viking Village",
+    "notes": "Viking event rules and entities: 9 units and 2 buildings parsed directly from wiki table.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/viking.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "viking.md (9 units and 2 buildings)",
+    "source_sha256": "70db6b42b9f9e0d27102f975b7a98a2d51bf8a73db1094efd8417565bdec2074",
+    "source_url": "https://wiki.treasurehunter.asia/game/viking.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/viking.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "viking.md (9 units and 2 buildings)",
+        "source_sha256": "70db6b42b9f9e0d27102f975b7a98a2d51bf8a73db1094efd8417565bdec2074",
+        "source_url": "https://wiki.treasurehunter.asia/game/viking.md"
+      }
+    ],
+    "target_file": "data/viking/ths_viking.json",
+    "target_record_selector": ["units", "buildings"],
+    "target_record_count": 11
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Arena & PvP",
+    "notes": "PvP & Clan Arena rules, points, schedules and achievement reward parsed from authentic arena.md.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/arena.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "arena.md (PvP, Clan Arena rules, Event Times & Points tables)",
+    "source_sha256": "1d45ebd5428baa9626be6be32abe393bd02d688a9c40a967a3f3bf2f751fef8f",
+    "source_url": "https://wiki.treasurehunter.asia/game/arena.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/arena.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "arena.md (PvP, Clan Arena rules, Event Times & Points tables)",
+        "source_sha256": "1d45ebd5428baa9626be6be32abe393bd02d688a9c40a967a3f3bf2f751fef8f",
+        "source_url": "https://wiki.treasurehunter.asia/game/arena.md"
+      }
+    ],
+    "target_file": "data/arena/ths_arena.json",
+    "target_record_selector": ["event_schedules"],
+    "target_record_count": 4
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Final War",
+    "notes": "Faction war rules: 3 phases, defender budget, victory conditions and rank rewards parsed from authentic final-war.md.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/final-war.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "final-war.md (Mechanics, 3 Phases, Brawl rules & Rewards)",
+    "source_sha256": "d6cdb0db9c8763169f845dd9c285ca20db16c43ca2e9ddcaeda0f7e6621c5850",
+    "source_url": "https://wiki.treasurehunter.asia/game/final-war.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/final-war.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "final-war.md (Mechanics, 3 Phases, Brawl rules & Rewards)",
+        "source_sha256": "d6cdb0db9c8763169f845dd9c285ca20db16c43ca2e9ddcaeda0f7e6621c5850",
+        "source_url": "https://wiki.treasurehunter.asia/game/final-war.md"
+      }
+    ],
+    "target_file": "data/final_war/ths_final_war.json",
+    "target_record_selector": ["phases"],
+    "target_record_count": 3
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "VIP System",
+    "notes": "VIP feature rules and seasonal documented items parsed from authentic vip.md.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/vip.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "vip.md (Rules, Categories, and Seasonal documented rewards)",
+    "source_sha256": "a134782ccb2763b1873d27d9cf30ab0993b57c55041d1b2161824624f67cb341",
+    "source_url": "https://wiki.treasurehunter.asia/game/vip.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/vip.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "vip.md (Rules, Categories, and Seasonal documented rewards)",
+        "source_sha256": "a134782ccb2763b1873d27d9cf30ab0993b57c55041d1b2161824624f67cb341",
+        "source_url": "https://wiki.treasurehunter.asia/game/vip.md"
+      }
+    ],
+    "target_file": "data/vip/ths_vip.json",
+    "target_record_selector": ["seasons_documented"],
+    "target_record_count": 6
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Season Events",
+    "notes": "Seasonal milestone progression and tier reward tables synchronized from authentic config.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/SeasonEventReward.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "SeasonEventReward.json (8 seasons)",
+    "source_sha256": "18df24980a72e031af6ec5a02728f89aebe215427bbe8eb2c090979d8c5cf4ee",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/SeasonEventReward.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "SeasonEventReward.json (8 seasons)",
+        "source_sha256": "18df24980a72e031af6ec5a02728f89aebe215427bbe8eb2c090979d8c5cf4ee",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/events/ths_season_events.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 8
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Skins",
+    "notes": "636 character customization skins: 112 body, 146 eyes, 128 face hair, 250 hair synchronized from Card.json.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (equipmentType in [0, 1, 7, 8], 636 skins)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType in [0, 1, 7, 8], 636 skins)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/skins/ths_skins.json",
+    "target_record_selector": ["body", "eyes", "face_hair", "hair"],
+    "target_record_count": 636
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Collections",
+    "notes": "2159 collection milestone records synchronized from Card.json.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (equipmentType in [23, 24, 25, 33, 34, 35], 2159 collections)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType in [23, 24, 25, 33, 34, 35], 2159 collections)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/collections/ths_collections.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 2159
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Cosmetics",
+    "notes": "81 cosmetic records: 65 avatar frames and 16 emojis synchronized from Card.json.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/Card.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "Card.json (equipmentType in [32, 36], 65 frames, 16 emojis)",
+    "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/Card.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "Card.json (equipmentType in [32, 36], 65 frames, 16 emojis)",
+        "source_sha256": "2a4bd7ef507ead297670fd0f796f2abab713f3e9d48b6ab04f80fc530b8c9a76",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/cosmetics/ths_cosmetics.json",
+    "target_record_selector": ["avatar_frames", "emojis"],
+    "target_record_count": 81
+  },
+  {
+    "confidence": "exact",
+    "conflict_status": "none",
+    "domain": "Leaderboards",
+    "notes": "44 ranking board configurations synchronized from authentic config.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "configs/LeaderboardConfig.json",
+    "source_kind": "licensed_config",
+    "source_last_modified": "2026-11-04T19:13:00Z",
+    "source_selector": "LeaderboardConfig.json (44 leaderboards)",
+    "source_sha256": "24fb91722f8bfd4ccfb808972ad00372b6538735df4a3f01572a550d83070231",
+    "source_url": null,
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "configs/LeaderboardConfig.json",
+        "source_kind": "licensed_config",
+        "source_last_modified": "2026-11-04T19:13:00Z",
+        "source_selector": "LeaderboardConfig.json (44 leaderboards)",
+        "source_sha256": "24fb91722f8bfd4ccfb808972ad00372b6538735df4a3f01572a550d83070231",
+        "source_url": null
+      }
+    ],
+    "target_file": "data/leaderboards/ths_leaderboards.json",
+    "target_record_selector": ["$"],
+    "target_record_count": 44
+  },
+  {
+    "confidence": "approximate",
+    "conflict_status": "approximate_numbers",
+    "domain": "World Objects",
+    "notes": "Square blocks parsed from object.md; unsupported chests excluded from wiki dataset.",
+    "retrieved_at": "2026-11-11T08:00:00Z",
+    "source_file": "docs/wiki_cache/object.md",
+    "source_kind": "wiki",
+    "source_last_modified": "2026-11-11T15:20:00Z",
+    "source_selector": "object.md (Square Blocks table: 9 blocks)",
+    "source_sha256": "e56e065ee3154d556802177255d0b27ef24310f7f0a49441a184ea0b56c5b286",
+    "source_url": "https://wiki.treasurehunter.asia/game/object.md",
+    "sources": [
+      {
+        "retrieved_at": "2026-11-11T08:00:00Z",
+        "source_file": "docs/wiki_cache/object.md",
+        "source_kind": "wiki",
+        "source_last_modified": "2026-11-11T15:20:00Z",
+        "source_selector": "object.md (Square Blocks table: 9 blocks)",
+        "source_sha256": "e56e065ee3154d556802177255d0b27ef24310f7f0a49441a184ea0b56c5b286",
+        "source_url": "https://wiki.treasurehunter.asia/game/object.md"
+      }
+    ],
+    "target_file": "data/world/ths_objects.json",
+    "target_record_selector": ["square_blocks"],
+    "target_record_count": 9
+  }
+]

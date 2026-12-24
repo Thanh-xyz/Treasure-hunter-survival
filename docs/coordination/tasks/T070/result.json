@@ -1,0 +1,37 @@
+{
+  "task_id": "T070",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã thêm ThsPlayerAppearanceBridge thuần static, giữ quy tắc đầu trọc/mũ/giày, xác minh PNG và tách bản sao dữ liệu. Suite riêng: 247 assertions, 0 failures. Gate đầy đủ: 42 passed, 0 failed; 0 SCRIPT ERROR và 0 Parse Error. Không đổi save/protocol v8, runner hoặc UI.",
+  "proposal_vi": "Coordinator đăng ký suite mới sau T068 và nối CharacterPaperdoll/UI theo contract; giữ mặc định body/eyes khi path rỗng và kiểm tra source_status trước khi coi fallback là hình trang bị thật.",
+  "files_changed": [
+    "sense/systems/player/ths_player_appearance_bridge.gd",
+    "tests/ThsPlayerAppearanceBridgeTests.tscn",
+    "tests/ths_player_appearance_bridge_tests.gd",
+    "docs/coordination/tasks/T070/report.md",
+    "docs/coordination/tasks/T070/result.json"
+  ],
+  "evidence": [
+    "Isolated Godot 4.6 targeted scene -> 247 assertions, 0 failures; /tmp/opencode/T070-target/target.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T070-tests -> exit 0; 42 passed, 0 failed",
+    "Combined targeted/full log scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "ThsPlayerAppearanceBridge.build_render_plan(equipped_slots: Dictionary) -> {layers, texture_paths, visibility, source_status}; six slot paths, seven *_visible flags; empty default body/eyes paths retain base rig.",
+    "build_render_plan_from_runtime_summary(summary: Dictionary) -> plan; active_loadout wins, optional gear_loadout supplements absent helmet/boots; accepts gear card_id alias.",
+    "verify_plan_textures(plan: Dictionary) -> {ok: bool, checked: int, missing: Array[String]}; checks every nonempty path; sorted missing entries.",
+    "source_status is unequipped|verified|fallback|missing; fallback means verified catalog question icon, not exact equipment art. All outputs detached; no signals or node mutation."
+  ],
+  "risks": [
+    "Suite registration deferred to coordinator after T068 as requested.",
+    "File verification does not establish rig dimensions/art identity; live visual wiring and face_hair/body support remain out of scope.",
+    "Existing full-suite warnings/fixture diagnostics are itemized in report.md; targeted suite is clean.",
+    "Pre-existing unrelated deleted imports/untracked files were left untouched."
+  ],
+  "next_step_vi": "Coordinator review commit T070, đăng ký suite sau T068 rồi tích hợp UI."
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "T076",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối ThsPlayerStatsBridge vào 8 dòng HUD và Character Details; giữ nguyên dòng Power, save/LAN và các tab/API cũ. Equip HP +100, ATK +25, DEF +40 cập nhật phản ứng; unequip trả về base. Harness 720×1600 đạt 21 kiểm tra, 0 lỗi; unified gate đạt 46 passed, 0 failed. Có ảnh đối chiếu HUD + Character.",
+  "proposal_vi": "Coordinator review và tích hợp commit T076. Bonus chỉ phục vụ trình bày; không đưa effective stats ngược vào combat/save/LAN. Tốc độ HUD dùng đơn vị gốc của bridge, không còn phép chia 60 riêng ở HUD.",
+  "files_changed": [
+    "sense/ui/mobile/mobile_hud.gd",
+    "sense/ui/mobile/game_menu.gd",
+    "docs/coordination/tasks/T076/RenderLiveStats.tscn",
+    "docs/coordination/tasks/T076/render_live_stats.gd",
+    "docs/coordination/tasks/T076/adb_live.png",
+    "docs/coordination/tasks/T076/hud_base.png",
+    "docs/coordination/tasks/T076/hud_boosted.png",
+    "docs/coordination/tasks/T076/character_base.png",
+    "docs/coordination/tasks/T076/character_boosted.png",
+    "docs/coordination/tasks/T076/render.log",
+    "docs/coordination/tasks/T076/gate.log",
+    "docs/coordination/tasks/T076/bridge.log",
+    "docs/coordination/tasks/T076/report.md",
+    "docs/coordination/tasks/T076/result.json",
+    "docs/reports/visual-diffs/T076_live_stats_hud_character.png"
+  ],
+  "evidence": [
+    "adb_state: online; SM-A047F 720x1600; docs/coordination/tasks/T076/adb_live.png",
+    "Xvfb Godot 4.6 RenderLiveStats.tscn -> exit 0; 21 checks, 0 failures; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "Real dispatch_meta_command equip_gear_card -> HP 150/250, ATK 37, DEF 40; Character equations present; Power unchanged 114; unequip restores base",
+    "docs/reports/visual-diffs/T076_live_stats_hud_character.png -> HUD + Character two-panel proof, 1456x1636",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T076/gate -> exit 0; 46 passed, 0 failed; 0 SCRIPT ERROR:, 0 Parse Error:",
+    "Additional isolated ThsPlayerStatsBridgeTests.tscn -> exit 0; 176 assertions, 0 failures; 0 script/parse errors",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "GameState.meta_runtime_updated / get_meta_runtime_summary remain unchanged",
+    "GameMenu.session_base_stats(player): presentation-only native-unit Dictionary",
+    "Character bonus evidence node: SessionStatBonus/Values",
+    "Existing MobileHud and GameMenu public APIs, 15 meta views and 7 legacy tabs preserved; SAVE_VERSION/PROTOCOL_VERSION 8 untouched"
+  ],
+  "risks": [
+    "Presentation-only bonuses do not change combat simulation.",
+    "Known Xvfb XCreateIC/V-Sync warnings and existing Player HUD fallback warning; no final script/parse errors.",
+    "Companion arithmetic covered by separately run bridge suite, not a separate visual equip fixture.",
+    "Pre-existing untracked T001 and UID files left untouched."
+  ],
+  "next_step_vi": "Review commit T076 rồi tích hợp vào develop."
+}

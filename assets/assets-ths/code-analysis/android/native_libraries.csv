@@ -1,0 +1,10 @@
+name,bytes,sha256,path
+libFirebaseCppAnalytics.so,51296,dbdd0c5e82a9872480c44019a466df543834ff8aab21c9a756dc0034848dd02d,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libFirebaseCppAnalytics.so
+libFirebaseCppApp-13_3_0.so,4139608,4be5a247c1eb6829b7e0710644ff2050a765be713886457d48f59cc2b12e5254,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libFirebaseCppApp-13_3_0.so
+libFirebaseCppMessaging.so,67760,57160c6abe86fb8698cd3ec338a3a3de625c0a88ce696f5d8715aca166751796,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libFirebaseCppMessaging.so
+lib_burst_generated.so,509856,723178e32886e9a6a95c7c7fa20056a60b975241d6709ee3ae2fd64c8efba68d,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/lib_burst_generated.so
+libdatastore_shared_counter.so,7112,d3e48717c9aa147e0ab21063ba0e8e0211cabf8bf40b222640829519edbf58e1,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libdatastore_shared_counter.so
+libil2cpp.so,95865120,fb665c0be4ea676724e410a51ff64c3efa165b5ee43db2ab71e7ad40aeea3dd0,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libil2cpp.so
+libmain.so,6696,cd33551e9e38f5bfe81a88bf9f6fad4a08330838a1ae393e7ef97027294f20d5,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libmain.so
+libpairipcore.so,608896,2bb9bc8757256f255f671b4414a9d6e673211b41c7a1cbad18b26ca333c2aa0a,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libpairipcore.so
+libunity.so,26397072,b4104211f399e83682d9c03f0c54c7c0d0db95ddbca82de23cf3446be44f052a,/home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/config.arm64_v8a/lib/arm64-v8a/libunity.so

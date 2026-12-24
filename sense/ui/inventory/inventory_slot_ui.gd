@@ -52,21 +52,57 @@ const SLOT_BORDER_HOVER := Color(0.6, 0.55, 0.45, 1.0)
 const SLOT_BORDER_SELECTED := Color(1.0, 0.8, 0.3, 1.0)
 const SLOT_BORDER_DROP := Color(0.4, 0.7, 0.3, 1.0)  # Green when can drop
 
-const SLOT_SIZE := Vector2(68, 68)
+const SLOT_SIZE := Vector2(72, 72)
 const ICON_PADDING := 4
 const BORDER_WIDTH := 2
 const FILTERED_DIM_ALPHA := 0.3  # Opacity for filtered-out items
 
 var item: ItemData = null
+var _item_icon_texture: Texture2D
 var quantity: int = 0
 var is_hovered: bool = false
 var is_selected: bool = false
 var is_drag_target: bool = false  # True when dragging over this slot
 var is_filtered: bool = false  # True when item doesn't match current tab filter
 
+# Reuse existing verified production records; never derive a path from an ID.
+# Kept here so both inventory presenters share one cached, provenance-gated lookup.
+static var _licensed_ui_paths: Dictionary = {}
+static var _licensed_ui_loaded := false
+static var _licensed_ui_textures: Dictionary = {}
+
+
+static func licensed_ui_texture(asset_id: String) -> Texture2D:
+	if not _licensed_ui_loaded:
+		_licensed_ui_loaded = true
+		var manifest: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://docs/architecture/asset-manifest.json"))
+		if manifest is Dictionary:
+			for record: Dictionary in manifest.get("assets", []):
+				var path: String = record.get("target_path", "")
+				if path.begins_with("assets/treasure_hunter/ui/") and record.get("provenance", {}).get("status", "") == "verified":
+					_licensed_ui_paths[record.get("asset_id", "")] = "res://" + path
+	if not _licensed_ui_textures.has(asset_id) and _licensed_ui_paths.has(asset_id):
+		_licensed_ui_textures[asset_id] = load(_licensed_ui_paths[asset_id]) as Texture2D
+	return _licensed_ui_textures.get(asset_id) as Texture2D
+
+
+static func licensed_ui_style(asset_id: String, border: int = 6, draw_center: bool = true) -> StyleBoxTexture:
+	var style := StyleBoxTexture.new()
+	style.texture = licensed_ui_texture(asset_id)
+	style.texture_margin_left = 6
+	style.texture_margin_top = 6
+	style.texture_margin_right = 6
+	style.texture_margin_bottom = 6
+	style.axis_stretch_horizontal = StyleBoxTexture.AXIS_STRETCH_MODE_TILE
+	style.axis_stretch_vertical = StyleBoxTexture.AXIS_STRETCH_MODE_TILE
+	style.draw_center = draw_center
+	style.set_content_margin_all(border)
+	return style
+
 
 func _ready() -> void:
 	custom_minimum_size = SLOT_SIZE
+	texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	
 	mouse_entered.connect(_on_mouse_entered)
@@ -140,21 +176,7 @@ func _item_fits_equipment_slot(check_item: ItemData) -> bool:
 		return true  # Empty swap is always valid
 	
 	# Map slot_type to valid ItemTypes
-	match slot_type:
-		"helmet":
-			return check_item.item_type == ItemData.ItemType.HELMET
-		"armor":
-			return check_item.item_type == ItemData.ItemType.ARMOR
-		"weapon":
-			return check_item.item_type == ItemData.ItemType.WEAPON
-		"shield":
-			return check_item.item_type == ItemData.ItemType.SHIELD
-		"boots":
-			return check_item.item_type == ItemData.ItemType.BOOTS
-		"accessory_1", "accessory_2":
-			return check_item.item_type == ItemData.ItemType.ACCESSORY
-		_:
-			return false
+	return check_item.get_equipment_slot() == slot_type
 
 
 ## Called when item is dropped
@@ -226,12 +248,15 @@ func _on_mouse_exited() -> void:
 
 func set_item(new_item: ItemData, new_quantity: int = 1) -> void:
 	item = new_item
+	# Keep generated/cached textures alive until the rendering server consumes the draw.
+	_item_icon_texture = item.get_icon() if item else null
 	quantity = new_quantity
 	queue_redraw()
 
 
 func clear_slot() -> void:
 	item = null
+	_item_icon_texture = null
 	quantity = 0
 	is_filtered = false
 	queue_redraw()
@@ -324,6 +349,13 @@ func _draw_slot_background(rect: Rect2, color: Color) -> void:
 
 
 func _draw_slot_border(rect: Rect2, color: Color) -> void:
+	# Neutral silver/black double rim from the licensed slot frame, not a brown bevel.
+	var frame := licensed_ui_style("th.ui.buttons.button1_0_6922", 4, false)
+	if frame.texture != null:
+		draw_style_box(frame, rect)
+		if is_selected or is_hovered or is_drag_target:
+			draw_rect(rect.grow(-2), color, false, 2.0)
+		return
 	# Pixel art style border - 3D bevel effect
 	
 	# Outer dark edge (bottom-right)
@@ -375,22 +407,21 @@ func _draw_equipment_indicator(rect: Rect2) -> void:
 					 center + Vector2(icon_size/2, -icon_size/2), icon_color, 2.0)
 			draw_line(center + Vector2(-icon_size/4, 0), 
 					 center + Vector2(icon_size/4, 0), icon_color, 2.0)
-		"shield":
-			# Shield shape - circle
-			draw_arc(center, icon_size/2, 0, TAU, 16, icon_color, 2.0)
+		"back":
+			# Cloak shape - trapezoid outline
+			draw_polyline(PackedVector2Array([center + Vector2(-icon_size/4, -icon_size/2),
+				center + Vector2(icon_size/4, -icon_size/2), center + Vector2(icon_size/2, icon_size/2),
+				center + Vector2(-icon_size/2, icon_size/2), center + Vector2(-icon_size/4, -icon_size/2)]), icon_color, 2.0)
 		"boots":
 			# Boot shape
 			draw_line(center + Vector2(-icon_size/3, -icon_size/2), 
 					 center + Vector2(-icon_size/3, icon_size/4), icon_color, 2.0)
 			draw_line(center + Vector2(-icon_size/3, icon_size/4), 
 					 center + Vector2(icon_size/2, icon_size/4), icon_color, 2.0)
-		"accessory", "accessory_1", "accessory_2":
-			# Ring shape
-			draw_arc(center, icon_size/3, 0, TAU, 12, icon_color, 2.0)
 
 
 func _draw_item_icon(rect: Rect2) -> void:
-	var item_icon: Texture2D = item.get_icon() if item else null
+	var item_icon: Texture2D = _item_icon_texture
 	
 	# Debug: trace icon retrieval
 	if item != null and item_icon == null:
@@ -443,6 +474,7 @@ func _draw_stack_count(rect: Rect2) -> void:
 class DragPreviewDrawer extends Control:
 	var item: ItemData = null
 	var quantity: int = 1
+	var _icon_texture: Texture2D
 	
 	func _draw() -> void:
 		if item == null:
@@ -459,7 +491,8 @@ class DragPreviewDrawer extends Control:
 		draw_rect(rect, Color(0.5, 0.45, 0.35, 1.0), false, 2.0)
 		
 		# Draw item icon
-		var item_icon: Texture2D = item.get_icon() if item else null
+		_icon_texture = item.get_icon() if item else null
+		var item_icon := _icon_texture
 		if item_icon:
 			var icon_rect := Rect2(
 				Vector2(4, 4),

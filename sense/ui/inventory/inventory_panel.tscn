@@ -107,7 +107,7 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="MainPanel" type="Panel" parent="CenterContainer" unique_id=1561455466]
-custom_minimum_size = Vector2(684, 1480)
+custom_minimum_size = Vector2(720, 1408)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_main_panel")
 
@@ -128,7 +128,7 @@ layout_mode = 2
 theme_override_constants/separation = 12
 
 [node name="EquipmentPanel" type="Panel" parent="CenterContainer/MainPanel/MainMargin/MainHBox" unique_id=39514076]
-custom_minimum_size = Vector2(0, 820)
+custom_minimum_size = Vector2(0, 860)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_equipment_panel")
 
@@ -415,6 +415,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_tab_hover")
 text = "Materials"
 
 [node name="InventoryGrid" type="Panel" parent="CenterContainer/MainPanel/MainMargin/MainHBox/InventoryVBox" unique_id=2005520295]
+custom_minimum_size = Vector2(0, 336)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_inventory_grid")
@@ -433,8 +434,8 @@ theme_override_constants/margin_bottom = 12
 
 [node name="SlotsGrid" type="GridContainer" parent="CenterContainer/MainPanel/MainMargin/MainHBox/InventoryVBox/InventoryGrid/GridMargin" unique_id=1879923429]
 layout_mode = 2
-theme_override_constants/h_separation = 4
-theme_override_constants/v_separation = 4
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
 columns = 8
 
 [node name="TooltipPanel" type="Panel" parent="CenterContainer/MainPanel" unique_id=391891090]

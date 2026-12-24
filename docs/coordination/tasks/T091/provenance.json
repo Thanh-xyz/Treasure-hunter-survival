@@ -1,0 +1,189 @@
+[
+  {
+    "asset_id": "th.bosses.icons.boss_icon",
+    "path": "res://assets/treasure_hunter/bosses/icons/boss_icon.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.icon_crown",
+    "path": "res://assets/treasure_hunter/ui/icons/icon_crown.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.items.materials.icon_clan_diamond",
+    "path": "res://assets/treasure_hunter/items/materials/icon_clan_diamond.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.badges_rarity.icon_slot_weapon",
+    "path": "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_weapon.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.icon_trophy",
+    "path": "res://assets/treasure_hunter/ui/icons/icon_trophy.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.icon_clan_trophy",
+    "path": "res://assets/treasure_hunter/ui/icons/icon_clan_trophy.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.viking_leader_icon",
+    "path": "res://assets/treasure_hunter/ui/icons/viking_leader_icon.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.viking_king_icon",
+    "path": "res://assets/treasure_hunter/ui/icons/viking_king_icon.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.viking_king_fury_icon",
+    "path": "res://assets/treasure_hunter/ui/icons/viking_king_fury_icon.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.viking_leader_fury_icon",
+    "path": "res://assets/treasure_hunter/ui/icons/viking_leader_fury_icon.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.animations.general.main_village",
+    "path": "res://assets/treasure_hunter/animations/general/main_village.png",
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter \u2013 Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  }
+]

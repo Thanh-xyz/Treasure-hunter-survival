@@ -1,0 +1,36 @@
+[unity_data] Loading /home/thanh/Documents/1.Projects/assets-ths/analysis/TreasureHunter_analysis/decoded/base/assets/bin/Data
+[unity_data] Found 8112 Texture2D/Sprite objects
+[unity_data] 250/8112 | textures=230 sprites=18 skipped=248 errors=2
+[unity_data] 500/8112 | textures=480 sprites=18 skipped=498 errors=2
+[unity_data] 750/8112 | textures=552 sprites=196 skipped=748 errors=2
+[unity_data] 1000/8112 | textures=552 sprites=446 skipped=998 errors=2
+[unity_data] 1250/8112 | textures=552 sprites=696 skipped=1248 errors=2
+[unity_data] 1500/8112 | textures=552 sprites=946 skipped=1498 errors=2
+[unity_data] 1750/8112 | textures=552 sprites=1196 skipped=1748 errors=2
+[unity_data] 2000/8112 | textures=552 sprites=1446 skipped=1998 errors=2
+[unity_data] 2250/8112 | textures=552 sprites=1696 skipped=2248 errors=2
+[unity_data] 2500/8112 | textures=552 sprites=1946 skipped=2498 errors=2
+[unity_data] 2750/8112 | textures=552 sprites=2196 skipped=2748 errors=2
+[unity_data] 3000/8112 | textures=552 sprites=2446 skipped=2998 errors=2
+[unity_data] 3250/8112 | textures=552 sprites=2696 skipped=3248 errors=2
+[unity_data] 3500/8112 | textures=552 sprites=2946 skipped=3498 errors=2
+[unity_data] 3750/8112 | textures=579 sprites=3169 skipped=3748 errors=2
+[unity_data] 4000/8112 | textures=621 sprites=3376 skipped=3997 errors=3
+[unity_data] 4250/8112 | textures=662 sprites=3585 skipped=4247 errors=3
+[unity_data] 4500/8112 | textures=693 sprites=3804 skipped=4497 errors=3
+[unity_data] 4750/8112 | textures=733 sprites=4013 skipped=4746 errors=4
+[unity_data] 5000/8112 | textures=774 sprites=4222 skipped=4996 errors=4
+[unity_data] 5250/8112 | textures=806 sprites=4439 skipped=5245 errors=5
+[unity_data] 5500/8112 | textures=845 sprites=4650 skipped=5495 errors=5
+[unity_data] 5750/8112 | textures=879 sprites=4866 skipped=5745 errors=5
+[unity_data] 6000/8112 | textures=932 sprites=5063 skipped=5995 errors=5
+[unity_data] 6250/8112 | textures=990 sprites=5255 skipped=6245 errors=5
+[unity_data] 6500/8112 | textures=1032 sprites=5463 skipped=6495 errors=5
+[unity_data] 6750/8112 | textures=1071 sprites=5674 skipped=6745 errors=5
+[unity_data] 7000/8112 | textures=1104 sprites=5891 skipped=6995 errors=5
+[unity_data] 7250/8112 | textures=1145 sprites=6100 skipped=7245 errors=5
+[unity_data] 7500/8112 | textures=1188 sprites=6307 skipped=7495 errors=5
+[unity_data] 7750/8112 | textures=1230 sprites=6515 skipped=7717 errors=5
+[unity_data] 8000/8112 | textures=1267 sprites=6728 skipped=7717 errors=5
+[unity_data] 8112/8112 | textures=1303 sprites=6803 skipped=7717 errors=6
+unity_data: textures=1303, sprites=6803, skipped=7717, errors=6

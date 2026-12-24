@@ -1,0 +1,669 @@
+{
+  "transmissionType": 0,
+  "serverRegions": [
+    {
+      "RegionId": "Asia1",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 1",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia2",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 2",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us1",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 1",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu1",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 1",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia3",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 3",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us2",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 2",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu2",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 2",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia4",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 4",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us3",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 3",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu3",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 3",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia5",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 5",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia6",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 6",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us4",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 4",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu4",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 4",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia7",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 7",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia8",
+      "ServerIp": "52.74.29.31",
+      "RegionName": "Asia 8",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us5",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 5",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu5",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 5",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia9",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 9",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us6",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 6",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu6",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 6",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia10",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 10",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia11",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 11",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu7",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 7",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us7",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 7",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia12",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 12",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia13",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 13",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia14",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 14",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us8",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 8",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu8",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 8",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia15",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 15",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us9",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 9",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu9",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 9",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia16",
+      "ServerIp": "3.1.56.110",
+      "RegionName": "Asia 16",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Mmo3",
+      "ServerIp": "18.136.144.240",
+      "RegionName": "MMO 3",
+      "isNew": false,
+      "isHidden": true,
+      "tcpPort": 8956,
+      "udpPort": 8955
+    },
+    {
+      "RegionId": "Us10",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 10",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu10",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 10",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us11",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 11",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us12",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 12",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu11",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 11",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu12",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 12",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia17",
+      "ServerIp": "47.131.20.101",
+      "RegionName": "Asia 17",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia18",
+      "ServerIp": "47.131.20.101",
+      "RegionName": "Asia 18",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us13",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 13",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us14",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 14",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us15",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "US 15",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Us16",
+      "ServerIp": "34.231.235.156",
+      "RegionName": "US 16",
+      "isNew": true,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu13",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 13",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu14",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 14",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu15",
+      "ServerIp": "23.23.239.120",
+      "RegionName": "EU 15",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Eu16",
+      "ServerIp": "34.231.235.156",
+      "RegionName": "EU 16",
+      "isNew": true,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia19",
+      "ServerIp": "47.131.20.101",
+      "RegionName": "Asia 19",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia20",
+      "ServerIp": "47.131.20.101",
+      "RegionName": "Asia 20",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia21",
+      "ServerIp": "54.169.153.122",
+      "RegionName": "Asia 21",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia22",
+      "ServerIp": "54.169.153.122",
+      "RegionName": "Asia 22",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia23",
+      "ServerIp": "54.169.153.122",
+      "RegionName": "Asia 23",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia24",
+      "ServerIp": "18.139.198.237",
+      "RegionName": "Asia 24",
+      "isNew": false,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Asia25",
+      "ServerIp": "18.136.71.99",
+      "RegionName": "Asia 25",
+      "isNew": true,
+      "isHidden": false,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Tournament",
+      "ServerIp": "18.138.37.58",
+      "RegionName": "Tournament",
+      "isNew": false,
+      "isHidden": true,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "FinalWar",
+      "ServerIp": "56.10.103.44",
+      "RegionName": "Final War",
+      "isNew": false,
+      "isHidden": true,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Dev",
+      "ServerIp": "18.136.144.240",
+      "RegionName": "Dev",
+      "isNew": false,
+      "isHidden": true,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Beta",
+      "ServerIp": "13.215.26.156",
+      "RegionName": "Beta",
+      "isNew": false,
+      "isHidden": true,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    },
+    {
+      "RegionId": "Local",
+      "ServerIp": "localhost",
+      "RegionName": "localhost",
+      "isNew": false,
+      "isHidden": true,
+      "tcpPort": 3001,
+      "udpPort": 3000
+    }
+  ],
+  "minimumSupportVersion": "2.5.6",
+  "recomendedSupportVersion": "2.5.6",
+  "manifest": {
+    "baseURL": "https://treasurehunter.b-cdn.net/Data/",
+    "files": [
+      {
+        "fileName": "Currency.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Card.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Item.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Box.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Emote.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Bundle.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Receipt.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Dialog.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "CharacterTitle.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Quest.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "GameEvent.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Arena.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "Notification.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "GameplayConfig.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      },
+      {
+        "fileName": "NewPlayer.txt",
+        "currentVersion": 5,
+        "recommendVersion": 5,
+        "requireVersion": 5
+      }
+    ]
+  }
+}

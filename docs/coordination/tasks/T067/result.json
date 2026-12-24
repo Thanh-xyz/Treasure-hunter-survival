@@ -1,0 +1,50 @@
+{
+  "task_id": "T067",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối Dig qua GameState với thanh tiến trình, highlight và thông báo hoàn tất không cấp vật phẩm. Companions có Session Companions và Equip/Unequip; bốn nhóm skin có badge và banner Paperdoll cập nhật theo signal. Render Xvfb 720×1600: 467 assertions, 403 cards/15 views, 0 lỗi; gate 42 passed, 0 failed; 43 log cuối không có SCRIPT ERROR hay Parse Error.",
+  "proposal_vi": "Coordinator cross-review và tích hợp commit T067. Giữ Dig là transient preview do HUD tick; không coi metadata là loot hoặc ownership. Banner appearance hiển thị semantic layers từ active_loadout, không thay thế rig nhân vật. Nếu cần timer chạy khi HUD không tồn tại hoặc cập nhật sprite thực, mở task hệ thống riêng.",
+  "files_changed": [
+    "sense/ui/mobile/mobile_hud.gd",
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T067/RenderInteractive.tscn",
+    "docs/coordination/tasks/T067/render.gd",
+    "docs/coordination/tasks/T067/render.log",
+    "docs/coordination/tasks/T067/gate.log",
+    "docs/coordination/tasks/T067/diagnostics.log",
+    "docs/coordination/tasks/T067/hud_dig.png",
+    "docs/coordination/tasks/T067/companions_equipped.png",
+    "docs/coordination/tasks/T067/appearance_equipped.png",
+    "docs/coordination/tasks/T067/reference_20261223-201842.png",
+    "docs/coordination/tasks/T067/report.md",
+    "docs/coordination/tasks/T067/result.json",
+    "docs/reports/visual-diffs/T067_interactive_dig_companions.png"
+  ],
+  "evidence": [
+    "adb_state: online; SM_A047F 720x1600; read-only reference capture stored under T067",
+    "Xvfb RenderInteractive.tscn with isolated XDG storage -> exit 0; 467 assertions, 403 cards across 15 views/all datasets, 0 failures",
+    "Real GUI clicks -> Dig start/progress/completion, Mount/Pet and body/eyes/face_hair/hair equip/unequip; live header/badges/layers pass",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T067/gate -> exit 0; 42 passed, 0 failed",
+    "43 final render/suite logs -> 0 SCRIPT ERROR:, 0 Parse Error:; accepted existing diagnostics listed in diagnostics.log",
+    "Three 720x1600 screenshots -> stitched proof 2192x1636",
+    "git diff --check -> exit 0; authorized files only; unrelated baseline untracked files excluded"
+  ],
+  "handoff_contracts": [
+    "GameState.dispatch_meta_command(Dictionary), get_meta_runtime_summary(), meta_runtime_updated(summary) unchanged",
+    "DigButton / DigChannelProgress: start_dig zone_id, tick_dig delta_sec in binary-exact 0.125-second batches; no grant APIs",
+    "SessionCompanions / CompanionEquipButton: equip_companions preserves mount_id and pet_id; null unequips one slot",
+    "SessionAppearance / AppearanceEquipButton: equip_appearance slots; active_loadout and layers drive reactive banner",
+    "All 15 views, seven legacy tabs and T064 Shield/Gear controls preserved"
+  ],
+  "risks": [
+    "Dig timing requires MobileHUD processing and remains a local provisional session preview",
+    "Appearance banner is semantic visibility, not live character sprite replacement or proof of ownership",
+    "Existing hypothetical visibility switches remain independent of live session banner",
+    "Accepted existing fixture/runtime warnings documented; coordinator cross-review pending"
+  ],
+  "next_step_vi": "Coordinator cross-review và tích hợp commit T067; không push/PR khi chưa được yêu cầu."
+}

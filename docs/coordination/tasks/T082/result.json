@@ -1,0 +1,37 @@
+{
+  "task_id": "T082",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã đăng ký T079, đạt strict gate 50 passed, 0 failed. MobileHud theo dõi tile trực tiếp, hiển thị banner chuyển vùng qua ticker hiện có và truyền zone live khi Dig; chỉ fallback village khi rỗng. Suite zone đạt 484 assertions, 0 failures; quét 51 log cuối: 0 SCRIPT ERROR, 0 Parse Error. Giữ layout, API và save/protocol v8.",
+  "proposal_vi": "Coordinator review và tích hợp commit T082; worker7 có thể kiểm tra trực quan ticker trên Android. Không dùng bridge vòng vuông danh nghĩa làm quyền PvP hoặc thay thế hình học admission thực tế. Các cảnh báo fixture/harness hiện có được liệt kê trong report.md.",
+  "files_changed": [
+    "tools/run_all_tests.sh",
+    "sense/ui/mobile/mobile_hud.gd",
+    "tests/ths_overworld_zone_bridge_tests.gd",
+    "docs/coordination/tasks/T082/report.md",
+    "docs/coordination/tasks/T082/result.json"
+  ],
+  "evidence": [
+    "Isolated XDG Godot 4.6 tests/ThsOverworldZoneBridgeTests.tscn -> exit 0; 484 assertions, 0 failures; /tmp/opencode/T082-target/target.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T082-tests -> exit 0; 50 passed, 0 failed; /tmp/opencode/T082-gate.log",
+    "Scan 51 final logs -> 0 SCRIPT ERROR:, 0 Parse Error:; existing generic fixture/harness diagnostics documented in report.md",
+    "bash -n tools/run_all_tests.sh and git diff --check -> exit 0",
+    "Scoped commit on worker/logic/base: feat(hud): register T079 in 50/50 gate and wire live zone-crossing alerts in MobileHud (T082); only five authorized files"
+  ],
+  "handoff_contracts": [
+    "No public API, signal or layout changes. MobileHud retains the existing WorldTicker/show_toast styling, two-message cap, timeout, ellipsis and full-text tooltip.",
+    "Internal _update_overworld_zone(tile_x: int, tile_y: int) -> Dictionary returns the bridge transition unchanged, stores _last_overworld_zone_id and coordinates, and sends changed non-empty banner_text to the existing ticker.",
+    "Internal _refresh_overworld_zone() -> void samples Node2D global_position using the existing 16 px nearest-tile convention; evaluates only changed tiles and clears stale state without a player.",
+    "Internal _resolve_dig_zone() -> String refreshes live coordinates at click time and returns canonical zone_id or village for empty resolution; _start_dig uses existing dispatch_meta_command({type: start_dig, zone_id: String}). GameState.current_zone is not mutated."
+  ],
+  "risks": [
+    "Nominal square bridge geometry intentionally differs from wobbled terrain admission; not PvP authorization.",
+    "No Android capture or visual render executed; long banners retain the existing ellipsis/full-tooltip presentation.",
+    "Pre-existing unrelated deleted import files/untracked artifacts were left untouched and excluded from commit; existing full-gate fixture/harness warnings remain documented."
+  ],
+  "next_step_vi": "Coordinator review commit T082 và tích hợp mốc strict gate 50/50."
+}

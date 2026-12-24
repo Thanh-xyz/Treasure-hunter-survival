@@ -1,0 +1,1960 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+ERROR: Attempt to open script 'res://sense/ui/augment/augment_panel.gd' resulted in error 'File not found'.
+   at: load_source_code (modules/gdscript/gdscript.cpp:1127)
+ERROR: Failed loading resource: res://sense/ui/augment/augment_panel.gd.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: res://sense/ui/gems/GemPanel.tscn:24 - Parse Error: [ext_resource] referenced non-existent resource at: res://sense/ui/augment/augment_panel.gd.
+   at: _printerr (scene/resources/resource_format_text.cpp:40)
+ERROR: Unable to open file: res://.godot/imported/icon_power_725.png-540ed7d22f1675e228fbdab14503016f.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_power_725.png-540ed7d22f1675e228fbdab14503016f.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_power_725.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_health.png-1e410d219bc57422bb718f0ed45d7f7d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_health.png-1e410d219bc57422bb718f0ed45d7f7d.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_health.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_damage.png-2d4cdb9b6bb8600c8a256d7e780e0ea4.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_damage.png-2d4cdb9b6bb8600c8a256d7e780e0ea4.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_damage.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_defense.png-b07313ffd4ac4625f6eddd7f59a077a3.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_defense.png-b07313ffd4ac4625f6eddd7f59a077a3.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_defense.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_speed.png-149aca09bb603936a54f3c6ff87538a4.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_speed.png-149aca09bb603936a54f3c6ff87538a4.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_speed.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_cool_down.png-e42d5e2274674ae1a565eb4010cf4628.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_cool_down.png-e42d5e2274674ae1a565eb4010cf4628.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_cool_down.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_critical.png-94e6adf89a4913759205a9bdb0eea718.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_critical.png-94e6adf89a4913759205a9bdb0eea718.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_critical.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_critical_bonus.png-a9b2e35a88ce502c16a5ba1921350b3d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_critical_bonus.png-a9b2e35a88ce502c16a5ba1921350b3d.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_critical_bonus.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_life_steal.png-63b7932876487f3194ee75be769ed0c6.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_life_steal.png-63b7932876487f3194ee75be769ed0c6.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_life_steal.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_counterattack.png-65c2984a194c265c09258c449d0347ef.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_counterattack.png-65c2984a194c265c09258c449d0347ef.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_counterattack.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_block.png-db599596786a1be6997ab0bb867bc317.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_block.png-db599596786a1be6997ab0bb867bc317.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_block.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_luck.png-e845ec33e373c45250f844c033724c44.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_luck.png-e845ec33e373c45250f844c033724c44.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_luck.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_title.png-795cf5f5e8cdb8603b1f443b28f89ed7.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_title.png-795cf5f5e8cdb8603b1f443b28f89ed7.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_title.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_helmet.png-3200061d9e29bec6ddefa8c01a39b7b0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_helmet.png-3200061d9e29bec6ddefa8c01a39b7b0.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_helmet.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_armor.png-b5b9f9bb57ee65cad0abcba0f854c5f3.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_armor.png-b5b9f9bb57ee65cad0abcba0f854c5f3.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_armor.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_boot.png-c4d1f6bd8642e87a698a68050d5a5372.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_boot.png-c4d1f6bd8642e87a698a68050d5a5372.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_boot.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_horse.png-878f88ed0107568d2c5df91726f2e459.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_horse.png-878f88ed0107568d2c5df91726f2e459.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_horse.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_weapon.png-fa09500ec9706981cd408c92d6817384.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_weapon.png-fa09500ec9706981cd408c92d6817384.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_weapon.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_back.png-ea5839ae7c7e61249b26906c60da07d5.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_back.png-ea5839ae7c7e61249b26906c60da07d5.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_back.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_pet.png-d3d1306becdd06cf77024ddb3622ec1a.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_pet.png-d3d1306becdd06cf77024ddb3622ec1a.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_pet.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_slot_title_6616.png-556ca9c960e966a94fda5178758e5c23.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_slot_title_6616.png-556ca9c960e966a94fda5178758e5c23.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/badges_rarity/icon_slot_title_6616.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/bg_avatar_6481.png-a9e3b2894ea9badf9a79b74218165856.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/bg_avatar_6481.png-a9e3b2894ea9badf9a79b74218165856.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/animations/general/bg_avatar_6481.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/main_village.png-4ae4ceb0e7f2ac1a695c4cb71b6892ec.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/main_village.png-4ae4ceb0e7f2ac1a695c4cb71b6892ec.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/animations/general/main_village.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/craft_5842.png-12f7dc0539d731a32eb0e843f00501d6.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/craft_5842.png-12f7dc0539d731a32eb0e843f00501d6.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/animations/general/craft_5842.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/water_6590.png-2e7fa5504938855b02c685ae4a2d5339.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/water_6590.png-2e7fa5504938855b02c685ae4a2d5339.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/terrain/water_6590.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/grass_6328.png-ea49d3b7bb433a87a009e753cae830f1.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/grass_6328.png-ea49d3b7bb433a87a009e753cae830f1.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/animations/general/grass_6328.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/grass_5908.png-fbe08c628a2c9aba16c6c5ca4745fac8.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/grass_5908.png-fbe08c628a2c9aba16c6c5ca4745fac8.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/animations/general/grass_5908.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/grass0_7452.png-43b4a044f4243e952d36cac26c88b115.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/grass0_7452.png-43b4a044f4243e952d36cac26c88b115.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/animations/general/grass0_7452.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/town_hall_level1.png-8439958969a1108f79a01e696c994f82.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/town_hall_level1.png-8439958969a1108f79a01e696c994f82.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/town_hall_level1.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/tree_pine_tall.png-3f9869b3cdfef0df157c45c87e3e4e49.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/tree_pine_tall.png-3f9869b3cdfef0df157c45c87e3e4e49.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/tree_pine_tall.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/lake_rock_huge.png-81adbec6ec8b87958fb9abd99b90838e.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/lake_rock_huge.png-81adbec6ec8b87958fb9abd99b90838e.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/lake_rock_huge.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/village_flower0_5358.png-a9c7c5640ce35d263ef2ca9f1bb5707e.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/village_flower0_5358.png-a9c7c5640ce35d263ef2ca9f1bb5707e.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/village_flower0_5358.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/rock0_7122.png-0abcadd50aff2f97b704126f4759b296.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/rock0_7122.png-0abcadd50aff2f97b704126f4759b296.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/rocks/rock0_7122.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_arrow_5990.png-facb33c4f223a2799783a2a24caf0192.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_arrow_5990.png-facb33c4f223a2799783a2a24caf0192.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/items/weapons/icon_arrow_5990.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_number_target_4972.png-dc3f84e83ad748299977e76c4f400f2b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_number_target_4972.png-dc3f84e83ad748299977e76c4f400f2b.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_number_target_4972.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/green_dragon_icon.png-05441b499cd08395121d0969e47d23af.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/green_dragon_icon.png-05441b499cd08395121d0969e47d23af.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/bosses/icons/green_dragon_icon.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/icon_gold.png-3c79f35d68228b372b5761b213f3b457.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/icon_gold.png-3c79f35d68228b372b5761b213f3b457.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/ui/icons/icon_gold.png.
+   at: _load (core/io/resource_loader.cpp:343)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_power_725.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:18)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "POWER_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:18)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_health.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:19)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "HEALTH_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:19)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_damage.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:20)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "DAMAGE_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:20)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_defense.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:21)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "DEFENSE_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:21)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_speed.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:22)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SPEED_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:22)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_cool_down.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:23)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "COOLDOWN_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:23)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_critical.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:24)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "CRITICAL_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:24)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_critical_bonus.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:25)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "CRITICAL_BONUS_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:25)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_life_steal.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:26)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "LIFE_STEAL_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:26)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_counterattack.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:27)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "COUNTERATTACK_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:27)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_block.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:28)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "BLOCK_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:28)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_luck.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:29)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "LUCK_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:29)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_title.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:30)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TITLE_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:30)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_helmet.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:32)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_HELMET_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:32)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_armor.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:33)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_ARMOR_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:33)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_boot.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:34)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_BOOTS_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:34)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_horse.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:35)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_MOUNT_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:35)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_weapon.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:36)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_WEAPON_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:36)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_back.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:37)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_BACK_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:37)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_pet.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:38)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_PET_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:38)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/badges_rarity/icon_slot_title_6616.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:39)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SLOT_TITLE_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:39)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/animations/general/bg_avatar_6481.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:40)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "AVATAR_BG_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:40)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/animations/general/main_village.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:43)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_MAIN_VILLAGE_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:43)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/animations/general/craft_5842.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:44)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_CAMPFIRE_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:44)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/terrain/water_6590.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:45)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_WATER_TEX" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:45)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/animations/general/grass_6328.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:46)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_GRASS_TILE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:46)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/animations/general/grass_5908.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:47)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_GRASS_TUFT" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:47)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/animations/general/grass0_7452.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:48)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_GRASS_PATCH" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:48)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/town_hall_level1.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:49)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_TOWN_HALL" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:49)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/tree_pine_tall.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:50)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_PINE_TREE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:50)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/lake_rock_huge.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:51)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_LAKE_ROCK" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:51)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/village_flower0_5358.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:52)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_FLOWER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:52)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/rocks/rock0_7122.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:53)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_ROCK" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:53)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/items/weapons/icon_arrow_5990.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:54)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_ARROW_PIN" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:54)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_number_target_4972.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:55)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_TARGET_PIN" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:55)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/bosses/icons/green_dragon_icon.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:56)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "MAP_BOSS_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:56)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/ui/icons/icon_gold.png".
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:57)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "GOLD_ICON" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/ui/mobile/game_menu.gd:57)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/ui/inventory/inventory_panel.gd:0)
+ERROR: Failed to load script "res://sense/ui/inventory/inventory_panel.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Unable to open file: res://.godot/imported/chest_gold.png-00f27e826ea37c5676e1af3e3801fdc6.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/chest_gold.png-00f27e826ea37c5676e1af3e3801fdc6.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/chest_gold.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/chest_undead.png-df0444a27d182704d9c27207a369a95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/chest_undead.png-df0444a27d182704d9c27207a369a95d.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/chest_undead.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/box_diamond.png-c373f136574109b422ee3c49f124dd07.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/box_diamond.png-c373f136574109b422ee3c49f124dd07.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/box_diamond.png.
+   at: _load (core/io/resource_loader.cpp:343)
+SCRIPT ERROR: Parse Error: Could not resolve external class member "TH_CHEST_GOLD".
+          at: GDScript::reload (res://sense/maps/world/world_chest.gd:55)
+SCRIPT ERROR: Parse Error: Could not resolve external class member "TH_CHEST_UNDEAD".
+          at: GDScript::reload (res://sense/maps/world/world_chest.gd:57)
+SCRIPT ERROR: Parse Error: Could not resolve external class member "TH_BOX_DIAMOND".
+          at: GDScript::reload (res://sense/maps/world/world_chest.gd:59)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/maps/field/dig_spot.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/entities/player/player.gd:0)
+ERROR: Failed to load script "res://sense/entities/player/player.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/TilesetHouse.png-4a877dcc540d3bab48c0fa9928e62e8e.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/TilesetHouse.png-4a877dcc540d3bab48c0fa9928e62e8e.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetHouse.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/viking_main_building.png-24a59cbd65af1f01ff13c7e2066981ba.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/viking_main_building.png-24a59cbd65af1f01ff13c7e2066981ba.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/viking_main_building.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/town_hall_level1.png-8439958969a1108f79a01e696c994f82.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/town_hall_level1.png-8439958969a1108f79a01e696c994f82.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/town_hall_level1.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/forge_building.png-5cbf06b2557954e3b91cfc5305272b64.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/forge_building.png-5cbf06b2557954e3b91cfc5305272b64.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/forge_building.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/frost_tower.png-4e03800806827b3e67420f69658c5430.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/frost_tower.png-4e03800806827b3e67420f69658c5430.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/frost_tower.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/village_gate.png-5ede24f7bd1a74f25c76f2b1769e0f2c.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/village_gate.png-5ede24f7bd1a74f25c76f2b1769e0f2c.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/village_gate.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/village_lamp.png-1575f3c4110e0ee83b936db261755f43.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/village_lamp.png-1575f3c4110e0ee83b936db261755f43.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/buildings/village_lamp.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/tree_pine_tall.png-3f9869b3cdfef0df157c45c87e3e4e49.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/tree_pine_tall.png-3f9869b3cdfef0df157c45c87e3e4e49.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/tree_pine_tall.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/tree_forest_mid.png-0a1ef58ff2c30a30b8eef58ccaedd212.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/tree_forest_mid.png-0a1ef58ff2c30a30b8eef58ccaedd212.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/tree_forest_mid.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/tree_snow_pine.png-59bd5c9b295d1cf877f550484f788214.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/tree_snow_pine.png-59bd5c9b295d1cf877f550484f788214.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/tree_snow_pine.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/lake_rock_huge.png-81adbec6ec8b87958fb9abd99b90838e.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/lake_rock_huge.png-81adbec6ec8b87958fb9abd99b90838e.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/lake_rock_huge.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/rock_snow.png-702e59f9946a60641f6c217215a160db.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/rock_snow.png-702e59f9946a60641f6c217215a160db.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/rock_snow.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/flower_village.png-fe09c2c638b38c18128e2065f3b1d638.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/flower_village.png-fe09c2c638b38c18128e2065f3b1d638.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/nature/flower_village.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/chest_undead.png-df0444a27d182704d9c27207a369a95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/chest_undead.png-df0444a27d182704d9c27207a369a95d.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/chest_undead.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/chest_gold.png-00f27e826ea37c5676e1af3e3801fdc6.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/chest_gold.png-00f27e826ea37c5676e1af3e3801fdc6.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/chest_gold.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/pot_gold.png-cf1b514d8bb26735232112aa499d0942.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/pot_gold.png-cf1b514d8bb26735232112aa499d0942.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/pot_gold.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/box_diamond.png-c373f136574109b422ee3c49f124dd07.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/box_diamond.png-c373f136574109b422ee3c49f124dd07.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/chests/box_diamond.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/gold_miner.png-74bea4bd1c218d1ca39958260d44a272.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/gold_miner.png-74bea4bd1c218d1ca39958260d44a272.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/structures/gold_miner.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/catapult.png-bc73efdc91be54ce64db24b65d1d91e5.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/catapult.png-bc73efdc91be54ce64db24b65d1d91e5.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/structures/catapult.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/castle.png-a98e3f0e8a9f346e89fcc914a08b58b2.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/castle.png-a98e3f0e8a9f346e89fcc914a08b58b2.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/structures/castle.png.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Unable to open file: res://.godot/imported/fireplace.png-f99cbc7a7bca18abde5af0571a8a684a.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+ERROR: Failed loading resource: res://.godot/imported/fireplace.png-f99cbc7a7bca18abde5af0571a8a684a.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+ERROR: Failed loading resource: res://assets/treasure_hunter/map/structures/fireplace.png.
+   at: _load (core/io/resource_loader.cpp:343)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:7)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "NATURE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:7)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetHouse.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:8)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "HOUSE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:8)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/viking_main_building.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:12)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BUILDING_VIKING" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:12)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/town_hall_level1.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:13)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BUILDING_TOWN_HALL" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:13)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/forge_building.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:14)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BUILDING_FORGE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:14)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/frost_tower.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:15)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BUILDING_FROST_TOWER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:15)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/village_gate.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:16)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BUILDING_GATE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:16)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/buildings/village_lamp.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:17)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BUILDING_LAMP" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:17)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/tree_pine_tall.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:19)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_NATURE_PINE_TALL" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:19)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/tree_forest_mid.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:20)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_NATURE_FOREST_MID" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:20)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/tree_snow_pine.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:21)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_NATURE_SNOW_PINE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:21)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/lake_rock_huge.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:22)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_NATURE_LAKE_ROCK" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:22)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/rock_snow.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:23)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_NATURE_ROCK_SNOW" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:23)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/nature/flower_village.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:24)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_NATURE_FLOWER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:24)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/chests/chest_undead.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:27)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_CHEST_UNDEAD" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:27)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/chests/chest_gold.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:28)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_CHEST_GOLD" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:28)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/chests/pot_gold.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:29)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_POT_GOLD" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:29)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/chests/box_diamond.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:30)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_BOX_DIAMOND" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:30)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/structures/gold_miner.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:33)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_STRUCT_GOLD_MINER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:33)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/structures/catapult.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:34)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_STRUCT_CATAPULT" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:34)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/structures/castle.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:35)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_STRUCT_CASTLE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:35)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://assets/treasure_hunter/map/structures/fireplace.png".
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:36)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "TH_STRUCT_FIREPLACE" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://sense/maps/world/overworld_props.gd:36)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://sense/maps/world/overworld.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://tests/ths_logic_tests.gd:0)
+ERROR: Failed to load script "res://tests/ths_logic_tests.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+[ItemDatabase] Icon atlas initialized: 16x28 icons (32x32 each)
+[ItemDatabase] Sprite sheet: 512x867 pixels
+=== Running THS Authentic Logic Tests ===
+Testing ThsEnums...
+PASS: ThsEnums
+Testing ThsCardDatabase...
+PASS: ThsCardDatabase
+Testing ThsCardDatabase Upgrade...
+PASS: ThsCardDatabase Upgrade
+Testing ThsBoxResolver...
+PASS: ThsBoxResolver
+Testing ThsQuestDatabase...
+PASS: ThsQuestDatabase
+Testing WorldChest Channeling...
+SCRIPT ERROR: Invalid call. Nonexistent function 'create' in base 'GDScript'.
+          at: test_world_chest_channeling (res://tests/ths_logic_tests.gd:477)
+          GDScript backtrace (most recent call first):
+              [0] test_world_chest_channeling (res://tests/ths_logic_tests.gd:477)
+              [1] _ready (res://tests/ths_logic_tests.gd:47)
+Testing Overworld Chest Integration...
+ERROR: Unable to open file: res://.godot/imported/TilesetFloor.png-48d642e5b8050b52f8b91378b3944346.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:104)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Failed loading resource: res://.godot/imported/TilesetFloor.png-48d642e5b8050b52f8b91378b3944346.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:104)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetFloor.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:104)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:107)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Unable to open file: res://.godot/imported/TilesetFloorDetail.png-34b11914c8ac6fdf59e47dd0f766f04d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:122)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Failed loading resource: res://.godot/imported/TilesetFloorDetail.png-34b11914c8ac6fdf59e47dd0f766f04d.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:122)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetFloorDetail.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:122)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Unable to open file: res://.godot/imported/TilesetFloorB.png-1f770d258795ae08fd179d177e8c7d88.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:122)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Failed loading resource: res://.godot/imported/TilesetFloorB.png-1f770d258795ae08fd179d177e8c7d88.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:122)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetFloorB.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:122)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+ERROR: Cannot create tile. The tile is outside the texture or tiles are already present in the space the tile would cover.
+   at: create_tile (scene/resources/2d/tile_set.cpp:4985)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground_layer (res://sense/maps/world/overworld.gd:130)
+       [1] _ready (res://sense/maps/world/overworld.gd:49)
+       [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+       [3] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'create' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:163)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:163)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld.<anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] <anonymous lambda> (res://sense/maps/world/overworld.gd:167)
+              [1] _build_village (res://sense/maps/world/overworld.gd:174)
+              [2] _ready (res://sense/maps/world/overworld.gd:51)
+              [3] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [4] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld._build_village (res://sense/maps/world/overworld.gd:176)
+          GDScript backtrace (most recent call first):
+              [0] _build_village (res://sense/maps/world/overworld.gd:176)
+              [1] _ready (res://sense/maps/world/overworld.gd:51)
+              [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [3] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'make' in base 'GDScript'.
+          at: Overworld._build_altars (res://sense/maps/world/overworld.gd:195)
+          GDScript backtrace (most recent call first):
+              [0] _build_altars (res://sense/maps/world/overworld.gd:195)
+              [1] _ready (res://sense/maps/world/overworld.gd:52)
+              [2] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [3] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has' in base 'GDScript'.
+          at: Overworld._populate_chunk (res://sense/maps/world/overworld.gd:304)
+          GDScript backtrace (most recent call first):
+              [0] _populate_chunk (res://sense/maps/world/overworld.gd:304)
+              [1] _load_chunk (res://sense/maps/world/overworld.gd:288)
+              [2] _stream_chunks (res://sense/maps/world/overworld.gd:244)
+              [3] _ready (res://sense/maps/world/overworld.gd:55)
+              [4] test_overworld_chest_integration (res://tests/ths_logic_tests.gd:514)
+              [5] _ready (res://tests/ths_logic_tests.gd:52)
+FAIL: Expected at least 1 world chest in Overworld village, found 0
+Testing Miner Idle Production...
+PASS: Miner Idle Production
+Testing ThsTitleDatabase and Title System...
+PASS: ThsTitleDatabase and Title System
+Testing THS Equipment Crafting and Fusion...
+PASS: THS Equipment Crafting and Fusion
+Testing Authentic Zone Death Penalties...
+ERROR: Unable to open file: res://.godot/imported/aura_6061.png-03f05139f4b0e68d2df22754d5967c98.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] _setup_aura (res://sense/entities/player/character_paperdoll.gd:110)
+       [1] _ready (res://sense/entities/player/character_paperdoll.gd:60)
+       [2] _setup_paperdoll (res://sense/entities/player/player.gd:310)
+       [3] _apply_source_style_frames (res://sense/entities/player/player.gd:294)
+       [4] _ready (res://sense/entities/player/player.gd:252)
+       [5] test_zone_death_penalties (res://tests/ths_logic_tests.gd:715)
+       [6] _ready (res://tests/ths_logic_tests.gd:72)
+ERROR: Failed loading resource: res://.godot/imported/aura_6061.png-03f05139f4b0e68d2df22754d5967c98.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _setup_aura (res://sense/entities/player/character_paperdoll.gd:110)
+       [1] _ready (res://sense/entities/player/character_paperdoll.gd:60)
+       [2] _setup_paperdoll (res://sense/entities/player/player.gd:310)
+       [3] _apply_source_style_frames (res://sense/entities/player/player.gd:294)
+       [4] _ready (res://sense/entities/player/player.gd:252)
+       [5] test_zone_death_penalties (res://tests/ths_logic_tests.gd:715)
+       [6] _ready (res://tests/ths_logic_tests.gd:72)
+ERROR: Failed loading resource: res://assets/treasure_hunter/vfx/auras_buffs/aura_6061.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _setup_aura (res://sense/entities/player/character_paperdoll.gd:110)
+       [1] _ready (res://sense/entities/player/character_paperdoll.gd:60)
+       [2] _setup_paperdoll (res://sense/entities/player/player.gd:310)
+       [3] _apply_source_style_frames (res://sense/entities/player/player.gd:294)
+       [4] _ready (res://sense/entities/player/player.gd:252)
+       [5] test_zone_death_penalties (res://tests/ths_logic_tests.gd:715)
+       [6] _ready (res://tests/ths_logic_tests.gd:72)
+ERROR: Unable to open file: res://.godot/imported/SpriteSheet.png-78d9e15d7b253a73fd861dc98a1e12e8.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] frames (res://sense/entities/player/player_appearance.gd:67)
+       [1] apply_appearance (res://sense/entities/player/player.gd:417)
+       [2] _apply_source_style_frames (res://sense/entities/player/player.gd:295)
+       [3] _ready (res://sense/entities/player/player.gd:252)
+       [4] test_zone_death_penalties (res://tests/ths_logic_tests.gd:715)
+       [5] _ready (res://tests/ths_logic_tests.gd:72)
+ERROR: Failed loading resource: res://.godot/imported/SpriteSheet.png-78d9e15d7b253a73fd861dc98a1e12e8.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] frames (res://sense/entities/player/player_appearance.gd:67)
+       [1] apply_appearance (res://sense/entities/player/player.gd:417)
+       [2] _apply_source_style_frames (res://sense/entities/player/player.gd:295)
+       [3] _ready (res://sense/entities/player/player.gd:252)
+       [4] test_zone_death_penalties (res://tests/ths_logic_tests.gd:715)
+       [5] _ready (res://tests/ths_logic_tests.gd:72)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Actor/Character/Boy/SpriteSheet.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] frames (res://sense/entities/player/player_appearance.gd:67)
+       [1] apply_appearance (res://sense/entities/player/player.gd:417)
+       [2] _apply_source_style_frames (res://sense/entities/player/player.gd:295)
+       [3] _ready (res://sense/entities/player/player.gd:252)
+       [4] test_zone_death_penalties (res://tests/ths_logic_tests.gd:715)
+       [5] _ready (res://tests/ths_logic_tests.gd:72)
+PASS: Authentic Zone Death Penalties
+Testing GameState THS Card Collection & Equipment...
+PASS: GameState THS Card Collection & Equipment
+Testing ThsContentDatabase...
+EXPECTED DIAGNOSTIC: Currency ID 22 is ambiguous (2 records)
+ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_currency (res://sense/globals/ths_content_database.gd:366)
+       [1] test_ths_content_database (res://tests/ths_logic_tests.gd:918)
+       [2] _ready (res://tests/ths_logic_tests.gd:82)
+EXPECTED DIAGNOSTIC: Box ID 38 is ambiguous (2 records)
+ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_box (res://sense/items/ths_box_resolver.gd:62)
+       [1] test_ths_content_database (res://tests/ths_logic_tests.gd:938)
+       [2] _ready (res://tests/ths_logic_tests.gd:82)
+PASS: ThsContentDatabase
+Testing Authentic THS World Map UI...
+SCRIPT ERROR: Invalid call. Nonexistent function 'new' in base 'GDScript'.
+          at: test_ths_world_map_ui (res://tests/ths_logic_tests.gd:1010)
+          GDScript backtrace (most recent call first):
+              [0] test_ths_world_map_ui (res://tests/ths_logic_tests.gd:1010)
+              [1] _ready (res://tests/ths_logic_tests.gd:87)
+Testing Authentic THS Character Rig & VFX...
+ERROR: Unable to open file: res://.godot/imported/aura_6061.png-03f05139f4b0e68d2df22754d5967c98.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] _setup_aura (res://sense/entities/player/character_paperdoll.gd:110)
+       [1] _ready (res://sense/entities/player/character_paperdoll.gd:60)
+       [2] test_ths_character_and_vfx (res://tests/ths_logic_tests.gd:1082)
+       [3] _ready (res://tests/ths_logic_tests.gd:92)
+ERROR: Failed loading resource: res://.godot/imported/aura_6061.png-03f05139f4b0e68d2df22754d5967c98.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _setup_aura (res://sense/entities/player/character_paperdoll.gd:110)
+       [1] _ready (res://sense/entities/player/character_paperdoll.gd:60)
+       [2] test_ths_character_and_vfx (res://tests/ths_logic_tests.gd:1082)
+       [3] _ready (res://tests/ths_logic_tests.gd:92)
+ERROR: Failed loading resource: res://assets/treasure_hunter/vfx/auras_buffs/aura_6061.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] _setup_aura (res://sense/entities/player/character_paperdoll.gd:110)
+       [1] _ready (res://sense/entities/player/character_paperdoll.gd:60)
+       [2] test_ths_character_and_vfx (res://tests/ths_logic_tests.gd:1082)
+       [3] _ready (res://tests/ths_logic_tests.gd:92)
+ERROR: Unable to open file: res://.godot/imported/boot_2.png-b278cb4ea4071baaeefc7ee34c1d0648.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] set_boots (res://sense/entities/player/character_paperdoll.gd:466)
+       [1] test_ths_character_and_vfx (res://tests/ths_logic_tests.gd:1085)
+       [2] _ready (res://tests/ths_logic_tests.gd:92)
+ERROR: Failed loading resource: res://.godot/imported/boot_2.png-b278cb4ea4071baaeefc7ee34c1d0648.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] set_boots (res://sense/entities/player/character_paperdoll.gd:466)
+       [1] test_ths_character_and_vfx (res://tests/ths_logic_tests.gd:1085)
+       [2] _ready (res://tests/ths_logic_tests.gd:92)
+ERROR: Failed loading resource: res://assets/treasure_hunter/character/boots/boot_2.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] set_boots (res://sense/entities/player/character_paperdoll.gd:466)
+       [1] test_ths_character_and_vfx (res://tests/ths_logic_tests.gd:1085)
+       [2] _ready (res://tests/ths_logic_tests.gd:92)
+FAIL: FootL texture not updated with boot_2
+Testing Wave 2 array catalogs: exhaustive source equality, filters, copies...
+PASS: Wave 2 array catalogs
+Testing Wave 2 section catalogs...
+PASS: Wave 2 section catalogs
+Testing Wave 2 delegated catalogs and row helpers...
+PASS: Wave 2 facades
+Testing Wave 2 fail-closed guards; following ambiguity errors/warnings are EXPECTED...
+ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_box (res://sense/items/ths_box_resolver.gd:62)
+       [1] get_box (res://sense/globals/ths_content_database.gd:511)
+       [2] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:268)
+       [3] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Currency ID 22 is ambiguous (2 records). A name discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_currency (res://sense/globals/ths_content_database.gd:366)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:268)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+WARNING: [ThsBoxResolver] Box ID 38 has 2 entries, but none matched discriminator rare_type 99
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] get_box (res://sense/items/ths_box_resolver.gd:59)
+         [1] get_box (res://sense/globals/ths_content_database.gd:511)
+         [2] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:270)
+         [3] _ready (res://tests/ths_logic_tests.gd:98)
+WARNING: [ThsContentDatabase] Currency ID 22 has 2 entries, but none matched discriminator 'unknown'
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] get_currency (res://sense/globals/ths_content_database.gd:363)
+         [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:270)
+         [2] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTIC: resolve_box(38) remains ambiguous; no grants
+ERROR: [ThsBoxResolver] Box ID 38 is ambiguous (2 records). A rare_type discriminator is required.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] get_box (res://sense/items/ths_box_resolver.gd:62)
+       [1] resolve_box (res://sense/items/ths_box_resolver.gd:89)
+       [2] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:301)
+       [3] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTICS: duplicate fixture ID 0, three invalid row IDs, ambiguous fixture ID 0
+WARNING: [ThsContentDatabase] Duplicate ID 0: T005 fixture
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _index_rows (res://sense/globals/ths_content_database.gd:224)
+         [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:307)
+         [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:213)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:307)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:213)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:307)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Invalid row ID: T005 fixture
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:213)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:307)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+ERROR: [ThsContentDatabase] Ambiguous catalog ID 0 (2 records)
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _unique_row (res://sense/globals/ths_content_database.gd:235)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:308)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+EXPECTED DIAGNOSTIC: invalid parallel season rewards
+ERROR: [ThsContentDatabase] Invalid parallel season rewards: 0
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _index_rows (res://sense/globals/ths_content_database.gd:217)
+       [1] test_wave2_duplicate_guards (res://tests/ths_logic_tests.gd:314)
+       [2] _ready (res://tests/ths_logic_tests.gd:98)
+PASS: Wave 2 duplicate guards
+THS Logic Tests Finished: 15 Passed, 4 Failed
+ERROR: Some THS logic tests failed!
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/ths_logic_tests.gd:108)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Required object "rp_texture" is null.
+   at: draw_texture_rect_region (scene/main/canvas_item.cpp:907)
+   GDScript backtrace (most recent call first):
+       [0] _draw_sprite (res://sense/maps/field/dig_spot.gd:228)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:200)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Required object "rp_texture" is null.
+   at: draw_texture_rect_region (scene/main/canvas_item.cpp:907)
+   GDScript backtrace (most recent call first):
+       [0] _draw_sprite (res://sense/maps/field/dig_spot.gd:228)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:200)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Required object "rp_texture" is null.
+   at: draw_texture_rect_region (scene/main/canvas_item.cpp:907)
+   GDScript backtrace (most recent call first):
+       [0] _draw_sprite (res://sense/maps/field/dig_spot.gd:228)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:200)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Required object "rp_texture" is null.
+   at: draw_texture_rect_region (scene/main/canvas_item.cpp:907)
+   GDScript backtrace (most recent call first):
+       [0] _draw_sprite (res://sense/maps/field/dig_spot.gd:228)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:200)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Required object "rp_texture" is null.
+   at: draw_texture_rect_region (scene/main/canvas_item.cpp:907)
+   GDScript backtrace (most recent call first):
+       [0] _draw_sprite (res://sense/maps/field/dig_spot.gd:228)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:200)
+ERROR: Unable to open file: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:42)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://.godot/imported/TilesetNature.png-fb41b02b8588506338a8cb3830b92685.ctex.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Failed loading resource: res://assets/ninja_adventure/Backgrounds/Tilesets/TilesetNature.png.
+   at: _load (core/io/resource_loader.cpp:343)
+   GDScript backtrace (most recent call first):
+       [0] sprite (res://sense/maps/field/dig_tile_catalog.gd:43)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:198)
+ERROR: Required object "rp_texture" is null.
+   at: draw_texture_rect_region (scene/main/canvas_item.cpp:907)
+   GDScript backtrace (most recent call first):
+       [0] _draw_sprite (res://sense/maps/field/dig_spot.gd:228)
+       [1] _draw (res://sense/maps/field/dig_spot.gd:200)
+WARNING: Player: HUD not found, adding inventory panel to self
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _add_inventory_to_hud (res://sense/entities/player/player.gd:1134)
+SCRIPT ERROR: Invalid call. Nonexistent function 'hero_portrait' in base 'GDScript'.
+          at: InventoryPanel._setup_character_preview (res://sense/ui/inventory/inventory_panel.gd:102)
+          GDScript backtrace (most recent call first):
+              [0] _setup_character_preview (res://sense/ui/inventory/inventory_panel.gd:102)
+              [1] _ready (res://sense/ui/inventory/inventory_panel.gd:73)
+              [2] _add_inventory_to_hud (res://sense/entities/player/player.gd:1135)
+WARNING: 1 RID of type "CanvasItem" was leaked.
+     at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2690)
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2641)

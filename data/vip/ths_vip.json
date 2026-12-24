@@ -1,0 +1,36 @@
+{
+  "provenance": {
+    "confidence": "exact",
+    "source": "docs/wiki_cache/vip.md"
+  },
+  "reward_categories": [
+    {
+      "category": "Special VIP Rewards",
+      "frequency": "once_per_season",
+      "items_description": "mounts, pets, exclusive skins, diamond, shard .... all super valuable"
+    },
+    {
+      "category": "Daily VIP Rewards",
+      "claim_method": "Tap character -> VIP tab -> Claim rewards based on current VIP level",
+      "frequency": "daily"
+    }
+  ],
+  "rules": {
+    "points_reset_on_season_end": false,
+    "pool_refresh_frequency_seasons": 3,
+    "rarity_rule": "All skin, mount & pet is Legendary"
+  },
+  "seasons_documented": [
+    "SEASON 18/19/20",
+    "SEASON 21/22/23",
+    "SEASON 24/25/26/27",
+    "SEASON 28/29/30",
+    "SEASON 31/32/33",
+    "SEASON 34/35/36"
+  ],
+  "seasons_documented_count": 6,
+  "tier_reward_quantities": {
+    "note": "Specific numeric daily tier rewards are unpublished on the public wiki; fabricated placeholders omitted",
+    "status": "unpublished_on_wiki"
+  }
+}

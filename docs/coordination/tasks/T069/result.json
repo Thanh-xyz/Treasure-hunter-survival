@@ -1,0 +1,42 @@
+{
+  "task_id": "T069",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm facade meta LAN opt-in với preload tường minh, 6 API và signal summary; giữ nguyên protocol/save v8, 86 hàm cũ và 23 RPC. Suite mới: 37 assertions, 0 failures. Gate đầy đủ: 42 passed, 0 failed; không SCRIPT ERROR/Parse Error. Không sửa harness.",
+  "proposal_vi": "Coordinator review và tích hợp; đăng ký ThsLanSessionBridgeTests sau T068. Bên gọi chịu trách nhiệm xác thực host/sender, phân quyền command và reset bridge tại ranh giới phiên; không tự nối vào RPC v8.",
+  "files_changed": [
+    "sense/network/lan_session.gd",
+    "tests/ThsLanSessionBridgeTests.tscn",
+    "tests/ths_lan_session_bridge_tests.gd",
+    "docs/coordination/tasks/T069/report.md",
+    "docs/coordination/tasks/T069/result.json"
+  ],
+  "evidence": [
+    "Isolated Godot target -> exit 0, 37 assertions, 0 failures; /tmp/opencode/T069-target/target.log",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T069-tests -> exit 0, 42 passed, 0 failed",
+    "All full-suite and target logs scanned -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "HEAD comparison -> 86 existing method bodies and 23 RPC declarations/signatures unchanged",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "LanSession.meta_snapshot_synced(summary: Dictionary): detached bridge summary; host revision change, client successful snapshot; no lifecycle signals",
+    "init_meta_bridge_for_role(role: String, peer_id: int = 1) -> RefCounted: host/client only; invalid role returns null and preserves bridge; independent of ENet mode",
+    "get_meta_session_bridge() -> RefCounted: live bridge or null; direct bridge calls bypass facade signals",
+    "reset_meta_session_bridge() -> void: idempotent disable; caller manages session boundaries",
+    "handle_meta_intent_wire(authenticated_sender_peer_id: int, wire_json: String) -> Dictionary: host bridge delegation; caller authenticates sender and authorizes command; returns bridge result/broadcast",
+    "handle_meta_snapshot_wire(wire_json: String) -> Dictionary: client bridge delegation; caller authenticates host first",
+    "get_meta_bridge_summary() -> Dictionary: detached {role, peer_id, revision, outbound_seq, last_applied_seq, meta_summary}; disabled returns {}",
+    "Disabled delivery returns {ok:false, reason:meta_bridge_not_initialized, revision:0}; existing bridge role failures remain host_required/client_required; no new RPCs"
+  ],
+  "risks": [
+    "New scene awaits coordinator harness registration after T068; independently validated here.",
+    "No new transport/authentication layer: caller must authenticate and authorize delivery, initialize/reset explicitly; checksum is not authentication.",
+    "Existing passing suites emit fixture errors, missing HUD and resource/ObjectDB warnings; categories and log paths recorded in report.md.",
+    "Pre-existing unrelated worktree changes left untouched; only five authorized files included."
+  ],
+  "next_step_vi": "Coordinator review commit T069, tích hợp và đăng ký suite sau T068."
+}

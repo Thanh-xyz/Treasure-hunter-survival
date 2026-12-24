@@ -1,24 +1,8 @@
 # Game Art Progress
 
-Date: 2026-11-28
-Current feature: source-backed stat cells for the equipment detail panel.
-
-## Equipment Detail Stat Cells
-
-- The direct `inventory-pants-detail.png` capture shows side-by-side stat cells
-  with a flat `#322F3C` fill. Unity scene inventory confirms a grid-based
-  `MyCharacterInfoView/ItemView/ItemInfoUI/Stats/StatPanel` with `StatUI`
-  icon/text children.
-- PLAN keeps the change presentation-only: two-column stat grid, existing
-  values/icons/actions unchanged, no new asset or manifest ID.
-- COOK and TEST are complete. Two-stat, four-stat, and empty states render
-  inside the existing region; baseline pixel changes remain inside that region.
-- REVIEW is complete with no findings. The report records captures, hashes,
-  and the known global modal-position difference; full-screen parity is not
-  claimed. The develop target is now confirmed; base synchronization and PR
-  validation are next.
-- Current implementation and validation details are in
-  `docs/reports/equipment-detail-stat-cells-art.md`.
+Date: 2026-11-06
+Current feature: integrate exact metadata-only Card 900-905 Elixir icons for
+Treasure Hunter Quest 324 evidence without inventing potion recipes or mappings.
 
 ## Quest 324 Elixir Icon Catalog
 
@@ -728,16 +712,3 @@ Current feature: source-backed stat cells for the equipment detail panel.
 
 Use the exact reference asset and layout when verified. Do not redesign missing
 states. Record unknown evidence and defer it until capture or metadata is available.
-
-
-## 2026-11-28 — Inventory Back Navigation
-
-- Existing ui.reference.button.back now renders InventoryPanel's close/back
-  affordance at the captured upper-left placement. Same close_inventory,
-  inventory_closed and ESC behavior; no scene layout or gameplay contract change.
-- Native click, ESC, reopening, seven-slot geometry and Gold checks pass.
-  1,843 changed pixels confined to old/new navigation rectangles; all outside
-  pixels identical. Import, Inventory/Survival/Legacy, detail/rarity/Back renders
-  pass on Godot4.6; no full-screen pixel-parity or physical-input claim.
-- Source asset reused, no new PNG. TEST/REVIEW complete; PR next. Evidence and
-  image hashes: docs/reports/inventory-navigation-art-20261128.md.

@@ -1,0 +1,1 @@
+addressables: textures=1240, sprites=2404, skipped=0, errors=1

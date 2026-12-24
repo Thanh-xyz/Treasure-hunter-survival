@@ -1,0 +1,254 @@
+[
+  {
+    "asset_id": "th.ui.icons.icon_gold",
+    "target_path": "assets/treasure_hunter/ui/icons/icon_gold.png",
+    "dimensions": [
+      16,
+      16
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.icon_health",
+    "target_path": "assets/treasure_hunter/ui/icons/icon_health.png",
+    "dimensions": [
+      15,
+      15
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-12"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.icon_damage",
+    "target_path": "assets/treasure_hunter/ui/icons/icon_damage.png",
+    "dimensions": [
+      15,
+      15
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.icon_speed",
+    "target_path": "assets/treasure_hunter/ui/icons/icon_speed.png",
+    "dimensions": [
+      15,
+      15
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button_0_7104",
+    "target_path": "assets/treasure_hunter/ui/buttons/button_0_7104.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button1_0_6920",
+    "target_path": "assets/treasure_hunter/ui/buttons/button1_0_6920.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button1_0_6922",
+    "target_path": "assets/treasure_hunter/ui/buttons/button1_0_6922.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button1_0_6916",
+    "target_path": "assets/treasure_hunter/ui/buttons/button1_0_6916.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button_red_1_6676",
+    "target_path": "assets/treasure_hunter/ui/buttons/button_red_1_6676.png",
+    "dimensions": [
+      64,
+      32
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button_close_6576",
+    "target_path": "assets/treasure_hunter/ui/buttons/button_close_6576.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.buttons.button_fillter_5702",
+    "target_path": "assets/treasure_hunter/ui/buttons/button_fillter_5702.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  },
+  {
+    "asset_id": "th.ui.icons.panel_5885",
+    "target_path": "assets/treasure_hunter/ui/icons/panel_5885.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "provenance": {
+      "status": "verified",
+      "source": "Treasure Hunter – Survival 4.3.6 (Mega Combat Asset Usage License Agreement)",
+      "creator": "Mega Combat",
+      "license": "Mega Combat Asset Usage License Agreement",
+      "license_ref": "docs/legal/Mega Combat Asset Usage License Agreement.pdf",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution": null,
+      "distribution_restrictions": null,
+      "verified_by": "Thanh (Owner)",
+      "verified_on": "2026-11-10"
+    }
+  }
+]

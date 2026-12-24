@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cx8h4q1thslogic"]
+
+[ext_resource type="Script" path="res://tests/ths_logic_tests.gd" id="1_test"]
+
+[node name="ThsLogicTests" type="Node"]
+script = ExtResource("1_test")
+

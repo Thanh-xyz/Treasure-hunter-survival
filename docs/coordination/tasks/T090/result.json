@@ -1,0 +1,39 @@
+{
+  "task_id": "T090",
+  "worker": "worker9",
+  "role": "ths_meta_qa",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm dispatch_host_command công khai, dùng chung reducer nguyên tử và broadcast; bỏ seam _controller khỏi kiểm thử Arena. Bổ sung sweep O(N), JSON chỉ tại root cho 3 API Final War trong hai suite. Ba suite đích: 0 lỗi; gate đầy đủ: 52 passed, 0 failed; 0 SCRIPT ERROR, Parse Error, TypedArray. Giữ save/protocol v8.",
+  "proposal_vi": "Coordinator rà soát và tích hợp commit T090; caller host-local dùng dispatch_host_command và chuyển tiếp broadcast trả về. Không đổi runner T089, transport, dữ liệu hay schema save.",
+  "files_changed": [
+    "sense/systems/lan/ths_lan_host_session_bridge.gd",
+    "tests/ths_lan_host_session_bridge_tests.gd",
+    "tests/ths_save_compatibility_tests.gd",
+    "tests/ths_meta_integration_tests.gd",
+    "docs/coordination/tasks/T090/report.md",
+    "docs/coordination/tasks/T090/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T090/targeted/ThsLanHostSessionBridgeTests.log -> exit 0; 77 assertions, 0 failures",
+    "/tmp/opencode/T090/targeted/ThsSaveCompatibilityTests.log -> exit 0; 304 public APIs, 728 round-trips, 470186 assertions, 0 failures",
+    "/tmp/opencode/T090/targeted/ThsMetaIntegrationTests.log -> exit 0; 25 groups, 545 mutation cases, 14131 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T090/gate -> exit 0; 52 passed, 0 failed",
+    "Targeted and 52 unified logs -> 0 SCRIPT ERROR:, 0 Parse Error:, 0 TypedArray",
+    "git diff --check -> exit 0; authorized six-file scope only"
+  ],
+  "handoff_contracts": [
+    "ThsLanHostSessionBridge.dispatch_host_command(command: Dictionary) -> Dictionary: host-only; successful reply {ok: true, reason: empty string, revision: int, broadcast: Dictionary}; no-op broadcast is empty",
+    "Mutation automatically packs the next snapshot; packing failure preserves committed revision and allows build_snapshot_broadcast retry; inbound peer watermarks are untouched",
+    "Final War presentation API sweep covers get_final_war_overview, get_final_war_cards, verify_final_war_icons without persistence or reward grants"
+  ],
+  "risks": [
+    "In-process wire replication tested; no live sockets or UI renders in scope.",
+    "Host-local API expects trusted callers; it does not authorize client-supplied facts.",
+    "Existing harness negative-fixture errors, HUD fallback and ObjectDB/resource exit warnings are documented in report.md.",
+    "Initial reflective-call parse error was fixed; aborted initial logs retained separately, all final runs pass."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T090 vào nhánh đích."
+}

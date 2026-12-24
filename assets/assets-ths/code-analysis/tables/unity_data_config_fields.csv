@@ -1,0 +1,346 @@
+config,field,occurrences,types,numeric_min,numeric_max,sample_values
+PerformanceTestRunInfo,Date,1,int,0,0,0
+PerformanceTestRunInfo,Dependencies,1,list,,,
+PerformanceTestRunInfo,Editor,1,dict,,,
+PerformanceTestRunInfo,Hardware,1,dict,,,
+PerformanceTestRunInfo,Player,1,dict,,,
+PerformanceTestRunInfo,Results,1,list,,,
+PerformanceTestRunInfo,TestSuite,1,str,,,""""""
+LeaderboardConfig,cost,44,list,,,
+LeaderboardConfig,currencyType,44,int,0,56,0; 9; 8; 33; 18; 31; 32; 41; 43; 54
+LeaderboardConfig,iconUrl,44,str,,,""""""
+LeaderboardConfig,id,44,int,0,43,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+LeaderboardConfig,isAvailable,44,bool,,,false; true
+LeaderboardConfig,isLimited,44,bool,,,false
+LeaderboardConfig,isStackable,44,bool,,,false
+LeaderboardConfig,isTradable,44,bool,,,false
+LeaderboardConfig,isTranslateDescription,44,bool,,,false
+LeaderboardConfig,isTranslateName,44,bool,,,false; true
+LeaderboardConfig,itemClass,44,int,11,11,11
+LeaderboardConfig,languageItem,44,list,,,
+LeaderboardConfig,leaderboardType,44,int,0,2,0; 2; 1
+LeaderboardConfig,rewardConditions,44,list,,,
+LeaderboardConfig,rewardDataConfigs,44,list,,,
+LeaderboardConfig,topCount,44,int,0,50,0; 20; 10; 50; 15; 12
+LeaderboardConfig,valueType,44,int,0,2,2; 0
+Dialog,dialogType,1558,int,0,7,1; 7; 2; 3; 0
+Dialog,iconUrl,1558,str,,,""""""
+Dialog,id,1558,int,0,1557,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Dialog,isAvailable,1558,bool,,,true; false
+Dialog,isTranslateDescription,1558,bool,,,false; true
+Dialog,isTranslateName,1558,bool,,,true; false
+Dialog,languageItem,1558,list,,,
+Bundle,cost,80,list,,,
+Bundle,duration,80,int,0,0,0
+Bundle,endTime,80,NoneType,,,null
+Bundle,iconUrl,80,str,,,""""""
+Bundle,id,80,int,0,79,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Bundle,isAvailable,80,bool,,,true
+Bundle,isLimited,80,bool,,,false
+Bundle,isStackable,80,bool,,,false
+Bundle,isTradable,80,bool,,,false
+Bundle,isTranslateDescription,80,bool,,,false
+Bundle,isTranslateName,80,bool,,,false
+Bundle,itemClass,80,int,5,5,5
+Bundle,itemPacks,80,list,,,
+Bundle,languageItem,80,list,,,
+ServerInfo,AllowTransfer,63,bool,,,true; false
+ServerInfo,AllowTransferIn,63,bool,,,true; false
+ServerInfo,GroupName,63,str,,,"""Asia 1-8""; ""Asia 9-12""; ""Asia 13-16""; ""Us/Eu 1-15""; ""Dev""; ""Beta""; ""Mmo3""; ""Asia 17-20""; ""Tournament""; """""
+ServerInfo,ServerId,63,str,,,"""Asia1""; ""Asia2""; ""Asia3""; ""Asia4""; ""Asia5""; ""Asia6""; ""Asia7""; ""Asia8""; ""Asia9""; ""Asia10"""
+ServerInfo,ServerName,63,str,,,"""Asia 1""; ""Asia 2""; ""Asia 3""; ""Asia 4""; ""Asia 5""; ""Asia 6""; ""Asia 7""; ""Asia 8""; ""Asia 9""; ""Asia 10"""
+ServerInfo,cost,63,list,,,
+ServerInfo,iconUrl,63,str,,,""""""
+ServerInfo,id,63,int,0,62,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+ServerInfo,isAvailable,63,bool,,,true; false
+ServerInfo,isLimited,63,bool,,,false
+ServerInfo,isStackable,63,bool,,,false
+ServerInfo,isTradable,63,bool,,,false
+ServerInfo,isTranslateDescription,63,bool,,,false
+ServerInfo,isTranslateName,63,bool,,,false
+ServerInfo,itemClass,63,int,10,10,10
+ServerInfo,languageItem,63,list,,,
+ServerInfo,serverLocation,63,int,0,3,1; 3; 2; 0
+ServerInfo,serverType,63,int,1,4,1; 4; 2; 3
+ServerInfo,startServerDate,63,str,,,"""2024-03-01T14:00:00.000Z""; ""2024-05-01T14:00:00.000Z""; ""2024-10-01T14:00:00.000Z""; ""2024-11-01T14:00:00.000Z""; ""2025-03-01T14:00:00.000Z""; ""2025-04-01T14:00:00.000Z""; ""2025-05-01T14:00:00.000Z""; ""2025-07-01T14:00:00.000Z""; ""2025-08-01T14:00:00.000Z""; ""2025-10-01T00:00:00.000Z"""
+GameEvent,arenaId,98,int,-1,6,-1; 5; 6
+GameEvent,boxIds,98,list,,,
+GameEvent,dayEnd,98,int,5,365,99; 7; 13; 14; 15; 9; 16; 30; 12; 11
+GameEvent,dayStart,98,int,0,30,0; 1; 6; 7; 8; 26; 9; 3; 17; 15
+GameEvent,displayOnProgress,98,bool,,,true; false
+GameEvent,endTimeAdjust,98,NoneType;dict,,,null
+GameEvent,endTimeType,98,int,0,2,2; 0; 1
+GameEvent,gameEventId,98,int,1,27,1; 2; 3; 4; 5; 6; 7; 8; 12; 13
+GameEvent,gameEventTimes,98,list,,,
+GameEvent,haveTime,98,bool,,,false; true
+GameEvent,iconUrl,98,str,,,""""""
+GameEvent,id,98,int,0,97,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+GameEvent,isAvailable,98,bool,,,true; false
+GameEvent,isTranslateDescription,98,bool,,,true; false
+GameEvent,isTranslateName,98,bool,,,true; false
+GameEvent,languageItem,98,list,,,
+GameEvent,leaderboardConfigId,98,int,0,43,0; 10; 12; 4; 13; 1; 24; 15; 19; 8
+GameEvent,maxServerAge,98,int,-1,2,-1; 2
+GameEvent,minServerAge,98,int,0,2,0; 2; 1
+GameEvent,serverInfoIds,98,list,,,
+GameEvent,serverType,98,int,0,4,0; 1; 2; 4
+CharacterTitle,cost,149,list,,,
+CharacterTitle,equipmentType,149,int,28,28,28
+CharacterTitle,iconUrl,149,str,,,""""""
+CharacterTitle,id,149,int,0,148,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+CharacterTitle,isAvailable,149,bool,,,true
+CharacterTitle,isLimited,149,bool,,,false
+CharacterTitle,isStackable,149,bool,,,false
+CharacterTitle,isTradable,149,bool,,,false
+CharacterTitle,isTranslateDescription,149,bool,,,false
+CharacterTitle,isTranslateName,149,bool,,,false
+CharacterTitle,itemClass,149,int,7,7,7
+CharacterTitle,languageItem,149,list,,,
+CharacterTitle,rareType,149,int,0,0,0
+CharacterTitle,stats,149,list,,,
+Notification,dayToStart,3,int,0,0,0
+Notification,hourToStart,3,int,0,0,0
+Notification,iconUrl,3,str,,,""""""
+Notification,id,3,int,0,2,0; 1; 2
+Notification,intentData,3,str,,,""""""
+Notification,isAvailable,3,bool,,,true
+Notification,isTranslateDescription,3,bool,,,false
+Notification,isTranslateName,3,bool,,,false
+Notification,languageItem,3,list,,,
+Notification,minuteToStart,3,int,0,0,0
+Notification,scheduleType,3,int,1,1,1
+Notification,sendType,3,int,0,0,0
+PerformanceTestRunSettings,MeasurementCount,1,int,-1,-1,-1
+NewArenaConfig,allowRegisterDuringBattle,7,bool,,,false; true
+NewArenaConfig,allowUnregisterDuringBattle,7,bool,,,false; true
+NewArenaConfig,arenaId,7,int,0,6,0; 1; 2; 3; 4; 5; 6
+NewArenaConfig,arenaPosition,7,dict,,,
+NewArenaConfig,arenaRadius,7,dict,,,
+NewArenaConfig,arenaType,7,int,0,1,0; 1
+NewArenaConfig,autoRequeueAfterBattle,7,bool,,,false
+NewArenaConfig,battleDuration,7,float,0.0,300.0,0.0; 300.0
+NewArenaConfig,battleTelePoints,7,dict,,,
+NewArenaConfig,customProxyPositions,7,NoneType;list,,,null
+NewArenaConfig,deadTelePoints,7,dict,,,
+NewArenaConfig,enableMatchHistory,7,bool,,,false
+NewArenaConfig,endBattleIfAllOffline,7,bool,,,false; true
+NewArenaConfig,endBattleTelePoints,7,dict,,,
+NewArenaConfig,endDuration,7,float,0.0,5.0,0.0; 5.0
+NewArenaConfig,entryCost,7,dict,,,
+NewArenaConfig,iconUrl,7,str,,,""""""
+NewArenaConfig,id,7,int,0,6,0; 1; 2; 3; 4; 5; 6
+NewArenaConfig,isArenaLoop,7,bool,,,false; true
+NewArenaConfig,isAvailable,7,bool,,,false; true
+NewArenaConfig,isTranslateDescription,7,bool,,,false
+NewArenaConfig,isTranslateName,7,bool,,,false
+NewArenaConfig,landName,7,NoneType;str,,,"null; ""WarLand""; ""SurvivalLand"""
+NewArenaConfig,languageItem,7,list,,,
+NewArenaConfig,loseRewardGroups,7,NoneType;list,,,null
+NewArenaConfig,matchmakingDuration,7,float,0.0,15.0,0.0; 15.0; 10.0
+NewArenaConfig,noReviveKickMode,7,int,0,2,0; 2
+NewArenaConfig,pickToBattleCondition,7,dict,,,
+NewArenaConfig,quitBattleTelePoint,7,dict,,,
+NewArenaConfig,reEnterCost,7,dict,,,
+NewArenaConfig,registerConditions,7,list,,,
+NewArenaConfig,registerDuration,7,float,0.0,180.0,0.0; 180.0; 60.0
+NewArenaConfig,registerLockSecondsBeforeEnd,7,float,0.0,300.0,0.0; 300.0
+NewArenaConfig,registerLockSecondsDuringBattle,7,float,0.0,0.0,0.0
+NewArenaConfig,registerTelePoints,7,dict,,,
+NewArenaConfig,requeueConditions,7,list,,,
+NewArenaConfig,reviveAmount,7,int,0,999,0; 999
+NewArenaConfig,reviveTelePoints,7,dict,,,
+NewArenaConfig,scorePerKillPlayer_Member,7,int,0,1,0; 1
+NewArenaConfig,scorePerKillPlayer_Team,7,int,0,1,0; 1
+NewArenaConfig,spawnConfigs,7,list,,,
+NewArenaConfig,teamConfig,7,dict,,,
+NewArenaConfig,tieBreakIncludePlayers,7,bool,,,false; true
+NewArenaConfig,unregisterDuringBattleCooldownSeconds,7,float,0.0,0.0,0.0
+NewArenaConfig,usingStamina,7,bool,,,false
+NewArenaConfig,winRewardGroups,7,NoneType;list,,,null
+NewArenaConfig,winScore,7,int,0,30,0; 10; 30
+PerformanceTestRunInfo,Date,1,int,0,0,0
+PerformanceTestRunInfo,Dependencies,1,list,,,
+PerformanceTestRunInfo,Editor,1,dict,,,
+PerformanceTestRunInfo,Hardware,1,dict,,,
+PerformanceTestRunInfo,Player,1,dict,,,
+PerformanceTestRunInfo,Results,1,list,,,
+PerformanceTestRunInfo,TestSuite,1,str,,,""""""
+Card,attackPlaneMask,3752,int,-1,1,1; -1
+Card,box,3752,NoneType;dict,,,null
+Card,buildingParts,3752,list,,,
+Card,canAttackSiege,3752,bool,,,false; true
+Card,canDrop,3752,bool,,,false; true
+Card,canEquip,3752,bool,,,true; false
+Card,canPutToClanStore,3752,bool,,,false; true
+Card,canPutToMarket,3752,bool,,,false; true
+Card,canPutToWallet,3752,bool,,,false; true
+Card,canSell,3752,bool,,,true; false
+Card,canSummon,3752,bool,,,false; true
+Card,canTakeDamageSiege,3752,bool,,,false; true
+Card,canUpgrade,3752,bool,,,false; true
+Card,clanStoreRequireData,3752,dict,,,
+Card,combatPlane,3752,int,0,1,0; 1
+Card,conflictEffect,3752,list,,,
+Card,cost,3752,list,,,
+Card,craftOutputIds,3752,list,,,
+Card,craftOutputTiers,3752,list,,,
+Card,craftable,3752,bool,,,false; true
+Card,equipmentType,3752,int,0,39,0; 1; 2; 3; 4; 5; 6; 7; 10; 12
+Card,haveVisualEffect,3752,bool,,,false; true
+Card,heightOfMount,3752,float,0.0,3.0,0.0; 1.2; 1.3; 1.8; 1.0; 2.1; 1.9; 2.3; 1.7; 2.8
+Card,iconUrl,3752,str,,,"""Icons/Items/0_Hair/Hair_0""; ""Icons/Items/0_Hair/Hair_1""; ""Icons/Items/0_Hair/Hair_2""; ""Icons/Items/0_Hair/Hair_3""; ""Icons/Items/0_Hair/Hair_4""; ""Icons/Items/0_Hair/Hair_5""; ""Icons/Items/0_Hair/Hair_6""; ""Icons/Items/0_Hair/Hair_7""; ""Icons/Items/0_Hair/Hair_8""; ""Icons/Items/0_Hair/Hair_9"""
+Card,id,3752,int,0,3751,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Card,isAvailable,3752,bool,,,true; false
+Card,isBoss,3752,bool,,,false; true
+Card,isClanBoss,3752,bool,,,false; true
+Card,isLimited,3752,bool,,,false; true
+Card,isParticipateReward,3752,bool,,,false; true
+Card,isSeasonReset,3752,bool,,,false; true
+Card,isServerNotifyOnLastHit,3752,bool,,,false; true
+Card,isStackable,3752,bool,,,false
+Card,isTradable,3752,bool,,,true; false
+Card,isTranslateDescription,3752,bool,,,false; true
+Card,isTranslateName,3752,bool,,,false; true
+Card,itemClass,3752,int,0,0,0
+Card,keyId,3752,int,0,1059,0; 35; 1059
+Card,languageItem,3752,list,,,
+Card,marketRequireData,3752,dict,,,
+Card,overrideSummonedMobStats,3752,bool,,,false; true
+Card,participateBox,3752,NoneType;dict,,,null
+Card,rareType,3752,int,0,3,0; 3; 1; 2
+Card,seasonEventType,3752,int,0,18,0; 16; 15; 13; 14; 3; 1; 2; 12; 4
+Card,skillType,3752,int,0,12,0; 7; 1; 4; 10; 11; 12
+Card,stats,3752,list,,,
+Card,trapRepairable,3752,bool,,,false; true
+Card,upgradeCost,3752,list,,,
+Card,upgradeLevelRate,3752,float,1.0,1.5,1.0; 1.4; 1.2; 1.5; 1.3
+Card,useForCraft,3752,bool,,,false; true
+Card,useRareColor,3752,bool,,,true; false
+Card,walletRequireData,3752,dict,,,
+Item,boxId,121,int,-1,833,192; 193; 194; -1; 225; 226; 227; 228; 229; 230
+Item,cost,121,list,,,
+Item,dailyBoxIds,121,list,,,
+Item,dialogInfo,121,int,-1,1401,0; 894; 744; 802; 876; 872; 943; 893; 874; 930
+Item,dialogPurchase,121,int,-1,1402,-1; 676; 762; 801; 891; 890; 887; 867; 1039; 1402
+Item,iconUrl,121,str,,,""""""
+Item,id,121,int,0,120,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Item,isAvailable,121,bool,,,true; false
+Item,isDailyReward,121,bool,,,false; true
+Item,isLimited,121,bool,,,false; true
+Item,isSameDailyBox,121,bool,,,true
+Item,isStackable,121,bool,,,false
+Item,isTradable,121,bool,,,false
+Item,isTranslateDescription,121,bool,,,false; true
+Item,isTranslateName,121,bool,,,false; true
+Item,itemClass,121,int,1,1,1
+Item,itemType,121,int,1,14,1; 3; 2; 6; 9; 7; 4; 13; 10; 11
+Item,languageItem,121,list,,,
+Item,maxDay,121,int,30,30,30
+Item,productId,121,str,,,"""""; ""com.megacombat.treasurehunter.skinbox1""; ""com.megacombat.treasurehunter.skinbox2""; ""com.megacombat.treasurehunter.skinbox3""; ""com.megacombat.treasurehunter.skipad1""; ""com.megacombat.treasurehunter.skipad2""; ""com.megacombat.treasurehunter.skipad3""; ""com.megacombat.treasurehunter.thbox1""; ""com.megacombat.treasurehunter.thbox2""; ""com.megacombat.treasurehunter.thbox3"""
+Item,sortingOrder,121,int,-1,101,0; 101; 100; 99; 98; 97; 96; 93; 95; -1
+Item,vipLevel,121,int,0,35,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Item,vipStatRequire,121,list,,,
+Item,vipStats,121,list,,,
+BillingMode,androidStore,1,str,,,"""GooglePlay"""
+version-manifest,files,1,list,,,
+PerformanceTestRunSettings,MeasurementCount,1,int,-1,-1,-1
+Box,boxType,835,int,7,36,15; 31; 7; 11; 9; 14; 23; 22; 32; 35
+Box,cost,835,list,,,
+Box,iconUrl,835,str,,,""""""
+Box,id,835,int,0,834,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Box,isAvailable,835,bool,,,true; false
+Box,isEventType,835,bool,,,false; true
+Box,isLimited,835,bool,,,false
+Box,isSeason,835,bool,,,false; true
+Box,isStackable,835,bool,,,false
+Box,isTradable,835,bool,,,false
+Box,isTranslateDescription,835,bool,,,false
+Box,isTranslateName,835,bool,,,false; true
+Box,itemClass,835,int,0,6,6; 0
+Box,languageItem,835,list,,,
+Box,randomPacks,835,list,,,
+Box,randomType,835,int,0,1,0; 1
+RemoteConfig,manifest,1,dict,,,
+RemoteConfig,minimumSupportVersion,1,str,,,"""2.5.6"""
+RemoteConfig,recomendedSupportVersion,1,str,,,"""2.5.6"""
+RemoteConfig,serverRegions,1,list,,,
+RemoteConfig,transmissionType,1,int,0,0,0
+Quest,anwser,567,str,,,"""mira""; ""3""; """"; ""malice""; ""donx""; ""anbe""; ""oliver""; ""100""; ""nami""; ""10"""
+Quest,boxId,567,int,0,439,0; 68; 43; 55; 24; 41; 42; 137; 138; 139
+Quest,canReroll,567,bool,,,true; false
+Quest,completeQuestCategory,567,int,2,5,2; 5
+Quest,dayAvailable,567,int,0,27,0; 7; 13; 17; 3; 11; 27; 10; 9
+Quest,durationReset,567,int,1,1,1
+Quest,equipmentType,567,int,0,15,10; 9; 15; 6; 2; 3; 4; 5; 11; 8
+Quest,hardness,567,int,0,7,0; 2; 1; 3; 6; 4; 5; 7
+Quest,iconUrl,567,str,,,""""""
+Quest,id,567,int,0,566,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Quest,isAvailable,567,bool,,,false; true
+Quest,isCheckCompleteImmediate,567,bool,,,false
+Quest,isMultiLevel,567,bool,,,false; true
+Quest,isNextQuest,567,bool,,,false; true
+Quest,isPreviousQuest,567,bool,,,false; true
+Quest,isTranslateDescription,567,bool,,,false; true
+Quest,isTranslateName,567,bool,,,true; false
+Quest,isVipRequire,567,bool,,,false; true
+Quest,languageItem,567,list,,,
+Quest,levelRequire,567,int,0,4,0; 1; 4; 2
+Quest,levels,567,list,,,
+Quest,maxAnwser,567,int,0,0,0
+Quest,maxNumber,567,int,0,8000,0; 5; 1; 100; 10; 20; 5000; 35; 30; 4
+Quest,minNumber,567,int,0,4000,0; 5; 1; 20; 1000; 10; 35; 30; 2; 3
+Quest,mobId,567,int,-1,1043,-1; 34; 37; 898; 33; 36; 39; 51; 52; 53
+Quest,nextQuestId,567,int,-1,333,-1; 68; 69; 70; 71; 78; 79; 80; 81; 83
+Quest,npcRequire,567,int,0,14,4; 7; 0; 14
+Quest,previousQuestId,567,int,-1,335,-1; 82; 83; 84; 85; 86; 191; 88; 89; 90
+Quest,questCategory,567,int,0,14,0; 1; 9; 2; 11; 5; 3; 6; 10; 8
+Quest,questReciveConditions,567,list,,,
+Quest,questResetSchedule,567,int,0,5,0; 2; 5
+Quest,questType,567,int,0,40,7; 6; 0; 9; 8; 10; 1; 3; 5; 2
+Quest,rareRequire,567,int,0,3,0; 1; 2; 3
+Quest,requiredGameEventConfigIds,567,list,,,
+Quest,stats,567,list,,,
+BillingMode,androidStore,1,str,,,"""GooglePlay"""
+Arena,arenaType,4,int,1,5,1; 3; 5
+Arena,centerX,4,float,-700.0,19.0,0.0; 19.0; -700.0
+Arena,centerY,4,float,-68.0,0.0,-40.0; -68.0; 0.0
+Arena,earlyRegistrationTime,4,float,3.0,300.0,300.0; 3.0
+Arena,endDay,4,int,18,99,18; 99
+Arena,endMatchTime,4,float,2.0,5.0,5.0; 2.0
+Arena,gameEventTimes,4,list,,,
+Arena,iconUrl,4,str,,,""""""
+Arena,id,4,int,0,3,0; 1; 2; 3
+Arena,isAvailable,4,bool,,,true; false
+Arena,isTranslateDescription,4,bool,,,false
+Arena,isTranslateName,4,bool,,,false
+Arena,itemPacks,4,list,,,
+Arena,languageItem,4,list,,,
+Arena,matchDuration,4,float,120.0,660.0,120.0; 180.0; 660.0
+Arena,npcPrefabName,4,str,,,"""Spartax""; ""Maximus"""
+Arena,prefabName,4,str,,,"""Arena 1""; ""ClanArena""; ""Arena 2""; ""Arena TeamBattle"""
+Arena,preparationTime,4,float,5.0,60.0,5.0; 10.0; 60.0
+Arena,revivePosX,4,float,-700.0,17.0,-2.0; 0.0; 17.0; -700.0
+Arena,revivePosY,4,float,-58.0,17.0,-34.0; -58.0; 17.0
+Arena,startDay,4,int,12,30,12; 16; 30
+Arena,winScore,4,int,1,1,1
+SeasonEventReward,equipments,8,list,,,
+SeasonEventReward,iconUrl,8,str,,,""""""
+SeasonEventReward,id,8,int,0,7,0; 1; 2; 3; 4; 5; 6; 7
+SeasonEventReward,isAvailable,8,bool,,,true
+SeasonEventReward,isTranslateDescription,8,bool,,,false
+SeasonEventReward,isTranslateName,8,bool,,,false
+SeasonEventReward,itemRewardIds,8,list,,,
+SeasonEventReward,itemRewardRareTypes,8,list,,,
+SeasonEventReward,languageItem,8,list,,,
+SeasonEventReward,mounts,8,list,,,
+SeasonEventReward,pets,8,list,,,
+SeasonEventReward,scrolls,8,list,,,
+SeasonEventReward,seasonEventType,8,int,1,19,6; 1; 2; 5; 4; 3; 9; 19
+SeasonEventReward,skins,8,list,,,
+Currency,Code,57,NoneType;str,,,"""RM""; ""GD""; ""DM""; ""SD""; ""TH""; ""AR""; ""AQP""; ""DQP""; null; ""CDM"""
+Currency,iconUrl,57,str,,,""""""
+Currency,id,57,int,0,56,0; 1; 2; 3; 4; 5; 6; 7; 8; 9
+Currency,isAvailable,57,bool,,,true
+Currency,isTranslateDescription,57,bool,,,false
+Currency,isTranslateName,57,bool,,,false; true
+Currency,languageItem,57,list,,,

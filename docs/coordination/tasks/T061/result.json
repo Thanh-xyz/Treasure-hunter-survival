@@ -1,0 +1,37 @@
+{
+  "task_id": "T061",
+  "worker": "worker8",
+  "role": "ths_core_logic",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "exact",
+  "summary_vi": "Đã thêm 4 lệnh gear/guard qua dịch vụ T056/T059, giữ atomic rollback, revision và client fail-closed. Snapshot/summary có gear_loadout, gear_stats, guard; nhập snapshot cũ với mặc định an toàn. Giữ toàn bộ kiểm thử cũ; runtime đạt 353 assertions, bridge 87, LAN 43, đều 0 failures. Full gate 40 passed, 0 failed; không SCRIPT ERROR/Parse Error.",
+  "proposal_vi": "Coordinator review và tích hợp commit T061; UI dùng stat key dạng chuỗi JSON, returned_card/stat_deltas và guard timer từ summary. Không mở rộng save/wire hoặc giảm sát thương trong tác vụ này.",
+  "files_changed": [
+    "sense/systems/runtime/ths_meta_runtime_controller.gd",
+    "tests/ths_meta_runtime_controller_tests.gd",
+    "docs/coordination/tasks/T061/report.md",
+    "docs/coordination/tasks/T061/result.json"
+  ],
+  "evidence": [
+    "/tmp/opencode/T061-targeted/ThsMetaRuntimeControllerTests.log -> exit 0; 353 assertions, 0 failures",
+    "/tmp/opencode/T061-targeted/ThsGameStateMetaBridgeTests.log -> exit 0; 87 assertions, 0 failures",
+    "/tmp/opencode/T061-targeted/ThsLanTwoPeerSimulationTests.log -> exit 0; 43 assertions, 0 failures",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T061-tests -> exit 0; 40 passed, 0 failed",
+    "Targeted/full log scan -> 0 SCRIPT ERROR:, 0 Parse Error:",
+    "git diff --check -> exit 0"
+  ],
+  "handoff_contracts": [
+    "dispatch_command equip_gear_card(card: Dictionary)/unequip_gear_slot(slot: String): success includes detached returned_card and stat_deltas {stats: decimal-string-keyed Dictionary, stat_types: Array}; identical equip is unchanged with stable revision.",
+    "dispatch_command activate_guard(duration_sec?, cooldown_sec?)/tick_guard(delta_sec): T059 timer policy; failures atomic, unchanged ticks preserve revision, client role rejected.",
+    "create_default_state/get_state_summary/export_snapshot add gear_loadout, gear_stats, guard; guard has active/remaining_sec/cooldown_sec/formatted_timer/policy_source without service ok/error. No signals added.",
+    "import_snapshot accepts absent additive fields with safe defaults; validates derived gear stats and guard consistency, preserving old fields and atomic rejection. No save/protocol version changes."
+  ],
+  "risks": [
+    "Guard is provisional local timing only, not damage mitigation; gear commands do not enforce inventory ownership or create save/wire schemas.",
+    "Passing harness emits fixture diagnostics and ObjectDB/resource exit warnings; details in report and retained logs.",
+    "Pre-existing unrelated deleted import sidecars/untracked files are excluded from the scoped commit."
+  ],
+  "next_step_vi": "Coordinator review và tích hợp commit T061."
+}

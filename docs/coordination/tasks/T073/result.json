@@ -1,0 +1,51 @@
+{
+  "task_id": "T073",
+  "worker": "worker7",
+  "role": "ths_adb_art",
+  "mode": "implement",
+  "status": "completed",
+  "verdict": "PASS",
+  "fidelity_score": "high",
+  "summary_vi": "Đã nối thumbnail trang bị Appearance 48×48 nearest qua bridge, chọn/xóa Clan với ba vai trò và tính rủi ro tử vong chỉ đọc cho bốn vùng. Render Xvfb: 458 assertions, 403 thẻ ở 15 views, 0 lỗi; gate 45 passed, 0 failed; không SCRIPT ERROR/Parse Error. Có ảnh ghép ba màn hình và báo cáo.",
+  "proposal_vi": "Coordinator cross-review rồi tích hợp commit T073. Giữ preview Clan ở session; World dùng nút Check Risk để đọc lại vàng hiện tại, không áp dụng làm tròn hay chọn vật phẩm khi nguồn chưa công bố.",
+  "files_changed": [
+    "sense/ui/mobile/ths_meta_panel.gd",
+    "docs/coordination/tasks/T073/RenderPreview.tscn",
+    "docs/coordination/tasks/T073/render.gd",
+    "docs/coordination/tasks/T073/render.log",
+    "docs/coordination/tasks/T073/gate.log",
+    "docs/coordination/tasks/T073/gate_warnings.log",
+    "docs/coordination/tasks/T073/import.log",
+    "docs/coordination/tasks/T073/diagnostics.log",
+    "docs/coordination/tasks/T073/reference_20261223-203633.png",
+    "docs/coordination/tasks/T073/appearance_sprites.png",
+    "docs/coordination/tasks/T073/clan_selected.png",
+    "docs/coordination/tasks/T073/world_risk.png",
+    "docs/coordination/tasks/T073/report.md",
+    "docs/coordination/tasks/T073/result.json",
+    "docs/reports/visual-diffs/T073_appearance_clan_world.png"
+  ],
+  "evidence": [
+    "adb_state: online; SM_A047F 720x1600; read-only reference capture in T073 directory",
+    "Xvfb RenderPreview.tscn -> exit 0; 458 assertions, 403 cards across 15 views/all datasets, 0 failures; card widths >=480",
+    "Appearance Equip/Unequip -> verified non-null Texture2D, nearest filtering, 48x48; reactive strip clears on unequip",
+    "Clan Leader/Co-leader/Member selection and Clear -> reactive Session Clan header and Selected badge",
+    "Four world risk clicks with inventory gold 12347 -> exact evaluate_death_penalty outcome; unchanged gold/full summary/revision",
+    "docs/reports/visual-diffs/T073_appearance_clan_world.png -> stitched 2160x1636 proof",
+    "./tools/run_all_tests.sh --keep-logs /tmp/opencode/T073/gate -> exit 0; 45 passed, 0 failed",
+    "Final render and full gate logs -> 0 SCRIPT ERROR:, 0 Parse Error:; git diff --check -> passed"
+  ],
+  "handoff_contracts": [
+    "AppearanceBridge.build_render_plan_from_runtime_summary(GameState.get_meta_runtime_summary()); AppearanceSpriteStrip/AppearanceSprite_hair",
+    "GameState.dispatch_meta_command({type: set_clan_selection, selection: {entity_name, role}}); empty selection clears; SessionClan/ClanRoleSelector/ClanSelectButton",
+    "GameState.get_meta_runtime_controller().evaluate_death_penalty(zone, GameState.get_gold()); WorldRiskButton/WorldRiskOutput metadata outcome",
+    "No SAVE_VERSION, PROTOCOL_VERSION, shared system, HUD, data, or provenance changes"
+  ],
+  "risks": [
+    "Verified texture paths establish thumbnail availability, not animation-rig compatibility; fallback question icons excluded",
+    "World risk is point-in-time; click again after gold/loadout changes; rounding and item eligibility remain unspecified in source",
+    "Initial stale Godot class cache required editor import; successful final render/gate supersede initial diagnostics",
+    "Xvfb VSync/XCreateIC and existing negative-fixture/teardown warnings recorded in report.md and gate_warnings.log; unrelated untracked files and generated UID sidecars excluded"
+  ],
+  "next_step_vi": "Coordinator cross-review và tích hợp commit T073 trên worker/art/base."
+}

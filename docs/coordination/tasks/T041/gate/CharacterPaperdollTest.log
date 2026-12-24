@@ -1,0 +1,52 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+[ItemDatabase] Icon atlas initialized: 16x28 icons (32x32 each)
+[ItemDatabase] Sprite sheet: 512x867 pixels
+  PASS: rig instantiates
+  PASS: torso exists and has texture
+  PASS: head exists and has texture
+  PASS: arm_l exists and has texture
+  PASS: arm_r exists and has texture
+  PASS: foot_l exists and has texture
+  PASS: foot_r exists and has texture
+  PASS: cloth exists and has texture
+  PASS: weapon exists and has texture
+  PASS: anim_player has idle_down
+  PASS: anim_player has idle_up
+  PASS: anim_player has idle_side
+  PASS: anim_player has walk_down
+  PASS: anim_player has walk_up
+  PASS: anim_player has walk_side
+  PASS: anim_player has attack_down
+  PASS: anim_player has attack_up
+  PASS: anim_player has attack_side
+  PASS: anim_player has death
+  PASS: plays idle_down
+  PASS: move_left flips scale.x and plays walk_side
+  PASS: move_right mirrors the left-facing source and plays walk_side
+  PASS: facing up sets facing_direction
+  PASS: plays attack_down
+  PASS: cloth swapped to cloth_1
+  PASS: helmet swapped to helmet_1
+  PASS: hair swapped to hair_1
+  PASS: weapon swapped to card_29
+  PASS: cloth preset knight
+  PASS: helmet preset knight_helm
+  PASS: weapon preset clan_sword
+  PASS: drop_shadow exists
+  PASS: drop_shadow is visible by default
+  PASS: drop_shadow visibility toggle works
+  PASS: head modulates to skin color
+  PASS: torso modulates to skin color
+  PASS: arm_l modulates to skin color
+  PASS: arm_r modulates to skin color
+  PASS: empty rig has no equipment or hair
+  PASS: empty rig is white
+  PASS: default eye is eye_21
+  PASS: both eyes use the default eye asset
+  PASS: bare body shares seam-free material
+  PASS: boots preserve original equipment art
+  PASS: bare feet restore seam-free material
+  PASS: removing boots restores bare white feet
+  PASS: removing helmet does not add hair
+[CHARACTER PAPERDOLL TEST] ALL PASSED
